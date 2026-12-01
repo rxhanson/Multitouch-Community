@@ -925,20 +925,10 @@ If you really want to use this key combination, most shortcuts can be changed in
         <target state="new">Done</target>
         <note>Class = "NSButtonCell"; title = "Done"; ObjectID = "15n-04-h9F";</note>
       </trans-unit>
-      <trans-unit id="95L-mL-0U3.title" xml:space="preserve">
-        <source>Enable Keyboard Shortcuts</source>
-        <target state="new">Enable Keyboard Shortcuts</target>
-        <note>Class = "NSButtonCell"; title = "Enable Keyboard Shortcuts"; ObjectID = "95L-mL-0U3";</note>
-      </trans-unit>
       <trans-unit id="959-Qn-JR3.title" xml:space="preserve">
         <source>No Trackpad Detected</source>
         <target state="new">No Trackpad Detected</target>
         <note>Class = "NSTextFieldCell"; title = "No Trackpad Detected"; ObjectID = "959-Qn-JR3";</note>
-      </trans-unit>
-      <trans-unit id="CPO-ut-FFr.title" xml:space="preserve">
-        <source>Category</source>
-        <target state="new">Category</target>
-        <note>Class = "NSTextFieldCell"; title = "Category"; ObjectID = "CPO-ut-FFr";</note>
       </trans-unit>
       <trans-unit id="G1m-I6-pbQ.title" xml:space="preserve">
         <source>Global</source>
@@ -970,11 +960,6 @@ If you really want to use this key combination, most shortcuts can be changed in
         <target state="new">Gesture Description</target>
         <note>Class = "NSTextFieldCell"; title = "Gesture Description"; ObjectID = "NnF-Yl-4FC";</note>
       </trans-unit>
-      <trans-unit id="Q8k-Y1-VeT.title" translate="no" xml:space="preserve">
-        <source>ⓘ</source>
-        <target state="new">ⓘ</target>
-        <note>Class = "NSButtonCell"; title = "ⓘ"; ObjectID = "Q8k-Y1-VeT";</note>
-      </trans-unit>
       <trans-unit id="Q51-Y4-c5s.title" translate="no" xml:space="preserve">
         <source>Label</source>
         <target state="new">Label</target>
@@ -989,11 +974,6 @@ If you really want to use this key combination, most shortcuts can be changed in
         <source>HEADER CELL</source>
         <target state="new">HEADER CELL</target>
         <note>Class = "NSTextFieldCell"; title = "HEADER CELL"; ObjectID = "WGY-ac-HtM";</note>
-      </trans-unit>
-      <trans-unit id="aNQ-Ud-cbS.title" xml:space="preserve">
-        <source>Left Half</source>
-        <target state="new">Left Half</target>
-        <note>Class = "NSTextFieldCell"; title = "Left Half"; ObjectID = "aNQ-Ud-cbS";</note>
       </trans-unit>
       <trans-unit id="aTL-xB-d3T.title" xml:space="preserve">
         <source>Configure</source>
@@ -1020,11 +1000,6 @@ If you really want to use this key combination, most shortcuts can be changed in
         <target state="new">Action</target>
         <note>Class = "NSTextFieldCell"; title = "Action"; ObjectID = "gGE-os-Kqy";</note>
       </trans-unit>
-      <trans-unit id="htY-0H-Yj6.title" xml:space="preserve">
-        <source>Window Management</source>
-        <target state="new">Window Management</target>
-        <note>Class = "NSViewController"; title = "Window Management"; ObjectID = "htY-0H-Yj6";</note>
-      </trans-unit>
       <trans-unit id="i0Y-uV-H9E.title" xml:space="preserve">
         <source>Receiver</source>
         <target state="new">Receiver</target>
@@ -1034,11 +1009,6 @@ If you really want to use this key combination, most shortcuts can be changed in
         <source>M</source>
         <target state="new">M</target>
         <note>Class = "NSTextFieldCell"; title = "M"; ObjectID = "iLu-yU-AKd";</note>
-      </trans-unit>
-      <trans-unit id="ijz-2u-Mhb.title" translate="no" xml:space="preserve">
-        <source>ⓘ</source>
-        <target state="new">ⓘ</target>
-        <note>Class = "NSButtonCell"; title = "ⓘ"; ObjectID = "ijz-2u-Mhb";</note>
       </trans-unit>
       <trans-unit id="m3V-cr-beF.title" xml:space="preserve">
         <source>Application</source>
@@ -1054,11 +1024,6 @@ If you really want to use this key combination, most shortcuts can be changed in
         <source>ⓘ</source>
         <target state="new">ⓘ</target>
         <note>Class = "NSButtonCell"; title = "ⓘ"; ObjectID = "mjp-Ze-paQ";</note>
-      </trans-unit>
-      <trans-unit id="o0y-47-fDk.title" xml:space="preserve">
-        <source>Left Half</source>
-        <target state="new">Left Half</target>
-        <note>Class = "NSTextFieldCell"; title = "Left Half"; ObjectID = "o0y-47-fDk";</note>
       </trans-unit>
       <trans-unit id="ptc-hr-m6z.title" xml:space="preserve">
         <source>Select Key</source>
@@ -1080,20 +1045,10 @@ If you really want to use this key combination, most shortcuts can be changed in
         <target state="new">Show output</target>
         <note>Class = "NSButtonCell"; title = "Show output"; ObjectID = "qPu-p5-0eb";</note>
       </trans-unit>
-      <trans-unit id="rXB-e6-RNP.title" xml:space="preserve">
-        <source>Show in Menu</source>
-        <target state="new">Show in Menu</target>
-        <note>Class = "NSButtonCell"; title = "Show in Menu"; ObjectID = "rXB-e6-RNP";</note>
-      </trans-unit>
       <trans-unit id="tmd-2f-Gy5.title" xml:space="preserve">
         <source>Double tap</source>
         <target state="new">Double tap</target>
         <note>Class = "NSButtonCell"; title = "Double tap"; ObjectID = "tmd-2f-Gy5";</note>
-      </trans-unit>
-      <trans-unit id="uhx-W4-4ks.title" xml:space="preserve">
-        <source>Drag window to screen edge to snap</source>
-        <target state="new">Drag window to screen edge to snap</target>
-        <note>Class = "NSButtonCell"; title = "Drag window to screen edge to snap"; ObjectID = "uhx-W4-4ks";</note>
       </trans-unit>
       <trans-unit id="vIN-61-z99.title" translate="no" xml:space="preserve">
         <source>Label</source>
@@ -1859,9 +1814,19 @@ If you really want to use this key combination, most shortcuts can be changed in
         <target state="new">Move to next display</target>
         <note/>
       </trans-unit>
+      <trans-unit id="Move to next display, centered" xml:space="preserve">
+        <source>Move to next display, centered</source>
+        <target state="new">Move to next display, centered</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Move to previous display" xml:space="preserve">
         <source>Move to previous display</source>
         <target state="new">Move to previous display</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Move to previous display, centered" xml:space="preserve">
+        <source>Move to previous display, centered</source>
+        <target state="new">Move to previous display, centered</target>
         <note/>
       </trans-unit>
       <trans-unit id="Move to right edge" xml:space="preserve">
@@ -2973,6 +2938,16 @@ If you really want to use this key combination, most shortcuts can be changed in
         <target state="new">Item 2</target>
         <note>Class = "NSMenuItem"; title = "Item 2"; ObjectID = "EpH-aL-hPY";</note>
       </trans-unit>
+      <trans-unit id="Fwt-Th-0a1.ibShadowedToolTip" xml:space="preserve">
+        <source>Window Throw moves the focused window instead of the window under the cursor</source>
+        <target state="new">Window Throw moves the focused window instead of the window under the cursor</target>
+        <note>Class = "NSButton"; ibShadowedToolTip = "Window Throw moves the focused window instead of the window under the cursor"; ObjectID = "Fwt-Th-0a1";</note>
+      </trans-unit>
+      <trans-unit id="Fwt-Th-0a2.title" xml:space="preserve">
+        <source>Perform on the frontmost window</source>
+        <target state="new">Perform on the frontmost window</target>
+        <note>Class = "NSButtonCell"; title = "Perform on the frontmost window"; ObjectID = "Fwt-Th-0a2";</note>
+      </trans-unit>
       <trans-unit id="G9A-8b-9yD.title" xml:space="preserve">
         <source>Resize nearest corner</source>
         <target state="new">Resize nearest corner</target>
@@ -3542,63 +3517,6 @@ If you really want to use this key combination, most shortcuts can be changed in
       </trans-unit>
     </body>
   </file>
-  <file original="Rectangle Pro/Base.lproj/KeyboardShortcuts.storyboard" source-language="en" target-language="en" datatype="plaintext">
-    <header>
-      <tool tool-id="com.apple.dt.xcode" tool-name="Xcode" tool-version="27.2" build-num="27B52"/>
-    </header>
-    <body>
-      <trans-unit id="0G9-bN-aF9.title" xml:space="preserve">
-        <source>Left Half</source>
-        <target state="new">Left Half</target>
-        <note>Class = "NSTextFieldCell"; title = "Left Half"; ObjectID = "0G9-bN-aF9";</note>
-      </trans-unit>
-      <trans-unit id="3dH-Ax-bOo.title" xml:space="preserve">
-        <source>Minimum Cursor Travel Distance</source>
-        <target state="new">Minimum Cursor Travel Distance</target>
-        <note>Class = "NSTextFieldCell"; title = "Minimum Cursor Travel Distance"; ObjectID = "3dH-Ax-bOo";</note>
-      </trans-unit>
-      <trans-unit id="84a-m7-os6.title" translate="no" xml:space="preserve">
-        <source>←</source>
-        <target state="new">←</target>
-        <note>Class = "NSTextFieldCell"; title = "←"; ObjectID = "84a-m7-os6";</note>
-      </trans-unit>
-      <trans-unit id="Bev-Rt-iEB.title" translate="no" xml:space="preserve">
-        <source>ⓘ</source>
-        <target state="new">ⓘ</target>
-        <note>Class = "NSButtonCell"; title = "ⓘ"; ObjectID = "Bev-Rt-iEB";</note>
-      </trans-unit>
-      <trans-unit id="JEo-Ln-0o7.title" translate="no" xml:space="preserve">
-        <source>ⓘ</source>
-        <target state="new">ⓘ</target>
-        <note>Class = "NSButtonCell"; title = "ⓘ"; ObjectID = "JEo-Ln-0o7";</note>
-      </trans-unit>
-      <trans-unit id="W28-NM-vJh.title" xml:space="preserve">
-        <source>Left Half</source>
-        <target state="new">Left Half</target>
-        <note>Class = "NSTextFieldCell"; title = "Left Half"; ObjectID = "W28-NM-vJh";</note>
-      </trans-unit>
-      <trans-unit id="bfw-N5-hXN.title" translate="no" xml:space="preserve">
-        <source>ⓘ</source>
-        <target state="new">ⓘ</target>
-        <note>Class = "NSButtonCell"; title = "ⓘ"; ObjectID = "bfw-N5-hXN";</note>
-      </trans-unit>
-      <trans-unit id="d22-MG-Wyn.title" xml:space="preserve">
-        <source>Left Half</source>
-        <target state="new">Left Half</target>
-        <note>Class = "NSTextFieldCell"; title = "Left Half"; ObjectID = "d22-MG-Wyn";</note>
-      </trans-unit>
-      <trans-unit id="ePv-vd-m8u.title" xml:space="preserve">
-        <source>Category</source>
-        <target state="new">Category</target>
-        <note>Class = "NSTextFieldCell"; title = "Category"; ObjectID = "ePv-vd-m8u";</note>
-      </trans-unit>
-      <trans-unit id="iA4-pi-2UH.title" xml:space="preserve">
-        <source>Category</source>
-        <target state="new">Category</target>
-        <note>Class = "NSTextFieldCell"; title = "Category"; ObjectID = "iA4-pi-2UH";</note>
-      </trans-unit>
-    </body>
-  </file>
   <file original="Rectangle Pro/Base.lproj/Main.storyboard" source-language="en" target-language="en" datatype="plaintext">
     <header>
       <tool tool-id="com.apple.dt.xcode" tool-name="Xcode" tool-version="27.2" build-num="27B52"/>
@@ -3801,250 +3719,30 @@ If you really want to use this key combination, most shortcuts can be changed in
       <tool tool-id="com.apple.dt.xcode" tool-name="Xcode" tool-version="27.2" build-num="27B52"/>
     </header>
     <body>
-      <trans-unit id="1iC-Ia-ivK.title" xml:space="preserve">
-        <source>0.4 seconds</source>
-        <target state="new">0.4 seconds</target>
-        <note>Class = "NSMenuItem"; title = "0.4 seconds"; ObjectID = "1iC-Ia-ivK";</note>
-      </trans-unit>
-      <trans-unit id="2gT-Xx-6IK.title" xml:space="preserve">
-        <source>Application</source>
-        <target state="new">Application</target>
-        <note>Class = "NSMenuItem"; title = "Application"; ObjectID = "2gT-Xx-6IK";</note>
-      </trans-unit>
-      <trans-unit id="2mQ-Zx-nhc.title" translate="no" xml:space="preserve">
-        <source>ⓘ</source>
-        <target state="new">ⓘ</target>
-        <note>Class = "NSButtonCell"; title = "ⓘ"; ObjectID = "2mQ-Zx-nhc";</note>
-      </trans-unit>
-      <trans-unit id="3jr-zs-WIV.title" xml:space="preserve">
-        <source>1.0 seconds</source>
-        <target state="new">1.0 seconds</target>
-        <note>Class = "NSMenuItem"; title = "1.0 seconds"; ObjectID = "3jr-zs-WIV";</note>
-      </trans-unit>
-      <trans-unit id="5G0-hQ-8pH.title" xml:space="preserve">
-        <source>Unstash a window…</source>
-        <target state="new">Unstash a window…</target>
-        <note>Class = "NSTextFieldCell"; title = "Unstash a window…"; ObjectID = "5G0-hQ-8pH";</note>
-      </trans-unit>
-      <trans-unit id="5vA-Ze-1QZ.title" xml:space="preserve">
-        <source>When the app becomes frontmost</source>
-        <target state="new">When the app becomes frontmost</target>
-        <note>Class = "NSButtonCell"; title = "When the app becomes frontmost"; ObjectID = "5vA-Ze-1QZ";</note>
-      </trans-unit>
       <trans-unit id="6ME-Cc-EVz.title" translate="no" xml:space="preserve">
         <source>View Controller</source>
         <target state="new">View Controller</target>
         <note>Class = "NSViewController"; title = "View Controller"; ObjectID = "6ME-Cc-EVz";</note>
-      </trans-unit>
-      <trans-unit id="43e-W1-ZmR.title" xml:space="preserve">
-        <source>0.1 seconds</source>
-        <target state="new">0.1 seconds</target>
-        <note>Class = "NSMenuItem"; title = "0.1 seconds"; ObjectID = "43e-W1-ZmR";</note>
-      </trans-unit>
-      <trans-unit id="82Y-LP-ztf.title" xml:space="preserve">
-        <source>leaves the window area</source>
-        <target state="new">leaves the window area</target>
-        <note>Class = "NSMenuItem"; title = "leaves the window area"; ObjectID = "82Y-LP-ztf";</note>
-      </trans-unit>
-      <trans-unit id="91a-9z-hfQ.title" xml:space="preserve">
-        <source>0.5 seconds</source>
-        <target state="new">0.5 seconds</target>
-        <note>Class = "NSMenuItem"; title = "0.5 seconds"; ObjectID = "91a-9z-hfQ";</note>
-      </trans-unit>
-      <trans-unit id="96G-lR-b7Z.title" translate="no" xml:space="preserve">
-        <source>400</source>
-        <target state="new">400</target>
-        <note>Class = "NSTextFieldCell"; title = "400"; ObjectID = "96G-lR-b7Z";</note>
-      </trans-unit>
-      <trans-unit id="231-F4-PLJ.title" xml:space="preserve">
-        <source>Toggle pin mode</source>
-        <target state="new">Toggle pin mode</target>
-        <note>Class = "NSTextFieldCell"; title = "Toggle pin mode"; ObjectID = "231-F4-PLJ";</note>
-      </trans-unit>
-      <trans-unit id="AVC-Dr-fsi.title" translate="no" xml:space="preserve">
-        <source>ⓘ</source>
-        <target state="new">ⓘ</target>
-        <note>Class = "NSButtonCell"; title = "ⓘ"; ObjectID = "AVC-Dr-fsi";</note>
-      </trans-unit>
-      <trans-unit id="AeY-m5-wmz.title" xml:space="preserve">
-        <source>Immediately</source>
-        <target state="new">Immediately</target>
-        <note>Class = "NSMenuItem"; title = "Immediately"; ObjectID = "AeY-m5-wmz";</note>
-      </trans-unit>
-      <trans-unit id="B9H-Tx-h83.title" xml:space="preserve">
-        <source>Show a stashed window…</source>
-        <target state="new">Show a stashed window…</target>
-        <note>Class = "NSTextFieldCell"; title = "Show a stashed window…"; ObjectID = "B9H-Tx-h83";</note>
-      </trans-unit>
-      <trans-unit id="Bbw-4N-MUV.title" xml:space="preserve">
-        <source>Application</source>
-        <target state="new">Application</target>
-        <note>Class = "NSTextFieldCell"; title = "Application"; ObjectID = "Bbw-4N-MUV";</note>
-      </trans-unit>
-      <trans-unit id="Cb0-bO-HST.title" xml:space="preserve">
-        <source>All stash actions…</source>
-        <target state="new">All stash actions…</target>
-        <note>Class = "NSTextFieldCell"; title = "All stash actions…"; ObjectID = "Cb0-bO-HST";</note>
-      </trans-unit>
-      <trans-unit id="Cox-El-L6P.title" xml:space="preserve">
-        <source>Immediately</source>
-        <target state="new">Immediately</target>
-        <note>Class = "NSMenuItem"; title = "Immediately"; ObjectID = "Cox-El-L6P";</note>
-      </trans-unit>
-      <trans-unit id="CwQ-pC-UyW.title" translate="no" xml:space="preserve">
-        <source>ⓘ</source>
-        <target state="new">ⓘ</target>
-        <note>Class = "NSButtonCell"; title = "ⓘ"; ObjectID = "CwQ-pC-UyW";</note>
-      </trans-unit>
-      <trans-unit id="Dfg-bJ-Q7Y.title" xml:space="preserve">
-        <source>Hide windows on the edge of the screen and unhide them by moving the cursor to the screen edge</source>
-        <target state="new">Hide windows on the edge of the screen and unhide them by moving the cursor to the screen edge</target>
-        <note>Class = "NSTextFieldCell"; title = "Hide windows on the edge of the screen and unhide them by moving the cursor to the screen edge"; ObjectID = "Dfg-bJ-Q7Y";</note>
-      </trans-unit>
-      <trans-unit id="DhF-6c-x6M.title" xml:space="preserve">
-        <source>When any other action is performed on it</source>
-        <target state="new">When any other action is performed on it</target>
-        <note>Class = "NSButtonCell"; title = "When any other action is performed on it"; ObjectID = "DhF-6c-x6M";</note>
-      </trans-unit>
-      <trans-unit id="EDx-JR-xWK.title" xml:space="preserve">
-        <source>Pinned app width</source>
-        <target state="new">Pinned app width</target>
-        <note>Class = "NSTextFieldCell"; title = "Pinned app width"; ObjectID = "EDx-JR-xWK";</note>
-      </trans-unit>
-      <trans-unit id="Eeo-y8-JHB.title" xml:space="preserve">
-        <source>Side</source>
-        <target state="new">Side</target>
-        <note>Class = "NSTextFieldCell"; title = "Side"; ObjectID = "Eeo-y8-JHB";</note>
-      </trans-unit>
-      <trans-unit id="EiV-b9-bZT.title" xml:space="preserve">
-        <source>0.1 seconds</source>
-        <target state="new">0.1 seconds</target>
-        <note>Class = "NSMenuItem"; title = "0.1 seconds"; ObjectID = "EiV-b9-bZT";</note>
-      </trans-unit>
-      <trans-unit id="F2f-93-dhh.title" xml:space="preserve">
-        <source>Hide stashed windows in the corner if left visible</source>
-        <target state="new">Hide stashed windows in the corner if left visible</target>
-        <note>Class = "NSButtonCell"; title = "Hide stashed windows in the corner if left visible"; ObjectID = "F2f-93-dhh";</note>
-      </trans-unit>
-      <trans-unit id="FUe-5b-F5M.title" xml:space="preserve">
-        <source>Keep a chosen application visible on the side of your primary screen at all times (Todo Mode in Rectangle)</source>
-        <target state="new">Keep a chosen application visible on the side of your primary screen at all times (Todo Mode in Rectangle)</target>
-        <note>Class = "NSTextFieldCell"; title = "Keep a chosen application visible on the side of your primary screen at all times (Todo Mode in Rectangle)"; ObjectID = "FUe-5b-F5M";</note>
-      </trans-unit>
-      <trans-unit id="FbR-w7-7PY.title" xml:space="preserve">
-        <source>hits the screen edge</source>
-        <target state="new">hits the screen edge</target>
-        <note>Class = "NSMenuItem"; title = "hits the screen edge"; ObjectID = "FbR-w7-7PY";</note>
-      </trans-unit>
-      <trans-unit id="Fdy-fq-9DS.title" xml:space="preserve">
-        <source>1.0 seconds</source>
-        <target state="new">1.0 seconds</target>
-        <note>Class = "NSMenuItem"; title = "1.0 seconds"; ObjectID = "Fdy-fq-9DS";</note>
-      </trans-unit>
-      <trans-unit id="FeR-SN-W3E.title" xml:space="preserve">
-        <source>0.9 seconds</source>
-        <target state="new">0.9 seconds</target>
-        <note>Class = "NSMenuItem"; title = "0.9 seconds"; ObjectID = "FeR-SN-W3E";</note>
-      </trans-unit>
-      <trans-unit id="FkF-nY-cMF.title" xml:space="preserve">
-        <source>Left Half</source>
-        <target state="new">Left Half</target>
-        <note>Class = "NSTextFieldCell"; title = "Left Half"; ObjectID = "FkF-nY-cMF";</note>
-      </trans-unit>
-      <trans-unit id="Fl2-bT-089.title" xml:space="preserve">
-        <source>▼ Shortcuts</source>
-        <target state="new">▼ Shortcuts</target>
-        <note>Class = "NSButtonCell"; title = "▼ Shortcuts"; ObjectID = "Fl2-bT-089";</note>
       </trans-unit>
       <trans-unit id="GBD-r4-uxe.title" xml:space="preserve">
         <source>Show window actions in menu bar menu </source>
         <target state="new">Show window actions in menu bar menu </target>
         <note>Class = "NSButtonCell"; title = "Show window actions in menu bar menu "; ObjectID = "GBD-r4-uxe";</note>
       </trans-unit>
-      <trans-unit id="GpG-Eh-LnY.title" xml:space="preserve">
-        <source>0.2 seconds</source>
-        <target state="new">0.2 seconds</target>
-        <note>Class = "NSMenuItem"; title = "0.2 seconds"; ObjectID = "GpG-Eh-LnY";</note>
-      </trans-unit>
-      <trans-unit id="HPp-vn-ElH.title" xml:space="preserve">
-        <source>0.6 seconds</source>
-        <target state="new">0.6 seconds</target>
-        <note>Class = "NSMenuItem"; title = "0.6 seconds"; ObjectID = "HPp-vn-ElH";</note>
-      </trans-unit>
-      <trans-unit id="Hw8-eZ-5IT.title" xml:space="preserve">
-        <source>▶︎ Behavior</source>
-        <target state="new">▶︎ Behavior</target>
-        <note>Class = "NSButtonCell"; title = "▶︎ Behavior"; ObjectID = "Hw8-eZ-5IT";</note>
-      </trans-unit>
       <trans-unit id="K6j-ED-iiY.title" xml:space="preserve">
         <source>Category</source>
         <target state="new">Category</target>
         <note>Class = "NSTextFieldCell"; title = "Category"; ObjectID = "K6j-ED-iiY";</note>
-      </trans-unit>
-      <trans-unit id="M7p-qd-lVa.title" xml:space="preserve">
-        <source>Pin</source>
-        <target state="new">Pin</target>
-        <note>Class = "NSViewController"; title = "Pin"; ObjectID = "M7p-qd-lVa";</note>
-      </trans-unit>
-      <trans-unit id="Myk-8o-ApJ.title" xml:space="preserve">
-        <source>Tabs</source>
-        <target state="new">Tabs</target>
-        <note>Class = "NSButtonCell"; title = "Tabs"; ObjectID = "Myk-8o-ApJ";</note>
-      </trans-unit>
-      <trans-unit id="Nh5-Ai-jcg.title" xml:space="preserve">
-        <source>Show in menu</source>
-        <target state="new">Show in menu</target>
-        <note>Class = "NSButtonCell"; title = "Show in menu"; ObjectID = "Nh5-Ai-jcg";</note>
-      </trans-unit>
-      <trans-unit id="OxF-js-zUx.title" xml:space="preserve">
-        <source>only if holding Command ⌘</source>
-        <target state="new">only if holding Command ⌘</target>
-        <note>Class = "NSButtonCell"; title = "only if holding Command ⌘"; ObjectID = "OxF-js-zUx";</note>
-      </trans-unit>
-      <trans-unit id="Ozt-Fk-SFo.title" xml:space="preserve">
-        <source>Reflow pin</source>
-        <target state="new">Reflow pin</target>
-        <note>Class = "NSTextFieldCell"; title = "Reflow pin"; ObjectID = "Ozt-Fk-SFo";</note>
       </trans-unit>
       <trans-unit id="PIg-LG-fxB.title" xml:space="preserve">
         <source>Submenu</source>
         <target state="new">Submenu</target>
         <note>Class = "NSButtonCell"; title = "Submenu"; ObjectID = "PIg-LG-fxB";</note>
       </trans-unit>
-      <trans-unit id="Pvd-IX-WCa.title" xml:space="preserve">
-        <source>Hide a stashed window…</source>
-        <target state="new">Hide a stashed window…</target>
-        <note>Class = "NSTextFieldCell"; title = "Hide a stashed window…"; ObjectID = "Pvd-IX-WCa";</note>
-      </trans-unit>
-      <trans-unit id="RFR-ED-R2q.title" xml:space="preserve">
-        <source>Left Half</source>
-        <target state="new">Left Half</target>
-        <note>Class = "NSTextFieldCell"; title = "Left Half"; ObjectID = "RFR-ED-R2q";</note>
-      </trans-unit>
-      <trans-unit id="UlE-Zb-VZL.title" xml:space="preserve">
-        <source>0.8 seconds</source>
-        <target state="new">0.8 seconds</target>
-        <note>Class = "NSMenuItem"; title = "0.8 seconds"; ObjectID = "UlE-Zb-VZL";</note>
-      </trans-unit>
-      <trans-unit id="V8P-fg-JfH.title" xml:space="preserve">
-        <source>0.2 seconds</source>
-        <target state="new">0.2 seconds</target>
-        <note>Class = "NSMenuItem"; title = "0.2 seconds"; ObjectID = "V8P-fg-JfH";</note>
-      </trans-unit>
       <trans-unit id="Vgv-Bd-dWp.title" xml:space="preserve">
         <source>Left Half</source>
         <target state="new">Left Half</target>
         <note>Class = "NSTextFieldCell"; title = "Left Half"; ObjectID = "Vgv-Bd-dWp";</note>
-      </trans-unit>
-      <trans-unit id="VkO-fk-uxJ.title" xml:space="preserve">
-        <source>0.7 seconds</source>
-        <target state="new">0.7 seconds</target>
-        <note>Class = "NSMenuItem"; title = "0.7 seconds"; ObjectID = "VkO-fk-uxJ";</note>
-      </trans-unit>
-      <trans-unit id="Vod-5c-BTT.title" xml:space="preserve">
-        <source>0.4 seconds</source>
-        <target state="new">0.4 seconds</target>
-        <note>Class = "NSMenuItem"; title = "0.4 seconds"; ObjectID = "Vod-5c-BTT";</note>
       </trans-unit>
       <trans-unit id="WhY-RE-xv2.title" xml:space="preserve">
         <source>Show as context menu with left click + modifiers:</source>
@@ -4056,514 +3754,10 @@ If you really want to use this key combination, most shortcuts can be changed in
         <target state="new">Show as context menu with keyboard shortcut:</target>
         <note>Class = "NSTextFieldCell"; title = "Show as context menu with keyboard shortcut:"; ObjectID = "X7w-Lg-20A";</note>
       </trans-unit>
-      <trans-unit id="XWL-q0-h73.title" xml:space="preserve">
-        <source>0.7 seconds</source>
-        <target state="new">0.7 seconds</target>
-        <note>Class = "NSMenuItem"; title = "0.7 seconds"; ObjectID = "XWL-q0-h73";</note>
-      </trans-unit>
-      <trans-unit id="XaB-Uq-AmI.title" xml:space="preserve">
-        <source>0.3 seconds</source>
-        <target state="new">0.3 seconds</target>
-        <note>Class = "NSMenuItem"; title = "0.3 seconds"; ObjectID = "XaB-Uq-AmI";</note>
-      </trans-unit>
-      <trans-unit id="YoC-d8-uHo.title" xml:space="preserve">
-        <source>Enable Pin Mode</source>
-        <target state="new">Enable Pin Mode</target>
-        <note>Class = "NSButtonCell"; title = "Enable Pin Mode"; ObjectID = "YoC-d8-uHo";</note>
-      </trans-unit>
-      <trans-unit id="ZyW-qT-KUw.title" xml:space="preserve">
-        <source>Enable Stash</source>
-        <target state="new">Enable Stash</target>
-        <note>Class = "NSButtonCell"; title = "Enable Stash"; ObjectID = "ZyW-qT-KUw";</note>
-      </trans-unit>
-      <trans-unit id="aN1-Mw-BgY.title" xml:space="preserve">
-        <source>0.5 seconds</source>
-        <target state="new">0.5 seconds</target>
-        <note>Class = "NSMenuItem"; title = "0.5 seconds"; ObjectID = "aN1-Mw-BgY";</note>
-      </trans-unit>
-      <trans-unit id="b4n-2r-uIW.title" xml:space="preserve">
-        <source>When moved clear of the screen edge</source>
-        <target state="new">When moved clear of the screen edge</target>
-        <note>Class = "NSButtonCell"; title = "When moved clear of the screen edge"; ObjectID = "b4n-2r-uIW";</note>
-      </trans-unit>
-      <trans-unit id="b7v-BA-QBu.title" xml:space="preserve">
-        <source>Animate window movement</source>
-        <target state="new">Animate window movement</target>
-        <note>Class = "NSButtonCell"; title = "Animate window movement"; ObjectID = "b7v-BA-QBu";</note>
-      </trans-unit>
-      <trans-unit id="c6o-NW-Ujg.title" xml:space="preserve">
-        <source>after the cursor</source>
-        <target state="new">after the cursor</target>
-        <note>Class = "NSTextFieldCell"; title = "after the cursor"; ObjectID = "c6o-NW-Ujg";</note>
-      </trans-unit>
-      <trans-unit id="cRw-B1-L1r.title" xml:space="preserve">
-        <source>Show Pin Mode in menu</source>
-        <target state="new">Show Pin Mode in menu</target>
-        <note>Class = "NSButtonCell"; title = "Show Pin Mode in menu"; ObjectID = "cRw-B1-L1r";</note>
-      </trans-unit>
-      <trans-unit id="gM6-Nc-EnR.title" xml:space="preserve">
-        <source>0.9 seconds</source>
-        <target state="new">0.9 seconds</target>
-        <note>Class = "NSMenuItem"; title = "0.9 seconds"; ObjectID = "gM6-Nc-EnR";</note>
-      </trans-unit>
-      <trans-unit id="gpf-6r-IbY.title" translate="no" xml:space="preserve">
-        <source>%</source>
-        <target state="new">%</target>
-        <note>Class = "NSMenuItem"; title = "%"; ObjectID = "gpf-6r-IbY";</note>
-      </trans-unit>
-      <trans-unit id="kqa-nb-6bj.title" xml:space="preserve">
-        <source>px</source>
-        <target state="new">px</target>
-        <note>Class = "NSMenuItem"; title = "px"; ObjectID = "kqa-nb-6bj";</note>
-      </trans-unit>
-      <trans-unit id="lq8-Kg-haZ.title" xml:space="preserve">
-        <source>after the cursor hits the screen edge</source>
-        <target state="new">after the cursor hits the screen edge</target>
-        <note>Class = "NSTextFieldCell"; title = "after the cursor hits the screen edge"; ObjectID = "lq8-Kg-haZ";</note>
-      </trans-unit>
-      <trans-unit id="mzQ-3l-eD9.title" xml:space="preserve">
-        <source>0.8 seconds</source>
-        <target state="new">0.8 seconds</target>
-        <note>Class = "NSMenuItem"; title = "0.8 seconds"; ObjectID = "mzQ-3l-eD9";</note>
-      </trans-unit>
       <trans-unit id="nzP-9t-SKo.title" xml:space="preserve">
         <source>The keyboard shortcut will always operate on the frontmost window. The click + modifiers will operate on the window under the cursor, if found.</source>
         <target state="new">The keyboard shortcut will always operate on the frontmost window. The click + modifiers will operate on the window under the cursor, if found.</target>
         <note>Class = "NSTextFieldCell"; title = "The keyboard shortcut will always operate on the frontmost window. The click + modifiers will operate on the window under the cursor, if found."; ObjectID = "nzP-9t-SKo";</note>
-      </trans-unit>
-      <trans-unit id="oYQ-fU-CEg.title" xml:space="preserve">
-        <source>0.6 seconds</source>
-        <target state="new">0.6 seconds</target>
-        <note>Class = "NSMenuItem"; title = "0.6 seconds"; ObjectID = "oYQ-fU-CEg";</note>
-      </trans-unit>
-      <trans-unit id="rTx-PM-Duf.title" xml:space="preserve">
-        <source>Right</source>
-        <target state="new">Right</target>
-        <note>Class = "NSMenuItem"; title = "Right"; ObjectID = "rTx-PM-Duf";</note>
-      </trans-unit>
-      <trans-unit id="scD-di-3Y5.title" xml:space="preserve">
-        <source>Unhide a window…</source>
-        <target state="new">Unhide a window…</target>
-        <note>Class = "NSTextFieldCell"; title = "Unhide a window…"; ObjectID = "scD-di-3Y5";</note>
-      </trans-unit>
-      <trans-unit id="st3-j1-Kp2.title" xml:space="preserve">
-        <source>0.3 seconds</source>
-        <target state="new">0.3 seconds</target>
-        <note>Class = "NSMenuItem"; title = "0.3 seconds"; ObjectID = "st3-j1-Kp2";</note>
-      </trans-unit>
-      <trans-unit id="ueY-Uh-GsS.title" xml:space="preserve">
-        <source>Left</source>
-        <target state="new">Left</target>
-        <note>Class = "NSMenuItem"; title = "Left"; ObjectID = "ueY-Uh-GsS";</note>
-      </trans-unit>
-      <trans-unit id="xHZ-rW-Ryq.title" xml:space="preserve">
-        <source>Category</source>
-        <target state="new">Category</target>
-        <note>Class = "NSTextFieldCell"; title = "Category"; ObjectID = "xHZ-rW-Ryq";</note>
-      </trans-unit>
-      <trans-unit id="ziF-72-TS8.title" xml:space="preserve">
-        <source>only if holding Command ⌘</source>
-        <target state="new">only if holding Command ⌘</target>
-        <note>Class = "NSButtonCell"; title = "only if holding Command ⌘"; ObjectID = "ziF-72-TS8";</note>
-      </trans-unit>
-    </body>
-  </file>
-  <file original="Rectangle Pro/Base.lproj/Welcome.storyboard" source-language="en" target-language="en" datatype="plaintext">
-    <header>
-      <tool tool-id="com.apple.dt.xcode" tool-name="Xcode" tool-version="27.2" build-num="27B52"/>
-    </header>
-    <body>
-      <trans-unit id="0fT-Yu-cry.title" xml:space="preserve">
-        <source>Decimal or fraction values less than 1 specify dimensions relative to the screen size.</source>
-        <target state="new">Decimal or fraction values less than 1 specify dimensions relative to the screen size.</target>
-        <note>Class = "NSTextFieldCell"; title = "Decimal or fraction values less than 1 specify dimensions relative to the screen size."; ObjectID = "0fT-Yu-cry";</note>
-      </trans-unit>
-      <trans-unit id="1XP-MM-Lsi.title" xml:space="preserve">
-        <source>Use values greater than 1 to specify pixel dimensions.</source>
-        <target state="new">Use values greater than 1 to specify pixel dimensions.</target>
-        <note>Class = "NSTextFieldCell"; title = "Use values greater than 1 to specify pixel dimensions."; ObjectID = "1XP-MM-Lsi";</note>
-      </trans-unit>
-      <trans-unit id="2eS-nb-w3f.title" xml:space="preserve">
-        <source>Hide windows on the edge of the screen and unhide them by moving the cursor to the screen edge where the window was hidden.
-
-This concept came from an excellent app called Tuck by Irradiated Software.</source>
-        <target state="new">Hide windows on the edge of the screen and unhide them by moving the cursor to the screen edge where the window was hidden.
-
-This concept came from an excellent app called Tuck by Irradiated Software.</target>
-        <note>Class = "NSTextFieldCell"; title = "Hide windows on the edge of the screen and unhide them by moving the cursor to the screen edge where the window was hidden.\n\nThis concept came from an excellent app called Tuck by Irradiated Software."; ObjectID = "2eS-nb-w3f";</note>
-      </trans-unit>
-      <trans-unit id="3VA-xv-8Dc.title" xml:space="preserve">
-        <source>Values greater than 1 specify pixel dimensions.</source>
-        <target state="new">Values greater than 1 specify pixel dimensions.</target>
-        <note>Class = "NSTextFieldCell"; title = "Values greater than 1 specify pixel dimensions."; ObjectID = "3VA-xv-8Dc";</note>
-      </trans-unit>
-      <trans-unit id="3YB-Y4-cj6.title" translate="no" xml:space="preserve">
-        <source>•</source>
-        <target state="new">•</target>
-        <note>Class = "NSTextFieldCell"; title = "•"; ObjectID = "3YB-Y4-cj6";</note>
-      </trans-unit>
-      <trans-unit id="3dM-hf-dSF.title" translate="no" xml:space="preserve">
-        <source>1.</source>
-        <target state="new">1.</target>
-        <note>Class = "NSTextFieldCell"; title = "1."; ObjectID = "3dM-hf-dSF";</note>
-      </trans-unit>
-      <trans-unit id="4yy-lF-GtC.title" xml:space="preserve">
-        <source>Launch Rectangle Pro on login</source>
-        <target state="new">Launch Rectangle Pro on login</target>
-        <note>Class = "NSButtonCell"; title = "Launch Rectangle Pro on login"; ObjectID = "4yy-lF-GtC";</note>
-      </trans-unit>
-      <trans-unit id="7x6-VX-EXd.title" xml:space="preserve">
-        <source>In order to be used as a snap target:
-1. Width and height must be defined.
-2. Custom positions must have X and Y defined.
-3. The specified display must not be next or previous.</source>
-        <target state="new">In order to be used as a snap target:
-1. Width and height must be defined.
-2. Custom positions must have X and Y defined.
-3. The specified display must not be next or previous.</target>
-        <note>Class = "NSTextFieldCell"; title = "In order to be used as a snap target:\n1. Width and height must be defined.\n2. Custom positions must have X and Y defined.\n3. The specified display must not be next or previous."; ObjectID = "7x6-VX-EXd";</note>
-      </trans-unit>
-      <trans-unit id="988-0g-F3s.title" xml:space="preserve">
-        <source>Custom Size &amp; Position</source>
-        <target state="new">Custom Size &amp; Position</target>
-        <note>Class = "NSTextFieldCell"; title = "Custom Size &amp; Position"; ObjectID = "988-0g-F3s";</note>
-      </trans-unit>
-      <trans-unit id="B6w-5J-iVy.title" xml:space="preserve">
-        <source>Skip</source>
-        <target state="new">Skip</target>
-        <note>Class = "NSButtonCell"; title = "Skip"; ObjectID = "B6w-5J-iVy";</note>
-      </trans-unit>
-      <trans-unit id="CNb-KI-so8.title" xml:space="preserve">
-        <source>Snap Targets</source>
-        <target state="new">Snap Targets</target>
-        <note>Class = "NSTextFieldCell"; title = "Snap Targets"; ObjectID = "CNb-KI-so8";</note>
-      </trans-unit>
-      <trans-unit id="CTO-oM-4Zd.title" xml:space="preserve">
-        <source>Leave values blank to keep the current dimension of the window.</source>
-        <target state="new">Leave values blank to keep the current dimension of the window.</target>
-        <note>Class = "NSTextFieldCell"; title = "Leave values blank to keep the current dimension of the window."; ObjectID = "CTO-oM-4Zd";</note>
-      </trans-unit>
-      <trans-unit id="EUi-MM-6UO.title" xml:space="preserve">
-        <source>Make your own shortcuts for other sizes and positions.
-
-Configure sizes and positions per display or on repeat of the shortcut.
-
-You can assign a keyboard shortcut or select these custom configurations for the window throw or long throw.</source>
-        <target state="new">Make your own shortcuts for other sizes and positions.
-
-Configure sizes and positions per display or on repeat of the shortcut.
-
-You can assign a keyboard shortcut or select these custom configurations for the window throw or long throw.</target>
-        <note>Class = "NSTextFieldCell"; title = "Make your own shortcuts for other sizes and positions.\n\nConfigure sizes and positions per display or on repeat of the shortcut.\n\nYou can assign a keyboard shortcut or select these custom configurations for the window throw or long throw."; ObjectID = "EUi-MM-6UO";</note>
-      </trans-unit>
-      <trans-unit id="Ggn-Gd-jUU.title" xml:space="preserve">
-        <source>Use decimal or fraction values less than 1 to specify dimensions relative to the screen size.</source>
-        <target state="new">Use decimal or fraction values less than 1 to specify dimensions relative to the screen size.</target>
-        <note>Class = "NSTextFieldCell"; title = "Use decimal or fraction values less than 1 to specify dimensions relative to the screen size."; ObjectID = "Ggn-Gd-jUU";</note>
-      </trans-unit>
-      <trans-unit id="Ggv-Pd-HMz.title" xml:space="preserve">
-        <source>Hold the configured modifiers or mouse button, or execute a configured trackpad gesture</source>
-        <target state="new">Hold the configured modifiers or mouse button, or execute a configured trackpad gesture</target>
-        <note>Class = "NSTextFieldCell"; title = "Hold the configured modifiers or mouse button, or execute a configured trackpad gesture"; ObjectID = "Ggv-Pd-HMz";</note>
-      </trans-unit>
-      <trans-unit id="H1t-wh-wgp.title" translate="no" xml:space="preserve">
-        <source>3.</source>
-        <target state="new">3.</target>
-        <note>Class = "NSTextFieldCell"; title = "3."; ObjectID = "H1t-wh-wgp";</note>
-      </trans-unit>
-      <trans-unit id="Hbz-7X-7lj.title" xml:space="preserve">
-        <source>Setting Global for the app will move all windows not otherwise specified in the layout.</source>
-        <target state="new">Setting Global for the app will move all windows not otherwise specified in the layout.</target>
-        <note>Class = "NSTextFieldCell"; title = "Setting Global for the app will move all windows not otherwise specified in the layout."; ObjectID = "Hbz-7X-7lj";</note>
-      </trans-unit>
-      <trans-unit id="IPN-lP-cQC.title" xml:space="preserve">
-        <source>Bring the app you want to pin frontmost</source>
-        <target state="new">Bring the app you want to pin frontmost</target>
-        <note>Class = "NSTextFieldCell"; title = "Bring the app you want to pin frontmost"; ObjectID = "IPN-lP-cQC";</note>
-      </trans-unit>
-      <trans-unit id="Icd-MW-Dd6.title" xml:space="preserve">
-        <source>About Pin Mode</source>
-        <target state="new">About Pin Mode</target>
-        <note>Class = "NSTextFieldCell"; title = "About Pin Mode"; ObjectID = "Icd-MW-Dd6";</note>
-      </trans-unit>
-      <trans-unit id="Jkq-pv-Ta7.title" translate="no" xml:space="preserve">
-        <source>3.</source>
-        <target state="new">3.</target>
-        <note>Class = "NSTextFieldCell"; title = "3."; ObjectID = "Jkq-pv-Ta7";</note>
-      </trans-unit>
-      <trans-unit id="Js7-Wc-mG0.title" xml:space="preserve">
-        <source>In the Rectangle Pro menu, select
-"Pin [Application]"</source>
-        <target state="new">In the Rectangle Pro menu, select
-"Pin [Application]"</target>
-        <note>Class = "NSTextFieldCell"; title = "In the Rectangle Pro menu, select\n\"Pin [Application]\""; ObjectID = "Js7-Wc-mG0";</note>
-      </trans-unit>
-      <trans-unit id="KCh-Iq-WO0.title" xml:space="preserve">
-        <source>Press the ＋ on an existing app configuration to add another configuration per display or on repeat of the shortcut.</source>
-        <target state="new">Press the ＋ on an existing app configuration to add another configuration per display or on repeat of the shortcut.</target>
-        <note>Class = "NSTextFieldCell"; title = "Press the ＋ on an existing app configuration to add another configuration per display or on repeat of the shortcut."; ObjectID = "KCh-Iq-WO0";</note>
-      </trans-unit>
-      <trans-unit id="Kbd-EO-aRB.title" xml:space="preserve">
-        <source>Drag a window to make the Snap Panel appear.
-
-Place your cursor over an item in the panel and release to snap.</source>
-        <target state="new">Drag a window to make the Snap Panel appear.
-
-Place your cursor over an item in the panel and release to snap.</target>
-        <note>Class = "NSTextFieldCell"; title = "Drag a window to make the Snap Panel appear.\n\nPlace your cursor over an item in the panel and release to snap."; ObjectID = "Kbd-EO-aRB";</note>
-      </trans-unit>
-      <trans-unit id="KeR-HN-lZe.title" translate="no" xml:space="preserve">
-        <source>•</source>
-        <target state="new">•</target>
-        <note>Class = "NSTextFieldCell"; title = "•"; ObjectID = "KeR-HN-lZe";</note>
-      </trans-unit>
-      <trans-unit id="L5A-Yf-LoY.title" xml:space="preserve">
-        <source>Custom Sizes &amp; Positions and Layouts can be used as drag and drop targets for snapping.
-
-Drag a window to the target area to see the footprint and drop it to snap the window into place.</source>
-        <target state="new">Custom Sizes &amp; Positions and Layouts can be used as drag and drop targets for snapping.
-
-Drag a window to the target area to see the footprint and drop it to snap the window into place.</target>
-        <note>Class = "NSTextFieldCell"; title = "Custom Sizes &amp; Positions and Layouts can be used as drag and drop targets for snapping.\n\nDrag a window to the target area to see the footprint and drop it to snap the window into place."; ObjectID = "L5A-Yf-LoY";</note>
-      </trans-unit>
-      <trans-unit id="MgL-5z-RHy.title" translate="no" xml:space="preserve">
-        <source>•</source>
-        <target state="new">•</target>
-        <note>Class = "NSTextFieldCell"; title = "•"; ObjectID = "MgL-5z-RHy";</note>
-      </trans-unit>
-      <trans-unit id="MnC-9Q-L1l.title" xml:space="preserve">
-        <source>Release the modifiers, mouse button, or touch from trackpad to snap the window into place</source>
-        <target state="new">Release the modifiers, mouse button, or touch from trackpad to snap the window into place</target>
-        <note>Class = "NSTextFieldCell"; title = "Release the modifiers, mouse button, or touch from trackpad to snap the window into place"; ObjectID = "MnC-9Q-L1l";</note>
-      </trans-unit>
-      <trans-unit id="NJF-UV-EfC.title" xml:space="preserve">
-        <source>Use App Icon color instead of random color</source>
-        <target state="new">Use App Icon color instead of random color</target>
-        <note>Class = "NSButtonCell"; title = "Use App Icon color instead of random color"; ObjectID = "NJF-UV-EfC";</note>
-      </trans-unit>
-      <trans-unit id="NfV-GM-YQQ.title" xml:space="preserve">
-        <source>Welcome</source>
-        <target state="new">Welcome</target>
-        <note>Class = "NSWindow"; title = "Welcome"; ObjectID = "NfV-GM-YQQ";</note>
-      </trans-unit>
-      <trans-unit id="ONe-vh-Daz.title" translate="no" xml:space="preserve">
-        <source>•</source>
-        <target state="new">•</target>
-        <note>Class = "NSTextFieldCell"; title = "•"; ObjectID = "ONe-vh-Daz";</note>
-      </trans-unit>
-      <trans-unit id="PSO-Qj-Ofx.title" xml:space="preserve">
-        <source>If you find that your stashed windows often overlap, try checking the box for color tabs to get cursor areas that don't overlap.</source>
-        <target state="new">If you find that your stashed windows often overlap, try checking the box for color tabs to get cursor areas that don't overlap.</target>
-        <note>Class = "NSTextFieldCell"; title = "If you find that your stashed windows often overlap, try checking the box for color tabs to get cursor areas that don't overlap."; ObjectID = "PSO-Qj-Ofx";</note>
-      </trans-unit>
-      <trans-unit id="PVF-kg-9XD.title" translate="no" xml:space="preserve">
-        <source>•</source>
-        <target state="new">•</target>
-        <note>Class = "NSTextFieldCell"; title = "•"; ObjectID = "PVF-kg-9XD";</note>
-      </trans-unit>
-      <trans-unit id="PWq-vi-Oz9.title" xml:space="preserve">
-        <source>Press the ＋ on an existing app configuration to add another configuration that will be executed on the corresponding subsequent shortcut keypress.</source>
-        <target state="new">Press the ＋ on an existing app configuration to add another configuration that will be executed on the corresponding subsequent shortcut keypress.</target>
-        <note>Class = "NSTextFieldCell"; title = "Press the ＋ on an existing app configuration to add another configuration that will be executed on the corresponding subsequent shortcut keypress."; ObjectID = "PWq-vi-Oz9";</note>
-      </trans-unit>
-      <trans-unit id="PXC-Po-E3q.title" xml:space="preserve">
-        <source>App Icon Size</source>
-        <target state="new">App Icon Size</target>
-        <note>Class = "NSTextFieldCell"; title = "App Icon Size"; ObjectID = "PXC-Po-E3q";</note>
-      </trans-unit>
-      <trans-unit id="R3d-j3-JG7.title" xml:space="preserve">
-        <source>Quick Throw</source>
-        <target state="new">Quick Throw</target>
-        <note>Class = "NSTextFieldCell"; title = "Quick Throw"; ObjectID = "R3d-j3-JG7";</note>
-      </trans-unit>
-      <trans-unit id="Rat-fb-m0w.title" xml:space="preserve">
-        <source>Snap Targets created in the Layouts tab are associated with the specified Application</source>
-        <target state="new">Snap Targets created in the Layouts tab are associated with the specified Application</target>
-        <note>Class = "NSTextFieldCell"; title = "Snap Targets created in the Layouts tab are associated with the specified Application"; ObjectID = "Rat-fb-m0w";</note>
-      </trans-unit>
-      <trans-unit id="T4V-MQ-pKa.title" xml:space="preserve">
-        <source>1. Place your cursor over a window
-2. Hold command and control 
-3. Move your cursor
-4. Release command and control</source>
-        <target state="new">1. Place your cursor over a window
-2. Hold command and control 
-3. Move your cursor
-4. Release command and control</target>
-        <note>Class = "NSTextFieldCell"; title = "1. Place your cursor over a window\n2. Hold command and control \n3. Move your cursor\n4. Release command and control"; ObjectID = "T4V-MQ-pKa";</note>
-      </trans-unit>
-      <trans-unit id="Tn6-Xb-jUw.title" translate="no" xml:space="preserve">
-        <source>1.</source>
-        <target state="new">1.</target>
-        <note>Class = "NSTextFieldCell"; title = "1."; ObjectID = "Tn6-Xb-jUw";</note>
-      </trans-unit>
-      <trans-unit id="UFp-ic-MRh.title" xml:space="preserve">
-        <source>Keep a chosen application visible on the right side of your primary screen at all times</source>
-        <target state="new">Keep a chosen application visible on the right side of your primary screen at all times</target>
-        <note>Class = "NSTextFieldCell"; title = "Keep a chosen application visible on the right side of your primary screen at all times"; ObjectID = "UFp-ic-MRh";</note>
-      </trans-unit>
-      <trans-unit id="WpF-LA-nGw.title" xml:space="preserve">
-        <source>Layouts</source>
-        <target state="new">Layouts</target>
-        <note>Class = "NSTextFieldCell"; title = "Layouts"; ObjectID = "WpF-LA-nGw";</note>
-      </trans-unit>
-      <trans-unit id="YGn-Wg-dba.title" xml:space="preserve">
-        <source>While in Pin Mode, you can refresh the Pin Mode layout by selecting "Reflow Pin" in the Rectangle Pro menu or executing the associated keyboard shortcut.</source>
-        <target state="new">While in Pin Mode, you can refresh the Pin Mode layout by selecting "Reflow Pin" in the Rectangle Pro menu or executing the associated keyboard shortcut.</target>
-        <note>Class = "NSTextFieldCell"; title = "While in Pin Mode, you can refresh the Pin Mode layout by selecting \"Reflow Pin\" in the Rectangle Pro menu or executing the associated keyboard shortcut."; ObjectID = "YGn-Wg-dba";</note>
-      </trans-unit>
-      <trans-unit id="YtT-Im-uj5.title" translate="no" xml:space="preserve">
-        <source>•</source>
-        <target state="new">•</target>
-        <note>Class = "NSTextFieldCell"; title = "•"; ObjectID = "YtT-Im-uj5";</note>
-      </trans-unit>
-      <trans-unit id="bMV-hm-tpT.title" translate="no" xml:space="preserve">
-        <source>•</source>
-        <target state="new">•</target>
-        <note>Class = "NSTextFieldCell"; title = "•"; ObjectID = "bMV-hm-tpT";</note>
-      </trans-unit>
-      <trans-unit id="bNu-rh-JEK.title" xml:space="preserve">
-        <source>Leave values blank to keep the current dimension of the window.</source>
-        <target state="new">Leave values blank to keep the current dimension of the window.</target>
-        <note>Class = "NSTextFieldCell"; title = "Leave values blank to keep the current dimension of the window."; ObjectID = "bNu-rh-JEK";</note>
-      </trans-unit>
-      <trans-unit id="bid-JU-FtK.title" translate="no" xml:space="preserve">
-        <source>2.</source>
-        <target state="new">2.</target>
-        <note>Class = "NSTextFieldCell"; title = "2."; ObjectID = "bid-JU-FtK";</note>
-      </trans-unit>
-      <trans-unit id="bnM-Eh-cAi.title" xml:space="preserve">
-        <source>Stash</source>
-        <target state="new">Stash</target>
-        <note>Class = "NSTextFieldCell"; title = "Stash"; ObjectID = "bnM-Eh-cAi";</note>
-      </trans-unit>
-      <trans-unit id="cpM-QA-gnX.title" translate="no" xml:space="preserve">
-        <source>•</source>
-        <target state="new">•</target>
-        <note>Class = "NSTextFieldCell"; title = "•"; ObjectID = "cpM-QA-gnX";</note>
-      </trans-unit>
-      <trans-unit id="dhO-dM-hRX.title" xml:space="preserve">
-        <source>In the Rectangle Pro menu, enable Pin Mode.</source>
-        <target state="new">In the Rectangle Pro menu, enable Pin Mode.</target>
-        <note>Class = "NSTextFieldCell"; title = "In the Rectangle Pro menu, enable Pin Mode."; ObjectID = "dhO-dM-hRX";</note>
-      </trans-unit>
-      <trans-unit id="ezs-6G-XBn.title" translate="no" xml:space="preserve">
-        <source>•</source>
-        <target state="new">•</target>
-        <note>Class = "NSTextFieldCell"; title = "•"; ObjectID = "ezs-6G-XBn";</note>
-      </trans-unit>
-      <trans-unit id="iWO-S0-JsD.title" translate="no" xml:space="preserve">
-        <source>•</source>
-        <target state="new">•</target>
-        <note>Class = "NSTextFieldCell"; title = "•"; ObjectID = "iWO-S0-JsD";</note>
-      </trans-unit>
-      <trans-unit id="ii1-dj-UDr.title" translate="no" xml:space="preserve">
-        <source>•</source>
-        <target state="new">•</target>
-        <note>Class = "NSTextFieldCell"; title = "•"; ObjectID = "ii1-dj-UDr";</note>
-      </trans-unit>
-      <trans-unit id="k41-B6-WId.title" translate="no" xml:space="preserve">
-        <source>•</source>
-        <target state="new">•</target>
-        <note>Class = "NSTextFieldCell"; title = "•"; ObjectID = "k41-B6-WId";</note>
-      </trans-unit>
-      <trans-unit id="kBL-C5-mQl.title" translate="no" xml:space="preserve">
-        <source>4.</source>
-        <target state="new">4.</target>
-        <note>Class = "NSTextFieldCell"; title = "4."; ObjectID = "kBL-C5-mQl";</note>
-      </trans-unit>
-      <trans-unit id="moN-uh-T54.title" translate="no" xml:space="preserve">
-        <source>Rectangle Pro</source>
-        <target state="new">Rectangle Pro</target>
-        <note>Class = "NSTextFieldCell"; title = "Rectangle Pro"; ObjectID = "moN-uh-T54";</note>
-      </trans-unit>
-      <trans-unit id="oRJ-Dg-xRi.title" xml:space="preserve">
-        <source>Select Custom Origin in the dropdown to also specify the X and Y bottom left origin of your window.</source>
-        <target state="new">Select Custom Origin in the dropdown to also specify the X and Y bottom left origin of your window.</target>
-        <note>Class = "NSTextFieldCell"; title = "Select Custom Origin in the dropdown to also specify the X and Y bottom left origin of your window."; ObjectID = "oRJ-Dg-xRi";</note>
-      </trans-unit>
-      <trans-unit id="p9j-pp-GAN.title" xml:space="preserve">
-        <source>Select Custom Origin in the dropdown to also specify the X and Y bottom left origin of your window.</source>
-        <target state="new">Select Custom Origin in the dropdown to also specify the X and Y bottom left origin of your window.</target>
-        <note>Class = "NSTextFieldCell"; title = "Select Custom Origin in the dropdown to also specify the X and Y bottom left origin of your window."; ObjectID = "p9j-pp-GAN";</note>
-      </trans-unit>
-      <trans-unit id="qxn-2u-k63.title" xml:space="preserve">
-        <source>Move your cursor to select a size/position</source>
-        <target state="new">Move your cursor to select a size/position</target>
-        <note>Class = "NSTextFieldCell"; title = "Move your cursor to select a size/position"; ObjectID = "qxn-2u-k63";</note>
-      </trans-unit>
-      <trans-unit id="s7k-if-5dX.title" xml:space="preserve">
-        <source>The Snap Panel</source>
-        <target state="new">The Snap Panel</target>
-        <note>Class = "NSTextFieldCell"; title = "The Snap Panel"; ObjectID = "s7k-if-5dX";</note>
-      </trans-unit>
-      <trans-unit id="sAm-yf-ZhS.title" xml:space="preserve">
-        <source>While moving the cursor up, down, left, or right across a window, press and release the configured modifier key to snap the window</source>
-        <target state="new">While moving the cursor up, down, left, or right across a window, press and release the configured modifier key to snap the window</target>
-        <note>Class = "NSTextFieldCell"; title = "While moving the cursor up, down, left, or right across a window, press and release the configured modifier key to snap the window"; ObjectID = "sAm-yf-ZhS";</note>
-      </trans-unit>
-      <trans-unit id="sQ0-rX-jlu.title" xml:space="preserve">
-        <source>The Window Throw is a quick and easy way to set the size and position of a window under the cursor, even if it's not frontmost.</source>
-        <target state="new">The Window Throw is a quick and easy way to set the size and position of a window under the cursor, even if it's not frontmost.</target>
-        <note>Class = "NSTextFieldCell"; title = "The Window Throw is a quick and easy way to set the size and position of a window under the cursor, even if it's not frontmost."; ObjectID = "sQ0-rX-jlu";</note>
-      </trans-unit>
-      <trans-unit id="svK-oQ-w84.title" xml:space="preserve">
-        <source>Stash Tabs</source>
-        <target state="new">Stash Tabs</target>
-        <note>Class = "NSTextFieldCell"; title = "Stash Tabs"; ObjectID = "svK-oQ-w84";</note>
-      </trans-unit>
-      <trans-unit id="tjy-BJ-o1t.title" xml:space="preserve">
-        <source>Try out the window throw</source>
-        <target state="new">Try out the window throw</target>
-        <note>Class = "NSTextFieldCell"; title = "Try out the window throw"; ObjectID = "tjy-BJ-o1t";</note>
-      </trans-unit>
-      <trans-unit id="uJQ-t9-Uc1.title" xml:space="preserve">
-        <source>Window Throw</source>
-        <target state="new">Window Throw</target>
-        <note>Class = "NSTextFieldCell"; title = "Window Throw"; ObjectID = "uJQ-t9-Uc1";</note>
-      </trans-unit>
-      <trans-unit id="v2i-Dl-DBs.title" xml:space="preserve">
-        <source>Arrange all of the apps in your workspace at once.
-
-You can select "Save current layout" in the menu to capture the layout for a display.</source>
-        <target state="new">Arrange all of the apps in your workspace at once.
-
-You can select "Save current layout" in the menu to capture the layout for a display.</target>
-        <note>Class = "NSTextFieldCell"; title = "Arrange all of the apps in your workspace at once.\n\nYou can select \"Save current layout\" in the menu to capture the layout for a display."; ObjectID = "v2i-Dl-DBs";</note>
-      </trans-unit>
-      <trans-unit id="wFs-MO-tzk.title" xml:space="preserve">
-        <source>There are a lot of scenarios that lead to stashed windows still showing some amount on the screen, unless "Hide stashed windows in the corner if left visible" is enabled.</source>
-        <target state="new">There are a lot of scenarios that lead to stashed windows still showing some amount on the screen, unless "Hide stashed windows in the corner if left visible" is enabled.</target>
-        <note>Class = "NSTextFieldCell"; title = "There are a lot of scenarios that lead to stashed windows still showing some amount on the screen, unless \"Hide stashed windows in the corner if left visible\" is enabled."; ObjectID = "wFs-MO-tzk";</note>
-      </trans-unit>
-      <trans-unit id="wbj-De-Bgu.title" xml:space="preserve">
-        <source>Place your cursor over a window</source>
-        <target state="new">Place your cursor over a window</target>
-        <note>Class = "NSTextFieldCell"; title = "Place your cursor over a window"; ObjectID = "wbj-De-Bgu";</note>
-      </trans-unit>
-      <trans-unit id="ww2-Y5-m6I.title" xml:space="preserve">
-        <source>Show App Icon on the tab</source>
-        <target state="new">Show App Icon on the tab</target>
-        <note>Class = "NSButtonCell"; title = "Show App Icon on the tab"; ObjectID = "ww2-Y5-m6I";</note>
-      </trans-unit>
-      <trans-unit id="xpV-nZ-OGT.title" translate="no" xml:space="preserve">
-        <source>2.</source>
-        <target state="new">2.</target>
-        <note>Class = "NSTextFieldCell"; title = "2."; ObjectID = "xpV-nZ-OGT";</note>
-      </trans-unit>
-      <trans-unit id="yYv-3N-pe9.title" translate="no" xml:space="preserve">
-        <source>•</source>
-        <target state="new">•</target>
-        <note>Class = "NSTextFieldCell"; title = "•"; ObjectID = "yYv-3N-pe9";</note>
-      </trans-unit>
-      <trans-unit id="yke-NG-7eT.title" xml:space="preserve">
-        <source>Display a tab corresponding to each stashed window. 
-
-This makes it easier to have multiple stashed windows on each side where only one window will be shown or hidden when the cursor is on the screen edge of a tab.</source>
-        <target state="new">Display a tab corresponding to each stashed window. 
-
-This makes it easier to have multiple stashed windows on each side where only one window will be shown or hidden when the cursor is on the screen edge of a tab.</target>
-        <note>Class = "NSTextFieldCell"; title = "Display a tab corresponding to each stashed window. \n\nThis makes it easier to have multiple stashed windows on each side where only one window will be shown or hidden when the cursor is on the screen edge of a tab."; ObjectID = "yke-NG-7eT";</note>
       </trans-unit>
     </body>
   </file>
@@ -4589,10 +3783,15 @@ This makes it easier to have multiple stashed windows on each side where only on
       <tool tool-id="com.apple.dt.xcode" tool-name="Xcode" tool-version="27.2" build-num="27B52"/>
     </header>
     <body>
-      <trans-unit id="" xml:space="preserve">
+      <trans-unit id="" translate="no" xml:space="preserve">
         <source/>
         <target state="new"/>
         <note/>
+      </trans-unit>
+      <trans-unit id="%@ %@ is ready to install" xml:space="preserve">
+        <source>%1$@ %2$@ is ready to install</source>
+        <target state="new">%1$@ %2$@ is ready to install</target>
+        <note>Title of the alert for a downloaded update. The arguments are the app name and the new version.</note>
       </trans-unit>
       <trans-unit id="%@ Display" xml:space="preserve">
         <source>%@ Display</source>
@@ -4603,6 +3802,11 @@ This makes it easier to have multiple stashed windows on each side where only on
         <source>%@ Execution</source>
         <target state="new">%@ Execution</target>
         <note from="auto-generated">A string that describes the display name of a custom action. The argument is a localized string that describes the ordinal position of the action in the parent's list of children.</note>
+      </trans-unit>
+      <trans-unit id="%@ cycles backwards through the configurations." xml:space="preserve">
+        <source>%@ cycles backwards through the configurations.</source>
+        <target state="new">%@ cycles backwards through the configurations.</target>
+        <note>Tooltip on the shortcut of a custom size &amp; position or layout with repetitions. The argument is the shortcut with Shift added, like ⇧⌃⌥K.</note>
       </trans-unit>
       <trans-unit id="%@ needs your permission to control your window positions" xml:space="preserve">
         <source>%@ needs your permission to control your window positions</source>
@@ -4639,6 +3843,67 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">-Display</target>
         <note from="auto-generated">Description of a screen state when a display is removed.</note>
       </trans-unit>
+      <trans-unit id="0.1 seconds" xml:space="preserve">
+        <source>0.1 seconds</source>
+        <target state="new">0.1 seconds</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="0.2 seconds" xml:space="preserve">
+        <source>0.2 seconds</source>
+        <target state="new">0.2 seconds</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="0.3 seconds" xml:space="preserve">
+        <source>0.3 seconds</source>
+        <target state="new">0.3 seconds</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="0.4 seconds" xml:space="preserve">
+        <source>0.4 seconds</source>
+        <target state="new">0.4 seconds</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="0.5 seconds" xml:space="preserve">
+        <source>0.5 seconds</source>
+        <target state="new">0.5 seconds</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="0.6 seconds" xml:space="preserve">
+        <source>0.6 seconds</source>
+        <target state="new">0.6 seconds</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="0.7 seconds" xml:space="preserve">
+        <source>0.7 seconds</source>
+        <target state="new">0.7 seconds</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="0.8 seconds" xml:space="preserve">
+        <source>0.8 seconds</source>
+        <target state="new">0.8 seconds</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="0.9 seconds" xml:space="preserve">
+        <source>0.9 seconds</source>
+        <target state="new">0.9 seconds</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="1. Place your cursor over a window&#10;2. Hold command and control &#10;3. Move your cursor&#10;4. Release command and control" xml:space="preserve">
+        <source>1. Place your cursor over a window
+2. Hold command and control 
+3. Move your cursor
+4. Release command and control</source>
+        <target state="new">1. Place your cursor over a window
+2. Hold command and control 
+3. Move your cursor
+4. Release command and control</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="1.0 seconds" xml:space="preserve">
+        <source>1.0 seconds</source>
+        <target state="new">1.0 seconds</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="&gt; 1 for pixels" xml:space="preserve">
         <source>&gt; 1 for pixels</source>
         <target state="new">&gt; 1 for pixels</target>
@@ -4649,10 +3914,20 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">About</target>
         <note/>
       </trans-unit>
+      <trans-unit id="About Pin Mode" xml:space="preserve">
+        <source>About Pin Mode</source>
+        <target state="new">About Pin Mode</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Absolute" xml:space="preserve">
         <source>Absolute</source>
         <target state="new">Absolute</target>
         <note>Adjective inserted into phrases such as "Choose Current %@ Dimensions:"; it must agree with the plural "dimensions".</note>
+      </trans-unit>
+      <trans-unit id="Across Display Settings" xml:space="preserve">
+        <source>Across Display Settings</source>
+        <target state="new">Across Display Settings</target>
+        <note/>
       </trans-unit>
       <trans-unit id="Activate" xml:space="preserve">
         <source>Activate</source>
@@ -4694,9 +3969,9 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">Additional Thirds</target>
         <note from="auto-generated">Display name for the WindowActionCategory.additionalThirds case.</note>
       </trans-unit>
-      <trans-unit id="Adjacent Windows" xml:space="preserve">
-        <source>Adjacent Windows</source>
-        <target state="new">Adjacent Windows</target>
+      <trans-unit id="Adjacent Adjustments" xml:space="preserve">
+        <source>Adjacent Adjustments</source>
+        <target state="new">Adjacent Adjustments</target>
         <note/>
       </trans-unit>
       <trans-unit id="Adjust windows when the Dock size or location is changed" xml:space="preserve">
@@ -4714,9 +3989,29 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">All Displays, %@ Dimensions…</target>
         <note/>
       </trans-unit>
+      <trans-unit id="All stash actions…" xml:space="preserve">
+        <source>All stash actions…</source>
+        <target state="new">All stash actions…</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Allow" xml:space="preserve">
+        <source>Allow</source>
+        <target state="new">Allow</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Allow Rectangle Pro URL action?" xml:space="preserve">
+        <source>Allow Rectangle Pro URL action?</source>
+        <target state="new">Allow Rectangle Pro URL action?</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Allow any shortcut in shortcut recording fields" xml:space="preserve">
         <source>Allow any shortcut in shortcut recording fields</source>
         <target state="new">Allow any shortcut in shortcut recording fields</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Allow window actions to share a shortcut" xml:space="preserve">
+        <source>Allow window actions to share a shortcut</source>
+        <target state="new">Allow window actions to share a shortcut</target>
         <note/>
       </trans-unit>
       <trans-unit id="Almost Maximize" xml:space="preserve">
@@ -4724,15 +4019,35 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">Almost Maximize</target>
         <note/>
       </trans-unit>
+      <trans-unit id="Also restore windows resized with Larger or Smaller" xml:space="preserve">
+        <source>Also restore windows resized with Larger or Smaller</source>
+        <target state="new">Also restore windows resized with Larger or Smaller</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Alternatively, you can use a mouse button, optionally combined with modifier keys." xml:space="preserve">
         <source>Alternatively, you can use a mouse button, optionally combined with modifier keys.</source>
         <target state="new">Alternatively, you can use a mouse button, optionally combined with modifier keys.</target>
         <note from="auto-generated">Text displayed in a message popover showing alternative ways to move a window.</note>
       </trans-unit>
+      <trans-unit id="An external source asked Rectangle Pro to perform &quot;%@&quot; on app bundle id &quot;%@&quot;. Allow?" xml:space="preserve">
+        <source>An external source asked Rectangle Pro to perform "%@" on app bundle id "%@". Allow?</source>
+        <target state="new">An external source asked Rectangle Pro to perform "%@" on app bundle id "%@". Allow?</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Animate footprint" xml:space="preserve">
         <source>Animate footprint</source>
         <target state="new">Animate footprint</target>
         <note from="auto-generated">A toggle to animate the footprint when snapping.</note>
+      </trans-unit>
+      <trans-unit id="Animate window movement" xml:space="preserve">
+        <source>Animate window movement</source>
+        <target state="new">Animate window movement</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Animate windows" xml:space="preserve">
+        <source>Animate windows</source>
+        <target state="new">Animate windows</target>
+        <note/>
       </trans-unit>
       <trans-unit id="Any" xml:space="preserve">
         <source>Any</source>
@@ -4752,6 +4067,11 @@ This makes it easier to have multiple stashed windows on each side where only on
       <trans-unit id="App Collate Right" xml:space="preserve">
         <source>App Collate Right</source>
         <target state="new">App Collate Right</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="App Icon Size" xml:space="preserve">
+        <source>App Icon Size</source>
+        <target state="new">App Icon Size</target>
         <note/>
       </trans-unit>
       <trans-unit id="App Left Half" xml:space="preserve">
@@ -4778,6 +4098,11 @@ This makes it easier to have multiple stashed windows on each side where only on
         <source>App Settings</source>
         <target state="new">App Settings</target>
         <note from="auto-generated">Title of the settings pane for app-related settings.</note>
+      </trans-unit>
+      <trans-unit id="Application" xml:space="preserve">
+        <source>Application</source>
+        <target state="new">Application</target>
+        <note/>
       </trans-unit>
       <trans-unit id="Applications" xml:space="preserve">
         <source>Applications</source>
@@ -4819,6 +4144,15 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">Are you sure you want to restore the default shortcuts and snap areas?</target>
         <note/>
       </trans-unit>
+      <trans-unit id="Arrange all of the apps in your workspace at once.&#10;&#10;You can select &quot;Save current layout&quot; in the menu to capture the layout for a display." xml:space="preserve">
+        <source>Arrange all of the apps in your workspace at once.
+
+You can select "Save current layout" in the menu to capture the layout for a display.</source>
+        <target state="new">Arrange all of the apps in your workspace at once.
+
+You can select "Save current layout" in the menu to capture the layout for a display.</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Automatically restore a display's layout when reconnected" xml:space="preserve">
         <source>Automatically restore a display's layout when reconnected</source>
         <target state="new">Automatically restore a display's layout when reconnected</target>
@@ -4828,6 +4162,16 @@ This makes it easier to have multiple stashed windows on each side where only on
         <source>Behavior</source>
         <target state="new">Behavior</target>
         <note from="auto-generated">The title of the settings pane for the behavior settings.</note>
+      </trans-unit>
+      <trans-unit id="Blur appearance" xml:space="preserve">
+        <source>Blur appearance</source>
+        <target state="new">Blur appearance</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Blur footprint" xml:space="preserve">
+        <source>Blur footprint</source>
+        <target state="new">Blur footprint</target>
+        <note/>
       </trans-unit>
       <trans-unit id="Bottom" xml:space="preserve">
         <source>Bottom</source>
@@ -4839,6 +4183,16 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">Bottom Center Left Eighth</target>
         <note/>
       </trans-unit>
+      <trans-unit id="Bottom Center Left Sixteenth" xml:space="preserve">
+        <source>Bottom Center Left Sixteenth</source>
+        <target state="new">Bottom Center Left Sixteenth</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Bottom Center Left Twelfth" xml:space="preserve">
+        <source>Bottom Center Left Twelfth</source>
+        <target state="new">Bottom Center Left Twelfth</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Bottom Center Ninth" xml:space="preserve">
         <source>Bottom Center Ninth</source>
         <target state="new">Bottom Center Ninth</target>
@@ -4847,6 +4201,16 @@ This makes it easier to have multiple stashed windows on each side where only on
       <trans-unit id="Bottom Center Right Eighth" xml:space="preserve">
         <source>Bottom Center Right Eighth</source>
         <target state="new">Bottom Center Right Eighth</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Bottom Center Right Sixteenth" xml:space="preserve">
+        <source>Bottom Center Right Sixteenth</source>
+        <target state="new">Bottom Center Right Sixteenth</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Bottom Center Right Twelfth" xml:space="preserve">
+        <source>Bottom Center Right Twelfth</source>
+        <target state="new">Bottom Center Right Twelfth</target>
         <note/>
       </trans-unit>
       <trans-unit id="Bottom Center Sixth" xml:space="preserve">
@@ -4874,9 +4238,19 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">Bottom Left Ninth</target>
         <note/>
       </trans-unit>
+      <trans-unit id="Bottom Left Sixteenth" xml:space="preserve">
+        <source>Bottom Left Sixteenth</source>
+        <target state="new">Bottom Left Sixteenth</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Bottom Left Sixth" xml:space="preserve">
         <source>Bottom Left Sixth</source>
         <target state="new">Bottom Left Sixth</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Bottom Left Twelfth" xml:space="preserve">
+        <source>Bottom Left Twelfth</source>
+        <target state="new">Bottom Left Twelfth</target>
         <note/>
       </trans-unit>
       <trans-unit id="Bottom Left Two Thirds" xml:space="preserve">
@@ -4899,9 +4273,19 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">Bottom Right Ninth</target>
         <note/>
       </trans-unit>
+      <trans-unit id="Bottom Right Sixteenth" xml:space="preserve">
+        <source>Bottom Right Sixteenth</source>
+        <target state="new">Bottom Right Sixteenth</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Bottom Right Sixth" xml:space="preserve">
         <source>Bottom Right Sixth</source>
         <target state="new">Bottom Right Sixth</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Bottom Right Twelfth" xml:space="preserve">
+        <source>Bottom Right Twelfth</source>
+        <target state="new">Bottom Right Twelfth</target>
         <note/>
       </trans-unit>
       <trans-unit id="Bottom Right Two Thirds" xml:space="preserve">
@@ -4919,9 +4303,24 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">Bottom Two Thirds</target>
         <note/>
       </trans-unit>
+      <trans-unit id="Bottom eighths from corners; thirds" xml:space="preserve">
+        <source>Bottom eighths from corners; thirds</source>
+        <target state="new">Bottom eighths from corners; thirds</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Bottom sixths from corners; thirds" xml:space="preserve">
         <source>Bottom sixths from corners; thirds</source>
         <target state="new">Bottom sixths from corners; thirds</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Bring forward the windows snapped to the same area as the focused window, one at a time" xml:space="preserve">
+        <source>Bring forward the windows snapped to the same area as the focused window, one at a time</source>
+        <target state="new">Bring forward the windows snapped to the same area as the focused window, one at a time</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Bring the app you want to pin frontmost" xml:space="preserve">
+        <source>Bring the app you want to pin frontmost</source>
+        <target state="new">Bring the app you want to pin frontmost</target>
         <note/>
       </trans-unit>
       <trans-unit id="Bring-front" xml:space="preserve">
@@ -5039,6 +4438,11 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">Close</target>
         <note/>
       </trans-unit>
+      <trans-unit id="Commands use the display containing the cursor instead of the window." xml:space="preserve">
+        <source>Commands use the display containing the cursor instead of the window.</source>
+        <target state="new">Commands use the display containing the cursor instead of the window.</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Configuration Updated" xml:space="preserve">
         <source>Configuration Updated</source>
         <target state="new">Configuration Updated</target>
@@ -5049,6 +4453,11 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">Configuration synchronized</target>
         <note from="auto-generated">Alert title when a user's configuration has been updated with their latest from iCloud.</note>
       </trans-unit>
+      <trans-unit id="Configure" xml:space="preserve">
+        <source>Configure</source>
+        <target state="new">Configure</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Configure Snap Targets in:" xml:space="preserve">
         <source>Configure Snap Targets in:</source>
         <target state="new">Configure Snap Targets in:</target>
@@ -5058,6 +4467,11 @@ This makes it easier to have multiple stashed windows on each side where only on
         <source>Configure for any number of displays.</source>
         <target state="new">Configure for any number of displays.</target>
         <note from="auto-generated">Description of the layout settings view, describing the app's ability to be configured for multiple displays.</note>
+      </trans-unit>
+      <trans-unit id="Configure the divide between side and corner actions" xml:space="preserve">
+        <source>Configure the divide between side and corner actions</source>
+        <target state="new">Configure the divide between side and corner actions</target>
+        <note/>
       </trans-unit>
       <trans-unit id="Conflict with macOS tiling" xml:space="preserve">
         <source>Conflict with macOS tiling</source>
@@ -5134,6 +4548,20 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">Custom Shortcuts</target>
         <note/>
       </trans-unit>
+      <trans-unit id="Custom Size &amp; Position" xml:space="preserve">
+        <source>Custom Size &amp; Position</source>
+        <target state="new">Custom Size &amp; Position</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Custom Sizes &amp; Positions and Layouts can be used as drag and drop targets for snapping.&#10;&#10;Drag a window to the target area to see the footprint and drop it to snap the window into place." xml:space="preserve">
+        <source>Custom Sizes &amp; Positions and Layouts can be used as drag and drop targets for snapping.
+
+Drag a window to the target area to see the footprint and drop it to snap the window into place.</source>
+        <target state="new">Custom Sizes &amp; Positions and Layouts can be used as drag and drop targets for snapping.
+
+Drag a window to the target area to see the footprint and drop it to snap the window into place.</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Custom, No Preset" xml:space="preserve">
         <source>Custom, No Preset</source>
         <target state="new">Custom, No Preset</target>
@@ -5154,6 +4582,16 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">Cycle Right Stash</target>
         <note/>
       </trans-unit>
+      <trans-unit id="Cycle Stacked Windows" xml:space="preserve">
+        <source>Cycle Stacked Windows</source>
+        <target state="new">Cycle Stacked Windows</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Cycle Stacked Windows Backward" xml:space="preserve">
+        <source>Cycle Stacked Windows Backward</source>
+        <target state="new">Cycle Stacked Windows Backward</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Cycle Stashed" xml:space="preserve">
         <source>Cycle Stashed</source>
         <target state="new">Cycle Stashed</target>
@@ -5164,9 +4602,24 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">Cycle Up Stash</target>
         <note/>
       </trans-unit>
-      <trans-unit id="Cycle sizes on half actions" xml:space="preserve">
-        <source>Cycle sizes on half actions</source>
-        <target state="new">Cycle sizes on half actions</target>
+      <trans-unit id="Cycle positions on quadrants, cycle sizes on side" xml:space="preserve">
+        <source>Cycle positions on quadrants, cycle sizes on side</source>
+        <target state="new">Cycle positions on quadrants, cycle sizes on side</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Cycle sizes on side actions" xml:space="preserve">
+        <source>Cycle sizes on side actions</source>
+        <target state="new">Cycle sizes on side actions</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Cycle stacked windows" xml:space="preserve">
+        <source>Cycle stacked windows</source>
+        <target state="new">Cycle stacked windows</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Cycle stacked windows backward" xml:space="preserve">
+        <source>Cycle stacked windows backward</source>
+        <target state="new">Cycle stacked windows backward</target>
         <note/>
       </trans-unit>
       <trans-unit id="Cycle through displays" xml:space="preserve">
@@ -5174,10 +4627,25 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">Cycle through displays</target>
         <note/>
       </trans-unit>
+      <trans-unit id="Cyclic corner shortcuts expand" xml:space="preserve">
+        <source>Cyclic corner shortcuts expand</source>
+        <target state="new">Cyclic corner shortcuts expand</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Dark" xml:space="preserve">
+        <source>Dark</source>
+        <target state="new">Dark</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Deactivate" xml:space="preserve">
         <source>Deactivate</source>
         <target state="new">Deactivate</target>
         <note from="auto-generated">A button that deactivates the current device.</note>
+      </trans-unit>
+      <trans-unit id="Decimal or fraction values less than 1 specify dimensions relative to the screen size." xml:space="preserve">
+        <source>Decimal or fraction values less than 1 specify dimensions relative to the screen size.</source>
+        <target state="new">Decimal or fraction values less than 1 specify dimensions relative to the screen size.</target>
+        <note/>
       </trans-unit>
       <trans-unit id="Delete" xml:space="preserve">
         <source>Delete</source>
@@ -5219,6 +4687,60 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">Display %1$lld, %2$@ Dimensions</target>
         <note from="auto-generated">The title for the button that displays the current layout for a specific screen and dimension type. The first argument is the screen index. The second argument is the dimension type.</note>
       </trans-unit>
+      <trans-unit id="Display 1" xml:space="preserve">
+        <source>Display 1</source>
+        <target state="new">Display 1</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Display 2" xml:space="preserve">
+        <source>Display 2</source>
+        <target state="new">Display 2</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Display 3" xml:space="preserve">
+        <source>Display 3</source>
+        <target state="new">Display 3</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Display 4" xml:space="preserve">
+        <source>Display 4</source>
+        <target state="new">Display 4</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Display 5" xml:space="preserve">
+        <source>Display 5</source>
+        <target state="new">Display 5</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Display 6" xml:space="preserve">
+        <source>Display 6</source>
+        <target state="new">Display 6</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Display 7" xml:space="preserve">
+        <source>Display 7</source>
+        <target state="new">Display 7</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Display 8" xml:space="preserve">
+        <source>Display 8</source>
+        <target state="new">Display 8</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Display 9" xml:space="preserve">
+        <source>Display 9</source>
+        <target state="new">Display 9</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Display a tab corresponding to each stashed window.&#10;&#10;This makes it easier to have multiple stashed windows on each side where only one window will be shown or hidden when the cursor is on the screen edge of a tab." xml:space="preserve">
+        <source>Display a tab corresponding to each stashed window.
+
+This makes it easier to have multiple stashed windows on each side where only one window will be shown or hidden when the cursor is on the screen edge of a tab.</source>
+        <target state="new">Display a tab corresponding to each stashed window.
+
+This makes it easier to have multiple stashed windows on each side where only one window will be shown or hidden when the cursor is on the screen edge of a tab.</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Do nothing" xml:space="preserve">
         <source>Do nothing</source>
         <target state="new">Do nothing</target>
@@ -5228,6 +4750,11 @@ This makes it easier to have multiple stashed windows on each side where only on
         <source>Do you want to import your existing iCloud configuration?</source>
         <target state="new">Do you want to import your existing iCloud configuration?</target>
         <note from="auto-generated">Question to ask the user when they have an existing iCloud configuration and want to import it.</note>
+      </trans-unit>
+      <trans-unit id="Does nothing" xml:space="preserve">
+        <source>Does nothing</source>
+        <target state="new">Does nothing</target>
+        <note/>
       </trans-unit>
       <trans-unit id="Don't show this again" xml:space="preserve">
         <source>Don't show this again</source>
@@ -5257,6 +4784,15 @@ This makes it easier to have multiple stashed windows on each side where only on
       <trans-unit id="Double-click window title bar to maximize/restore" xml:space="preserve">
         <source>Double-click window title bar to maximize/restore</source>
         <target state="new">Double-click window title bar to maximize/restore</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Drag a window to make the Snap Panel appear.&#10;&#10;Place your cursor over an item in the panel and release to snap." xml:space="preserve">
+        <source>Drag a window to make the Snap Panel appear.
+
+Place your cursor over an item in the panel and release to snap.</source>
+        <target state="new">Drag a window to make the Snap Panel appear.
+
+Place your cursor over an item in the panel and release to snap.</target>
         <note/>
       </trans-unit>
       <trans-unit id="Drag to screen edge tiling is enabled in both %@ and macOS." xml:space="preserve">
@@ -5318,6 +4854,21 @@ This makes it easier to have multiple stashed windows on each side where only on
         <source>Export Config</source>
         <target state="new">Export Config</target>
         <note from="auto-generated">A button that exports the</note>
+      </trans-unit>
+      <trans-unit id="Extras" xml:space="preserve">
+        <source>Extras</source>
+        <target state="translated">Extras</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Fifth Vertical Eighth" xml:space="preserve">
+        <source>Fifth Vertical Eighth</source>
+        <target state="new">Fifth Vertical Eighth</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Fifth Vertical Sixth" xml:space="preserve">
+        <source>Fifth Vertical Sixth</source>
+        <target state="new">Fifth Vertical Sixth</target>
+        <note/>
       </trans-unit>
       <trans-unit id="Fifths" xml:space="preserve">
         <source>Fifths</source>
@@ -5389,6 +4940,16 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">First Two Thirds</target>
         <note/>
       </trans-unit>
+      <trans-unit id="First Vertical Eighth" xml:space="preserve">
+        <source>First Vertical Eighth</source>
+        <target state="new">First Vertical Eighth</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="First Vertical Sixth" xml:space="preserve">
+        <source>First Vertical Sixth</source>
+        <target state="new">First Vertical Sixth</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="First press and release the modifier key(s) then press and release the remaining key, to avoid triggering the shortcut." xml:space="preserve">
         <source>First press and release the modifier key(s) then press and release the remaining key, to avoid triggering the shortcut.</source>
         <target state="new">First press and release the modifier key(s) then press and release the remaining key, to avoid triggering the shortcut.</target>
@@ -5399,14 +4960,34 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">Focus window under cursor</target>
         <note/>
       </trans-unit>
+      <trans-unit id="Follow System" xml:space="preserve">
+        <source>Follow System</source>
+        <target state="new">Follow System</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="For example, first will be top instead of left." xml:space="preserve">
         <source>For example, first will be top instead of left.</source>
         <target state="new">For example, first will be top instead of left.</target>
         <note from="auto-generated">Description of the behavior of thirds on portrait displays.</note>
       </trans-unit>
+      <trans-unit id="For the window list and the cycle shortcuts. When off, windows stacked at the same top-left position count whatever their size" xml:space="preserve">
+        <source>For the window list and the cycle shortcuts. When off, windows stacked at the same top-left position count whatever their size</source>
+        <target state="new">For the window list and the cycle shortcuts. When off, windows stacked at the same top-left position count whatever their size</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Fourth Fifth" xml:space="preserve">
         <source>Fourth Fifth</source>
         <target state="new">Fourth Fifth</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Fourth Vertical Eighth" xml:space="preserve">
+        <source>Fourth Vertical Eighth</source>
+        <target state="new">Fourth Vertical Eighth</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Fourth Vertical Sixth" xml:space="preserve">
+        <source>Fourth Vertical Sixth</source>
+        <target state="new">Fourth Vertical Sixth</target>
         <note/>
       </trans-unit>
       <trans-unit id="Fourths" xml:space="preserve">
@@ -5469,15 +5050,15 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">Halve Width Right</target>
         <note/>
       </trans-unit>
-      <trans-unit id="Halves" xml:space="preserve">
-        <source>Halves</source>
-        <target state="new">Halves</target>
-        <note from="auto-generated">Name of the WindowActionCategory enum case.</note>
-      </trans-unit>
       <trans-unit id="Haptic feedback" xml:space="preserve">
         <source>Haptic feedback</source>
         <target state="new">Haptic feedback</target>
         <note from="auto-generated">A toggle to enable haptic feedback when snapping windows.</note>
+      </trans-unit>
+      <trans-unit id="Height Step (px)" xml:space="preserve">
+        <source>Height Step (px)</source>
+        <target state="new">Height Step (px)</target>
+        <note from="auto-generated">Label for the height step size text field in the SizeStepSettingsView.</note>
       </trans-unit>
       <trans-unit id="Hide All" xml:space="preserve">
         <source>Hide All</source>
@@ -5489,10 +5070,34 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">Hide App</target>
         <note/>
       </trans-unit>
+      <trans-unit id="Hide a stashed window…" xml:space="preserve">
+        <source>Hide a stashed window…</source>
+        <target state="new">Hide a stashed window…</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Hide menu bar icon" xml:space="preserve">
         <source>Hide menu bar icon</source>
         <target state="new">Hide menu bar icon</target>
         <note from="auto-generated">A toggle that</note>
+      </trans-unit>
+      <trans-unit id="Hide stashed windows in the corner if left visible" xml:space="preserve">
+        <source>Hide stashed windows in the corner if left visible</source>
+        <target state="new">Hide stashed windows in the corner if left visible</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Hide windows on the edge of the screen and unhide them by moving the cursor to the screen edge" xml:space="preserve">
+        <source>Hide windows on the edge of the screen and unhide them by moving the cursor to the screen edge</source>
+        <target state="new">Hide windows on the edge of the screen and unhide them by moving the cursor to the screen edge</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Hide windows on the edge of the screen and unhide them by moving the cursor to the screen edge where the window was hidden.&#10;&#10;This concept came from an excellent app called Tuck by Irradiated Software." xml:space="preserve">
+        <source>Hide windows on the edge of the screen and unhide them by moving the cursor to the screen edge where the window was hidden.
+
+This concept came from an excellent app called Tuck by Irradiated Software.</source>
+        <target state="new">Hide windows on the edge of the screen and unhide them by moving the cursor to the screen edge where the window was hidden.
+
+This concept came from an excellent app called Tuck by Irradiated Software.</target>
+        <note/>
       </trans-unit>
       <trans-unit id="Hide-other-apps" xml:space="preserve">
         <source>Hide-other-apps</source>
@@ -5504,10 +5109,40 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">Hold any modifier key or use the window menu for default macOS behavior</target>
         <note/>
       </trans-unit>
+      <trans-unit id="Hold the configured modifiers or mouse button, or execute a configured trackpad gesture" xml:space="preserve">
+        <source>Hold the configured modifiers or mouse button, or execute a configured trackpad gesture</source>
+        <target state="new">Hold the configured modifiers or mouse button, or execute a configured trackpad gesture</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Hold your configured modifier keys and drag to move or resize the window under your cursor." xml:space="preserve">
         <source>Hold your configured modifier keys and drag to move or resize the window under your cursor.</source>
         <target state="new">Hold your configured modifier keys and drag to move or resize the window under your cursor.</target>
         <note from="auto-generated">Text displayed in a message popover that explains how to move or resize a window using the mouse.</note>
+      </trans-unit>
+      <trans-unit id="Hold ⇧ while pressing the layout's shortcut to cycle backwards through the configurations." xml:space="preserve">
+        <source>Hold ⇧ while pressing the layout's shortcut to cycle backwards through the configurations.</source>
+        <target state="new">Hold ⇧ while pressing the layout's shortcut to cycle backwards through the configurations.</target>
+        <note>Layouts info page: holding Shift while pressing a layout's shortcut steps backward through its repetitions.</note>
+      </trans-unit>
+      <trans-unit id="Hold ⇧ while pressing the shortcut to cycle backwards through the configurations." xml:space="preserve">
+        <source>Hold ⇧ while pressing the shortcut to cycle backwards through the configurations.</source>
+        <target state="new">Hold ⇧ while pressing the shortcut to cycle backwards through the configurations.</target>
+        <note>Custom Size &amp; Position info page: holding Shift while pressing the shortcut steps backward through its repetitions.</note>
+      </trans-unit>
+      <trans-unit id="Hold ⇧ with a custom or layout shortcut to cycle backwards" xml:space="preserve">
+        <source>Hold ⇧ with a custom or layout shortcut to cycle backwards</source>
+        <target state="new">Hold ⇧ with a custom or layout shortcut to cycle backwards</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Horizontal (L/R, %)" xml:space="preserve">
+        <source>Horizontal (L/R, %)</source>
+        <target state="new">Horizontal (L/R, %)</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Hover cursor near the top left corner of a window to show the list" xml:space="preserve">
+        <source>Hover cursor near the top left corner of a window to show the list</source>
+        <target state="new">Hover cursor near the top left corner of a window to show the list</target>
+        <note/>
       </trans-unit>
       <trans-unit id="If %@ is not moving and resizing windows for one particular app, then try relaunching that app. If it is not working for all apps, then it's likely that the accessibility permissions for %@ in macOS are out of sync." xml:space="preserve">
         <source>If %1$@ is not moving and resizing windows for one particular app, then try restarting that app. If it is not working for all apps, then it's likely that the accessibility permissions for %2$@ in macOS are out of sync.</source>
@@ -5517,6 +5152,11 @@ This makes it easier to have multiple stashed windows on each side where only on
       <trans-unit id="If the area is too small, recent apps will be hidden" xml:space="preserve">
         <source>If the area is too small, recent apps will be hidden</source>
         <target state="new">If the area is too small, recent apps will be hidden</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="If you find that your stashed windows often overlap, try turning on &quot;Tabs&quot; to get cursor areas that don't overlap." xml:space="preserve">
+        <source>If you find that your stashed windows often overlap, try turning on "Tabs" to get cursor areas that don't overlap.</source>
+        <target state="new">If you find that your stashed windows often overlap, try turning on "Tabs" to get cursor areas that don't overlap.</target>
         <note/>
       </trans-unit>
       <trans-unit id="If you have configured a different shortcut for &quot;Move left a space&quot; in macOS, enter it below." xml:space="preserve">
@@ -5544,10 +5184,58 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">Ignore displays when moving to the next or previous display</target>
         <note from="auto-generated">Title of a window that allows the user to select which displays should be ignored when moving to the next or previous display.</note>
       </trans-unit>
+      <trans-unit id="Immediately" xml:space="preserve">
+        <source>Immediately</source>
+        <target state="new">Immediately</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Import Config" xml:space="preserve">
         <source>Import Config</source>
         <target state="new">Import Config</target>
         <note from="auto-generated">A button that imports a</note>
+      </trans-unit>
+      <trans-unit id="In order to be used as a snap target:&#10;1. Width and height must be defined.&#10;2. Custom positions must have X and Y defined.&#10;3. The specified display must not be next or previous." xml:space="preserve">
+        <source>In order to be used as a snap target:
+1. Width and height must be defined.
+2. Custom positions must have X and Y defined.
+3. The specified display must not be next or previous.</source>
+        <target state="new">In order to be used as a snap target:
+1. Width and height must be defined.
+2. Custom positions must have X and Y defined.
+3. The specified display must not be next or previous.</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="In the Rectangle Pro menu, enable Pin Mode." xml:space="preserve">
+        <source>In the Rectangle Pro menu, enable Pin Mode.</source>
+        <target state="new">In the Rectangle Pro menu, enable Pin Mode.</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="In the Rectangle Pro menu, select&#10;&quot;Pin [Application]&quot;" xml:space="preserve">
+        <source>In the Rectangle Pro menu, select
+"Pin [Application]"</source>
+        <target state="new">In the Rectangle Pro menu, select
+"Pin [Application]"</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Install and Relaunch" xml:space="preserve">
+        <source>Install and Relaunch</source>
+        <target state="new">Install and Relaunch</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="It has been downloaded and will be installed the next time %@ quits or relaunches." xml:space="preserve">
+        <source>It has been downloaded and will be installed the next time %@ quits or relaunches.</source>
+        <target state="new">It has been downloaded and will be installed the next time %@ quits or relaunches.</target>
+        <note>Message of the alert for a downloaded update. The argument is the app name.</note>
+      </trans-unit>
+      <trans-unit id="Keep a chosen application visible on the right side of your primary screen at all times" xml:space="preserve">
+        <source>Keep a chosen application visible on the right side of your primary screen at all times</source>
+        <target state="new">Keep a chosen application visible on the right side of your primary screen at all times</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Keep a chosen application visible on the side of your primary screen at all times (Todo Mode in Rectangle)" xml:space="preserve">
+        <source>Keep a chosen application visible on the side of your primary screen at all times (Todo Mode in Rectangle)</source>
+        <target state="new">Keep a chosen application visible on the side of your primary screen at all times (Todo Mode in Rectangle)</target>
+        <note/>
       </trans-unit>
       <trans-unit id="Keyboard Shortcuts" xml:space="preserve">
         <source>Keyboard Shortcuts</source>
@@ -5614,10 +5302,30 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">Last Two Thirds</target>
         <note/>
       </trans-unit>
+      <trans-unit id="Last Vertical Eighth" xml:space="preserve">
+        <source>Last Vertical Eighth</source>
+        <target state="new">Last Vertical Eighth</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Last Vertical Sixth" xml:space="preserve">
+        <source>Last Vertical Sixth</source>
+        <target state="new">Last Vertical Sixth</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Later" xml:space="preserve">
+        <source>Later</source>
+        <target state="new">Later</target>
+        <note from="auto-generated">Label for the "Later" button in the ready-to-install alert.</note>
+      </trans-unit>
       <trans-unit id="Launch" xml:space="preserve">
         <source>Launch</source>
         <target state="new">Launch</target>
         <note from="auto-generated">Action to launch other applications.</note>
+      </trans-unit>
+      <trans-unit id="Launch Rectangle Pro on login" xml:space="preserve">
+        <source>Launch Rectangle Pro on login</source>
+        <target state="new">Launch Rectangle Pro on login</target>
+        <note/>
       </trans-unit>
       <trans-unit id="Launch on login" xml:space="preserve">
         <source>Launch on login</source>
@@ -5633,6 +5341,16 @@ This makes it easier to have multiple stashed windows on each side where only on
         <source>Layouts</source>
         <target state="new">Layouts</target>
         <note from="auto-generated">Title of the settings pane for customizing application layouts.</note>
+      </trans-unit>
+      <trans-unit id="Leave space for tabs when placing windows" xml:space="preserve">
+        <source>Leave space for tabs when placing windows</source>
+        <target state="new">Leave space for tabs when placing windows</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Leave values blank to keep the current dimension of the window." xml:space="preserve">
+        <source>Leave values blank to keep the current dimension of the window.</source>
+        <target state="new">Leave values blank to keep the current dimension of the window.</target>
+        <note/>
       </trans-unit>
       <trans-unit id="Left" xml:space="preserve">
         <source>Left</source>
@@ -5654,15 +5372,15 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">Left</target>
         <note>Name of the window action that moves the window to the left half of the screen. Separate from the "Left" position label so translations can say half.</note>
       </trans-unit>
-      <trans-unit id="Left half, top/bottom half near corners" xml:space="preserve">
-        <source>Left half, top/bottom half near corners</source>
-        <target state="new">Left half, top/bottom half near corners</target>
-        <note from="auto-generated">Display name for the compound snap area where the user can drag the cursor to the left or right, and the top or bottom of the screen.</note>
+      <trans-unit id="Left or right side" xml:space="preserve">
+        <source>Left or right side</source>
+        <target state="new">Left or right side</target>
+        <note/>
       </trans-unit>
-      <trans-unit id="Left or right half" xml:space="preserve">
-        <source>Left or right half</source>
-        <target state="new">Left or right half</target>
-        <note from="auto-generated">Display name for the compound snap area where the user can choose between left and right half.</note>
+      <trans-unit id="Left side, top/bottom side near corners" xml:space="preserve">
+        <source>Left side, top/bottom side near corners</source>
+        <target state="new">Left side, top/bottom side near corners</target>
+        <note/>
       </trans-unit>
       <trans-unit id="License Code:" xml:space="preserve">
         <source>License Code:</source>
@@ -5679,6 +5397,16 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">License activation not found</target>
         <note from="auto-generated">Alert message when a license activation cannot be found.</note>
       </trans-unit>
+      <trans-unit id="Light" xml:space="preserve">
+        <source>Light</source>
+        <target state="new">Light</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Liquid Glass for Blur footprint" xml:space="preserve">
+        <source>Liquid Glass for Blur footprint</source>
+        <target state="new">Liquid Glass for Blur footprint</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Location of Snap Panel" xml:space="preserve">
         <source>Location of Snap Panel</source>
         <target state="new">Location of Snap Panel</target>
@@ -5688,6 +5416,39 @@ This makes it easier to have multiple stashed windows on each side where only on
         <source>Loosely Matches</source>
         <target state="new">Loosely Matches</target>
         <note from="auto-generated">Description of a title matching mode that allows for partial matches.</note>
+      </trans-unit>
+      <trans-unit id="Lower Middle Center Left Sixteenth" xml:space="preserve">
+        <source>Lower Middle Center Left Sixteenth</source>
+        <target state="new">Lower Middle Center Left Sixteenth</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Lower Middle Center Right Sixteenth" xml:space="preserve">
+        <source>Lower Middle Center Right Sixteenth</source>
+        <target state="new">Lower Middle Center Right Sixteenth</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Lower Middle Left Sixteenth" xml:space="preserve">
+        <source>Lower Middle Left Sixteenth</source>
+        <target state="new">Lower Middle Left Sixteenth</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Lower Middle Right Sixteenth" xml:space="preserve">
+        <source>Lower Middle Right Sixteenth</source>
+        <target state="new">Lower Middle Right Sixteenth</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Make your own shortcuts for other sizes and positions.&#10;&#10;Configure sizes and positions per display or on repeat of the shortcut.&#10;&#10;You can assign a keyboard shortcut or select these custom configurations for the window throw or long throw." xml:space="preserve">
+        <source>Make your own shortcuts for other sizes and positions.
+
+Configure sizes and positions per display or on repeat of the shortcut.
+
+You can assign a keyboard shortcut or select these custom configurations for the window throw or long throw.</source>
+        <target state="new">Make your own shortcuts for other sizes and positions.
+
+Configure sizes and positions per display or on repeat of the shortcut.
+
+You can assign a keyboard shortcut or select these custom configurations for the window throw or long throw.</target>
+        <note/>
       </trans-unit>
       <trans-unit id="Make your own shortcuts." xml:space="preserve">
         <source>Make your own shortcuts.</source>
@@ -5709,9 +5470,24 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">Maximize Height</target>
         <note/>
       </trans-unit>
+      <trans-unit id="Maximize Settings" xml:space="preserve">
+        <source>Maximize Settings</source>
+        <target state="new">Maximize Settings</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Maximize Width" xml:space="preserve">
         <source>Maximize Width</source>
         <target state="new">Maximize Width</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Maximum windows per column" xml:space="preserve">
+        <source>Maximum windows per column</source>
+        <target state="new">Maximum windows per column</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Maximum windows per row" xml:space="preserve">
+        <source>Maximum windows per row</source>
+        <target state="new">Maximum windows per row</target>
         <note/>
       </trans-unit>
       <trans-unit id="Menu" xml:space="preserve">
@@ -5724,9 +5500,19 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">Menu bar icon</target>
         <note from="auto-generated">A label for the</note>
       </trans-unit>
+      <trans-unit id="Middle Center Left Twelfth" xml:space="preserve">
+        <source>Middle Center Left Twelfth</source>
+        <target state="new">Middle Center Left Twelfth</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Middle Center Ninth" xml:space="preserve">
         <source>Middle Center Ninth</source>
         <target state="new">Middle Center Ninth</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Middle Center Right Twelfth" xml:space="preserve">
+        <source>Middle Center Right Twelfth</source>
+        <target state="new">Middle Center Right Twelfth</target>
         <note/>
       </trans-unit>
       <trans-unit id="Middle Left Ninth" xml:space="preserve">
@@ -5734,9 +5520,19 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">Middle Left Ninth</target>
         <note/>
       </trans-unit>
+      <trans-unit id="Middle Left Twelfth" xml:space="preserve">
+        <source>Middle Left Twelfth</source>
+        <target state="new">Middle Left Twelfth</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Middle Right Ninth" xml:space="preserve">
         <source>Middle Right Ninth</source>
         <target state="new">Middle Right Ninth</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Middle Right Twelfth" xml:space="preserve">
+        <source>Middle Right Twelfth</source>
+        <target state="new">Middle Right Twelfth</target>
         <note/>
       </trans-unit>
       <trans-unit id="Minimize" xml:space="preserve">
@@ -5749,6 +5545,26 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">Minimize-other-apps</target>
         <note from="auto-generated">Text describing the action of minimizing other applications.</note>
       </trans-unit>
+      <trans-unit id="Minimum Cursor Travel Distance" xml:space="preserve">
+        <source>Minimum Cursor Travel Distance</source>
+        <target state="new">Minimum Cursor Travel Distance</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Minimum Height" xml:space="preserve">
+        <source>Minimum Height</source>
+        <target state="new">Minimum Height</target>
+        <note from="auto-generated">Label for the minimum height text field in the SizeSettingsView.</note>
+      </trans-unit>
+      <trans-unit id="Minimum Width" xml:space="preserve">
+        <source>Minimum Width</source>
+        <target state="new">Minimum Width</target>
+        <note from="auto-generated">Label for the minimum width text field in the SizeSettingsView.</note>
+      </trans-unit>
+      <trans-unit id="Minimum window size reached" xml:space="preserve">
+        <source>Minimum window size reached</source>
+        <target state="translated">Minimum window size reached</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Missing Information" xml:space="preserve">
         <source>Missing Information</source>
         <target state="new">Missing Information</target>
@@ -5758,6 +5574,11 @@ This makes it easier to have multiple stashed windows on each side where only on
         <source>Most windows cannot be moved above the menu bar, so the stash animation will only move them to the top of the screen.</source>
         <target state="new">Most windows cannot be moved above the menu bar, so the stash animation will only move them to the top of the screen.</target>
         <note from="auto-generated">Text for the stashUp case in WindowAction.</note>
+      </trans-unit>
+      <trans-unit id="Mouse button shortcuts act on the window under the pointer" xml:space="preserve">
+        <source>Mouse button shortcuts act on the window under the pointer</source>
+        <target state="new">Mouse button shortcuts act on the window under the pointer</target>
+        <note/>
       </trans-unit>
       <trans-unit id="Move" xml:space="preserve">
         <source>Move</source>
@@ -5779,14 +5600,24 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">Move to Center</target>
         <note/>
       </trans-unit>
-      <trans-unit id="Move to adjacent display on left or right" xml:space="preserve">
-        <source>Move to adjacent display on left or right</source>
-        <target state="new">Move to adjacent display on left or right</target>
+      <trans-unit id="Move to adjacent display on side actions" xml:space="preserve">
+        <source>Move to adjacent display on side actions</source>
+        <target state="new">Move to adjacent display on side actions</target>
         <note/>
       </trans-unit>
-      <trans-unit id="Move to adjacent on left/right, or cycle size on half" xml:space="preserve">
-        <source>Move to adjacent on left/right, or cycle size on half</source>
-        <target state="new">Move to adjacent on left/right, or cycle size on half</target>
+      <trans-unit id="Move to adjacent display on side actions and cycle size at final edge" xml:space="preserve">
+        <source>Move to adjacent display on side actions and cycle size at final edge</source>
+        <target state="new">Move to adjacent display on side actions and cycle size at final edge</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Move window to display where cursor is" xml:space="preserve">
+        <source>Move window to display where cursor is</source>
+        <target state="new">Move window to display where cursor is</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Move your cursor to select a size/position" xml:space="preserve">
+        <source>Move your cursor to select a size/position</source>
+        <target state="new">Move your cursor to select a size/position</target>
         <note/>
       </trans-unit>
       <trans-unit id="Multiple Windows" xml:space="preserve">
@@ -5914,6 +5745,11 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">Numeric fields can be:</target>
         <note from="auto-generated">Description of the numeric fields that can be entered in the Custom Shortcut editor.</note>
       </trans-unit>
+      <trans-unit id="Offset window position on overlap" xml:space="preserve">
+        <source>Offset window position on overlap</source>
+        <target state="new">Offset window position on overlap</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Oldest license activation removed" xml:space="preserve">
         <source>Oldest license activation removed</source>
         <target state="new">Oldest license activation removed</target>
@@ -5949,6 +5785,11 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">Only show Snap Targets while pressing</target>
         <note>Followed by a modifier key recorder</note>
       </trans-unit>
+      <trans-unit id="Only stack windows of the same size" xml:space="preserve">
+        <source>Only stack windows of the same size</source>
+        <target state="new">Only stack windows of the same size</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Open Settings…" xml:space="preserve">
         <source>Open Settings…</source>
         <target state="new">Open Settings…</target>
@@ -5979,6 +5820,16 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">Pin %@</target>
         <note from="auto-generated">Text for a menu item that pins a specific app. The argument is the name of the app.</note>
       </trans-unit>
+      <trans-unit id="Pin %@ Below" xml:space="preserve">
+        <source>Pin %@ Below</source>
+        <target state="new">Pin %@ Below</target>
+        <note>Menu item: pins the frontmost window below the pinned window in the Pin Mode sidebar. The argument is the name of the app.</note>
+      </trans-unit>
+      <trans-unit id="Pin / Unpin" xml:space="preserve">
+        <source>Pin / Unpin</source>
+        <target state="new">Pin / Unpin</target>
+        <note>Shortcut action: pins the frontmost app, or unpins it when it is pinned</note>
+      </trans-unit>
       <trans-unit id="Pin Left" xml:space="preserve">
         <source>Pin Left</source>
         <target state="new">Pin Left</target>
@@ -6004,6 +5855,16 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">Pin frontmost.app</target>
         <note from="auto-generated">Text for a menu item that pins the frontmost application.</note>
       </trans-unit>
+      <trans-unit id="Pinned app width" xml:space="preserve">
+        <source>Pinned app width</source>
+        <target state="new">Pinned app width</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Place your cursor over a window" xml:space="preserve">
+        <source>Place your cursor over a window</source>
+        <target state="new">Place your cursor over a window</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Please enter both your email address and license code." xml:space="preserve">
         <source>Please enter both your email address and license code.</source>
         <target state="new">Please enter both your email address and license code.</target>
@@ -6023,6 +5884,31 @@ This makes it easier to have multiple stashed windows on each side where only on
         <source>Potential window manager conflict: %@</source>
         <target state="new">Potential window manager conflict: %@</target>
         <note from="auto-generated">A question for a system alert. The argument is the name of the conflicting application.</note>
+      </trans-unit>
+      <trans-unit id="Preserve maximize state when moving across displays" xml:space="preserve">
+        <source>Preserve maximize state when moving across displays</source>
+        <target state="new">Preserve maximize state when moving across displays</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Preserve side axis size for half actions, similar to Windows" xml:space="preserve">
+        <source>Preserve side axis size for half actions, similar to Windows</source>
+        <target state="new">Preserve side axis size for half actions, similar to Windows</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Press the ＋ on an existing app configuration to add another configuration per display or on repeat of the shortcut." xml:space="preserve">
+        <source>Press the ＋ on an existing app configuration to add another configuration per display or on repeat of the shortcut.</source>
+        <target state="new">Press the ＋ on an existing app configuration to add another configuration per display or on repeat of the shortcut.</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Press the ＋ on an existing app configuration to add another configuration that will be executed on the corresponding subsequent shortcut keypress." xml:space="preserve">
+        <source>Press the ＋ on an existing app configuration to add another configuration that will be executed on the corresponding subsequent shortcut keypress.</source>
+        <target state="new">Press the ＋ on an existing app configuration to add another configuration that will be executed on the corresponding subsequent shortcut keypress.</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Pressing a shared shortcut again runs the next action" xml:space="preserve">
+        <source>Pressing a shared shortcut again runs the next action</source>
+        <target state="new">Pressing a shared shortcut again runs the next action</target>
+        <note/>
       </trans-unit>
       <trans-unit id="Prev Display Centered" xml:space="preserve">
         <source>Prev Display Centered</source>
@@ -6104,6 +5990,16 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">Reflow Pin</target>
         <note from="auto-generated">Text for a menu item that triggers the reflow of pinned windows.</note>
       </trans-unit>
+      <trans-unit id="Reflow pin" xml:space="preserve">
+        <source>Reflow pin</source>
+        <target state="new">Reflow pin</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Refused to load %@.json" xml:space="preserve">
+        <source>Refused to load %@.json</source>
+        <target state="new">Refused to load %@.json</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Regex" xml:space="preserve">
         <source>Regex</source>
         <target state="new">Regex</target>
@@ -6122,6 +6018,16 @@ This makes it easier to have multiple stashed windows on each side where only on
       <trans-unit id="Relaunching the app on wake is only necessary if trackpad gestures do not work upon wake from sleep." xml:space="preserve">
         <source>Relaunching the app on wake is only necessary if trackpad gestures do not work upon wake from sleep.</source>
         <target state="new">Relaunching the app on wake is only necessary if trackpad gestures do not work upon wake from sleep.</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Release Notes" xml:space="preserve">
+        <source>Release Notes</source>
+        <target state="new">Release Notes</target>
+        <note from="auto-generated">Button title to open the release notes.</note>
+      </trans-unit>
+      <trans-unit id="Release the modifiers, mouse button, or touch from trackpad to snap the window into place" xml:space="preserve">
+        <source>Release the modifiers, mouse button, or touch from trackpad to snap the window into place</source>
+        <target state="new">Release the modifiers, mouse button, or touch from trackpad to snap the window into place</target>
         <note/>
       </trans-unit>
       <trans-unit id="Remove" xml:space="preserve">
@@ -6149,9 +6055,19 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">Remove Oldest License Activation</target>
         <note from="auto-generated">A sheet</note>
       </trans-unit>
+      <trans-unit id="Remove gap on top screen edge" xml:space="preserve">
+        <source>Remove gap on top screen edge</source>
+        <target state="new">Remove gap on top screen edge</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Repeated commands" xml:space="preserve">
         <source>Repeated commands</source>
         <target state="new">Repeated commands</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Repeating Maximize" xml:space="preserve">
+        <source>Repeating Maximize</source>
+        <target state="new">Repeating Maximize</target>
         <note/>
       </trans-unit>
       <trans-unit id="Reset permissions and relaunch" xml:space="preserve">
@@ -6167,6 +6083,11 @@ This makes it easier to have multiple stashed windows on each side where only on
       <trans-unit id="Resize" xml:space="preserve">
         <source>Resize</source>
         <target state="new">Resize</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Resize adjacent windows when cycling side or corner shortcuts" xml:space="preserve">
+        <source>Resize adjacent windows when cycling side or corner shortcuts</source>
+        <target state="new">Resize adjacent windows when cycling side or corner shortcuts</target>
         <note/>
       </trans-unit>
       <trans-unit id="Resize after dragging window edge" xml:space="preserve">
@@ -6209,6 +6130,21 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">Restore window size when unsnapped</target>
         <note from="auto-generated">A toggle that allows the user to choose whether the window size should be restored when the user is not using the snap area.</note>
       </trans-unit>
+      <trans-unit id="Restores the previous size" xml:space="preserve">
+        <source>Restores the previous size</source>
+        <target state="new">Restores the previous size</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Restores the previous size, from keyboard shortcuts only" xml:space="preserve">
+        <source>Restores the previous size, from keyboard shortcuts only</source>
+        <target state="new">Restores the previous size, from keyboard shortcuts only</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Restores the size from before any action" xml:space="preserve">
+        <source>Restores the size from before any action</source>
+        <target state="new">Restores the size from before any action</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Reveal Desktop Edge" xml:space="preserve">
         <source>Reveal Desktop Edge</source>
         <target state="new">Reveal Desktop Edge</target>
@@ -6234,10 +6170,10 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">Right</target>
         <note>Name of the window action that moves the window to the right half of the screen. Separate from the "Right" position label so translations can say half.</note>
       </trans-unit>
-      <trans-unit id="Right half, top/bottom half near corners" xml:space="preserve">
-        <source>Right half, top/bottom half near corners</source>
-        <target state="new">Right half, top/bottom half near corners</target>
-        <note from="auto-generated">Display name for the compound snap area where the user can drag from the top and bottom of the screen, and the snap area will be either the left or right half of the screen.</note>
+      <trans-unit id="Right side, top/bottom side near corners" xml:space="preserve">
+        <source>Right side, top/bottom side near corners</source>
+        <target state="new">Right side, top/bottom side near corners</target>
+        <note/>
       </trans-unit>
       <trans-unit id="Save Current Layout…" xml:space="preserve">
         <source>Save Current Layout…</source>
@@ -6262,6 +6198,26 @@ This makes it easier to have multiple stashed windows on each side where only on
       <trans-unit id="Second Fourth" xml:space="preserve">
         <source>Second Fourth</source>
         <target state="new">Second Fourth</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Second Vertical Eighth" xml:space="preserve">
+        <source>Second Vertical Eighth</source>
+        <target state="new">Second Vertical Eighth</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Second Vertical Sixth" xml:space="preserve">
+        <source>Second Vertical Sixth</source>
+        <target state="new">Second Vertical Sixth</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Second application" xml:space="preserve">
+        <source>Second application</source>
+        <target state="new">Second application</target>
+        <note>Pin settings picker for the app of the second pinned window, stacked below the first.</note>
+      </trans-unit>
+      <trans-unit id="Select Custom Origin in the dropdown to also specify the X and Y bottom left origin of your window." xml:space="preserve">
+        <source>Select Custom Origin in the dropdown to also specify the X and Y bottom left origin of your window.</source>
+        <target state="new">Select Custom Origin in the dropdown to also specify the X and Y bottom left origin of your window.</target>
         <note/>
       </trans-unit>
       <trans-unit id="Select Displays to Ignore…" xml:space="preserve">
@@ -6294,9 +6250,24 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">Set alternate dimensions for repeating shortcuts.</target>
         <note/>
       </trans-unit>
+      <trans-unit id="Setting Global for the app will move all windows not otherwise specified in the layout." xml:space="preserve">
+        <source>Setting Global for the app will move all windows not otherwise specified in the layout.</source>
+        <target state="new">Setting Global for the app will move all windows not otherwise specified in the layout.</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Settings" xml:space="preserve">
+        <source>Settings</source>
+        <target state="new">Settings</target>
+        <note from="auto-generated">Accessibility description for the settings icon.</note>
+      </trans-unit>
       <trans-unit id="Settings…" xml:space="preserve">
         <source>Settings…</source>
         <target state="new">Settings…</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Seventh Vertical Eighth" xml:space="preserve">
+        <source>Seventh Vertical Eighth</source>
+        <target state="new">Seventh Vertical Eighth</target>
         <note/>
       </trans-unit>
       <trans-unit id="Shortcuts" xml:space="preserve">
@@ -6304,10 +6275,65 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">Shortcuts</target>
         <note from="auto-generated">Shortcut for showing/hiding the shortcuts view in the settings.</note>
       </trans-unit>
+      <trans-unit id="Show App Icon on the tab" xml:space="preserve">
+        <source>Show App Icon on the tab</source>
+        <target state="new">Show App Icon on the tab</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Show Pin Mode in menu" xml:space="preserve">
+        <source>Show Pin Mode in menu</source>
+        <target state="new">Show Pin Mode in menu</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Show a stashed window…" xml:space="preserve">
+        <source>Show a stashed window…</source>
+        <target state="new">Show a stashed window…</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Show in menu" xml:space="preserve">
+        <source>Show in menu</source>
+        <target state="new">Show in menu</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Show stacked window list on hover" xml:space="preserve">
+        <source>Show stacked window list on hover</source>
+        <target state="new">Show stacked window list on hover</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Show warning when windows cannot be resized small enough" xml:space="preserve">
+        <source>Show warning when windows cannot be resized small enough</source>
+        <target state="new">Show warning when windows cannot be resized small enough</target>
+        <note>Settings toggle for the on-screen message when an app won't let a window shrink to fit</note>
+      </trans-unit>
+      <trans-unit id="Side" xml:space="preserve">
+        <source>Side</source>
+        <target state="new">Side</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Side Split Ratio" xml:space="preserve">
+        <source>Side Split Ratio</source>
+        <target state="new">Side Split Ratio</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Sides" xml:space="preserve">
+        <source>Sides</source>
+        <target state="new">Sides</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Since %@ might have some overlapping behavior with Rectangle Pro, it's recommended that you either disable or quit %@." xml:space="preserve">
         <source>Since %1$@ might have some overlapping behavior with Rectangle Pro, it's recommended that you either disable or quit %2$@.</source>
         <target state="new">Since %1$@ might have some overlapping behavior with Rectangle Pro, it's recommended that you either disable or quit %2$@.</target>
         <note from="auto-generated">The text of the alert that appears when a user has a conflicting application running.</note>
+      </trans-unit>
+      <trans-unit id="Sixteenths" xml:space="preserve">
+        <source>Sixteenths</source>
+        <target state="new">Sixteenths</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Sixth Vertical Eighth" xml:space="preserve">
+        <source>Sixth Vertical Eighth</source>
+        <target state="new">Sixth Vertical Eighth</target>
+        <note/>
       </trans-unit>
       <trans-unit id="Sixths" xml:space="preserve">
         <source>Sixths</source>
@@ -6323,6 +6349,11 @@ This makes it easier to have multiple stashed windows on each side where only on
         <source>Size</source>
         <target state="new">Size</target>
         <note from="auto-generated">Display name for the Size window action category.</note>
+      </trans-unit>
+      <trans-unit id="Skip" xml:space="preserve">
+        <source>Skip</source>
+        <target state="new">Skip</target>
+        <note/>
       </trans-unit>
       <trans-unit id="Smaller" xml:space="preserve">
         <source>Smaller</source>
@@ -6384,6 +6415,11 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">Snap Targets</target>
         <note/>
       </trans-unit>
+      <trans-unit id="Snap Targets created in the Layouts tab are associated with the specified Application" xml:space="preserve">
+        <source>Snap Targets created in the Layouts tab are associated with the specified Application</source>
+        <target state="new">Snap Targets created in the Layouts tab are associated with the specified Application</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Snap Top Left" xml:space="preserve">
         <source>Snap Top Left</source>
         <target state="new">Snap Top Left</target>
@@ -6399,6 +6435,11 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">Snap Up</target>
         <note/>
       </trans-unit>
+      <trans-unit id="Snap before reaching screen edges" xml:space="preserve">
+        <source>Snap before reaching screen edges</source>
+        <target state="new">Snap before reaching screen edges</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Snap windows by dragging" xml:space="preserve">
         <source>Snap windows by dragging</source>
         <target state="new">Snap windows by dragging</target>
@@ -6412,6 +6453,11 @@ This makes it easier to have multiple stashed windows on each side where only on
       <trans-unit id="Specified" xml:space="preserve">
         <source>Specified</source>
         <target state="new">Specified</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Stacked Windows" xml:space="preserve">
+        <source>Stacked Windows</source>
+        <target state="new">Stacked Windows</target>
         <note/>
       </trans-unit>
       <trans-unit id="Stage Manager" xml:space="preserve">
@@ -6449,6 +6495,11 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">Stash Right</target>
         <note/>
       </trans-unit>
+      <trans-unit id="Stash Tabs" xml:space="preserve">
+        <source>Stash Tabs</source>
+        <target state="new">Stash Tabs</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Stash Up" xml:space="preserve">
         <source>Stash Up</source>
         <target state="new">Stash Up</target>
@@ -6479,6 +6530,11 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">Success</target>
         <note from="auto-generated">Title of an alert that indicates a successful operation.</note>
       </trans-unit>
+      <trans-unit id="Switch to the opposite side on half actions" xml:space="preserve">
+        <source>Switch to the opposite side on half actions</source>
+        <target state="new">Switch to the opposite side on half actions</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Sync configuration over iCloud" xml:space="preserve">
         <source>Sync configuration over iCloud</source>
         <target state="new">Sync configuration over iCloud</target>
@@ -6489,15 +6545,35 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">Tabbed Apps</target>
         <note from="auto-generated">Name of the app group for tabbed apps.</note>
       </trans-unit>
+      <trans-unit id="Tabs" xml:space="preserve">
+        <source>Tabs</source>
+        <target state="new">Tabs</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="The Snap Panel" xml:space="preserve">
+        <source>The Snap Panel</source>
+        <target state="new">The Snap Panel</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="The Window Throw is a quick and easy way to set the size and position of a window under the cursor, even if it's not frontmost." xml:space="preserve">
+        <source>The Window Throw is a quick and easy way to set the size and position of a window under the cursor, even if it's not frontmost.</source>
+        <target state="new">The Window Throw is a quick and easy way to set the size and position of a window under the cursor, even if it's not frontmost.</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="The configuration file at %@ is a symlink or world-writable, so it was not loaded and has been removed." xml:space="preserve">
+        <source>The configuration file at %@ is a symlink or world-writable, so it was not loaded and has been removed.</source>
+        <target state="new">The configuration file at %@ is a symlink or world-writable, so it was not loaded and has been removed.</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="The fn key + arrow combination is already used by macOS for end/home/pageUp/pageDown." xml:space="preserve">
         <source>The fn key + arrow combination is already used by macOS for end/home/pageUp/pageDown.</source>
         <target state="new">The fn key + arrow combination is already used by macOS for end/home/pageUp/pageDown.</target>
         <note from="auto-generated">Error message when trying to set a win key combo that is already taken by macOS.</note>
       </trans-unit>
-      <trans-unit id="There was an issue removing your oldest activation, please try again." xml:space="preserve">
-        <source>There was an issue removing your oldest activation, please try again.</source>
-        <target state="new">There was an issue removing your oldest activation, please try again.</target>
-        <note from="auto-generated">Error message displayed when there is an issue removing the oldest activation.</note>
+      <trans-unit id="There are a lot of scenarios that lead to stashed windows still showing some amount on the screen, unless &quot;Hide stashed windows in the corner if left visible&quot; is enabled." xml:space="preserve">
+        <source>There are a lot of scenarios that lead to stashed windows still showing some amount on the screen, unless "Hide stashed windows in the corner if left visible" is enabled.</source>
+        <target state="new">There are a lot of scenarios that lead to stashed windows still showing some amount on the screen, unless "Hide stashed windows in the corner if left visible" is enabled.</target>
+        <note/>
       </trans-unit>
       <trans-unit id="There was an issue removing your oldest activation." xml:space="preserve">
         <source>There was an issue removing your oldest activation.</source>
@@ -6519,6 +6595,16 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">Third Fourth</target>
         <note/>
       </trans-unit>
+      <trans-unit id="Third Vertical Eighth" xml:space="preserve">
+        <source>Third Vertical Eighth</source>
+        <target state="new">Third Vertical Eighth</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Third Vertical Sixth" xml:space="preserve">
+        <source>Third Vertical Sixth</source>
+        <target state="new">Third Vertical Sixth</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Thirds" xml:space="preserve">
         <source>Thirds</source>
         <target state="new">Thirds</target>
@@ -6534,10 +6620,10 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">Thirds, drag toward center for two thirds</target>
         <note/>
       </trans-unit>
-      <trans-unit id="Thirds, top/bottom half near corners" xml:space="preserve">
-        <source>Thirds, top/bottom half near corners</source>
-        <target state="new">Thirds, top/bottom half near corners</target>
-        <note from="auto-generated">Display name for the compound snap area where the user can drag the cursor toward the center to snap to two thirds of the screen.</note>
+      <trans-unit id="Thirds, top/bottom side near corners" xml:space="preserve">
+        <source>Thirds, top/bottom side near corners</source>
+        <target state="new">Thirds, top/bottom side near corners</target>
+        <note/>
       </trans-unit>
       <trans-unit id="This cannot be undone" xml:space="preserve">
         <source>This cannot be undone</source>
@@ -6548,6 +6634,11 @@ This makes it easier to have multiple stashed windows on each side where only on
         <source>This layout will be overwritten with the current layout</source>
         <target state="new">This layout will be overwritten with the current layout</target>
         <note from="auto-generated">Alert text for reloading a layout.</note>
+      </trans-unit>
+      <trans-unit id="This leaves a little space showing the window below and is best with gaps between windows" xml:space="preserve">
+        <source>This leaves a little space showing the window below and is best with gaps between windows</source>
+        <target state="new">This leaves a little space showing the window below and is best with gaps between windows</target>
+        <note/>
       </trans-unit>
       <trans-unit id="This license key has already been used on the maximum number of devices allowed. Would you like to remove the oldest activation and activate on this device?" xml:space="preserve">
         <source>This license key has already been used on the maximum number of devices allowed. Would you like to remove the oldest activation and activate on this device?</source>
@@ -6584,6 +6675,21 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">Tile All</target>
         <note/>
       </trans-unit>
+      <trans-unit id="Tile Windows in Columns" xml:space="preserve">
+        <source>Tile Windows in Columns</source>
+        <target state="new">Tile Windows in Columns</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Tile Windows in Rows" xml:space="preserve">
+        <source>Tile Windows in Rows</source>
+        <target state="new">Tile Windows in Rows</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Tile Windows in Rows/Columns" xml:space="preserve">
+        <source>Tile Windows in Rows/Columns</source>
+        <target state="new">Tile Windows in Rows/Columns</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Tiling in %@ has been disabled" xml:space="preserve">
         <source>Tiling in %@ has been disabled</source>
         <target state="new">Tiling in %@ has been disabled</target>
@@ -6608,6 +6714,16 @@ This makes it easier to have multiple stashed windows on each side where only on
         <source>To re-enable it, go to System Settings → Desktop &amp; Dock → Windows</source>
         <target state="new">To re-enable it, go to System Settings → Desktop &amp; Dock → Windows</target>
         <note from="auto-generated">Alert shown when macOS tiling is disabled and the user wants to open System Settings.</note>
+      </trans-unit>
+      <trans-unit id="Todo Side Left" xml:space="preserve">
+        <source>Left</source>
+        <target state="new">Left</target>
+        <note>Todo side option: the Todo app sits on the left side of the screen</note>
+      </trans-unit>
+      <trans-unit id="Todo Side Right" xml:space="preserve">
+        <source>Right</source>
+        <target state="new">Right</target>
+        <note>Todo side option: the Todo app sits on the right side of the screen</note>
       </trans-unit>
       <trans-unit id="Toggle Down Stash" xml:space="preserve">
         <source>Toggle Down Stash</source>
@@ -6634,6 +6750,21 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">Toggle Up Stash</target>
         <note/>
       </trans-unit>
+      <trans-unit id="Toggle pin mode" xml:space="preserve">
+        <source>Toggle pin mode</source>
+        <target state="new">Toggle pin mode</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Toggle window list" xml:space="preserve">
+        <source>Toggle window list</source>
+        <target state="new">Toggle window list</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Toggles covering Stage Manager" xml:space="preserve">
+        <source>Toggles covering Stage Manager</source>
+        <target state="new">Toggles covering Stage Manager</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Top" xml:space="preserve">
         <source>Top</source>
         <target state="new">Top</target>
@@ -6649,6 +6780,16 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">Top Center Left Eighth</target>
         <note/>
       </trans-unit>
+      <trans-unit id="Top Center Left Sixteenth" xml:space="preserve">
+        <source>Top Center Left Sixteenth</source>
+        <target state="new">Top Center Left Sixteenth</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Top Center Left Twelfth" xml:space="preserve">
+        <source>Top Center Left Twelfth</source>
+        <target state="new">Top Center Left Twelfth</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Top Center Ninth" xml:space="preserve">
         <source>Top Center Ninth</source>
         <target state="new">Top Center Ninth</target>
@@ -6657,6 +6798,16 @@ This makes it easier to have multiple stashed windows on each side where only on
       <trans-unit id="Top Center Right Eighth" xml:space="preserve">
         <source>Top Center Right Eighth</source>
         <target state="new">Top Center Right Eighth</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Top Center Right Sixteenth" xml:space="preserve">
+        <source>Top Center Right Sixteenth</source>
+        <target state="new">Top Center Right Sixteenth</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Top Center Right Twelfth" xml:space="preserve">
+        <source>Top Center Right Twelfth</source>
+        <target state="new">Top Center Right Twelfth</target>
         <note/>
       </trans-unit>
       <trans-unit id="Top Center Sixth" xml:space="preserve">
@@ -6684,9 +6835,19 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">Top Left Ninth</target>
         <note/>
       </trans-unit>
+      <trans-unit id="Top Left Sixteenth" xml:space="preserve">
+        <source>Top Left Sixteenth</source>
+        <target state="new">Top Left Sixteenth</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Top Left Sixth" xml:space="preserve">
         <source>Top Left Sixth</source>
         <target state="new">Top Left Sixth</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Top Left Twelfth" xml:space="preserve">
+        <source>Top Left Twelfth</source>
+        <target state="new">Top Left Twelfth</target>
         <note/>
       </trans-unit>
       <trans-unit id="Top Left Two Thirds" xml:space="preserve">
@@ -6709,9 +6870,19 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">Top Right Ninth</target>
         <note/>
       </trans-unit>
+      <trans-unit id="Top Right Sixteenth" xml:space="preserve">
+        <source>Top Right Sixteenth</source>
+        <target state="new">Top Right Sixteenth</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Top Right Sixth" xml:space="preserve">
         <source>Top Right Sixth</source>
         <target state="new">Top Right Sixth</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Top Right Twelfth" xml:space="preserve">
+        <source>Top Right Twelfth</source>
+        <target state="new">Top Right Twelfth</target>
         <note/>
       </trans-unit>
       <trans-unit id="Top Right Two Thirds" xml:space="preserve">
@@ -6729,6 +6900,11 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">Top Two Thirds</target>
         <note/>
       </trans-unit>
+      <trans-unit id="Top eighths from corners; maximize" xml:space="preserve">
+        <source>Top eighths from corners; maximize</source>
+        <target state="new">Top eighths from corners; maximize</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Top screen edge tiling in macOS is now disabled" xml:space="preserve">
         <source>Top screen edge tiling in macOS is now disabled</source>
         <target state="new">Top screen edge tiling in macOS is now disabled</target>
@@ -6739,14 +6915,29 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">Top sixths from corners; maximize</target>
         <note/>
       </trans-unit>
-      <trans-unit id="Top/bottom halves" xml:space="preserve">
-        <source>Top/bottom halves</source>
-        <target state="new">Top/bottom halves</target>
+      <trans-unit id="Top window height" xml:space="preserve">
+        <source>Top window height</source>
+        <target state="new">Top window height</target>
+        <note>Pin settings label for the top pinned window's share of the sidebar height, in percent, when two windows are pinned.</note>
+      </trans-unit>
+      <trans-unit id="Top/bottom sides" xml:space="preserve">
+        <source>Top/bottom sides</source>
+        <target state="new">Top/bottom sides</target>
         <note/>
       </trans-unit>
       <trans-unit id="Treat multiple displays as one" xml:space="preserve">
         <source>Treat multiple displays as one</source>
         <target state="new">Treat multiple displays as one</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Try out the window throw" xml:space="preserve">
+        <source>Try out the window throw</source>
+        <target state="new">Try out the window throw</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Twelfths" xml:space="preserve">
+        <source>Twelfths</source>
+        <target state="new">Twelfths</target>
         <note/>
       </trans-unit>
       <trans-unit id="Unable to activate license" xml:space="preserve">
@@ -6784,6 +6975,11 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">Unchanged</target>
         <note from="auto-generated">Display option for when the display should not change.</note>
       </trans-unit>
+      <trans-unit id="Unhide a window…" xml:space="preserve">
+        <source>Unhide a window…</source>
+        <target state="new">Unhide a window…</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Unknown Display" xml:space="preserve">
         <source>Unknown Display</source>
         <target state="new">Unknown Display</target>
@@ -6793,6 +6989,11 @@ This makes it easier to have multiple stashed windows on each side where only on
         <source>Unminimize all windows</source>
         <target state="new">Unminimize all windows</target>
         <note/>
+      </trans-unit>
+      <trans-unit id="Unpin %@" xml:space="preserve">
+        <source>Unpin %@</source>
+        <target state="new">Unpin %@</target>
+        <note>Menu item: unpins the frontmost app from the Pin Mode sidebar. The argument is the name of the app.</note>
       </trans-unit>
       <trans-unit id="Unstash" xml:space="preserve">
         <source>Unstash</source>
@@ -6824,6 +7025,11 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">Unstash Up</target>
         <note/>
       </trans-unit>
+      <trans-unit id="Unstash a window…" xml:space="preserve">
+        <source>Unstash a window…</source>
+        <target state="new">Unstash a window…</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Update %@?" xml:space="preserve">
         <source>Update %@?</source>
         <target state="new">Update %@?</target>
@@ -6844,19 +7050,59 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">Upper Center</target>
         <note/>
       </trans-unit>
+      <trans-unit id="Upper Middle Center Left Sixteenth" xml:space="preserve">
+        <source>Upper Middle Center Left Sixteenth</source>
+        <target state="new">Upper Middle Center Left Sixteenth</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Upper Middle Center Right Sixteenth" xml:space="preserve">
+        <source>Upper Middle Center Right Sixteenth</source>
+        <target state="new">Upper Middle Center Right Sixteenth</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Upper Middle Left Sixteenth" xml:space="preserve">
+        <source>Upper Middle Left Sixteenth</source>
+        <target state="new">Upper Middle Left Sixteenth</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Upper Middle Right Sixteenth" xml:space="preserve">
+        <source>Upper Middle Right Sixteenth</source>
+        <target state="new">Upper Middle Right Sixteenth</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Use configured modifiers and arrow keys to move windows, similar to the Windows logo key snapping behavior." xml:space="preserve">
         <source>Use configured modifiers and arrow keys to move windows, similar to the Windows logo key snapping behavior.</source>
         <target state="new">Use configured modifiers and arrow keys to move windows, similar to the Windows logo key snapping behavior.</target>
         <note from="auto-generated">Info for the WindowAction.winMod case.</note>
       </trans-unit>
-      <trans-unit id="Use cursor screen detection" xml:space="preserve">
-        <source>Use cursor screen detection</source>
-        <target state="new">Use cursor screen detection</target>
+      <trans-unit id="Use decimal or fraction values less than 1 to specify dimensions relative to the screen size." xml:space="preserve">
+        <source>Use decimal or fraction values less than 1 to specify dimensions relative to the screen size.</source>
+        <target state="new">Use decimal or fraction values less than 1 to specify dimensions relative to the screen size.</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Use random color instead of app icon color" xml:space="preserve">
+        <source>Use random color instead of app icon color</source>
+        <target state="new">Use random color instead of app icon color</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Use values greater than 1 to specify pixel dimensions." xml:space="preserve">
+        <source>Use values greater than 1 to specify pixel dimensions.</source>
+        <target state="new">Use values greater than 1 to specify pixel dimensions.</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Values greater than 1 specify pixel dimensions." xml:space="preserve">
+        <source>Values greater than 1 specify pixel dimensions.</source>
+        <target state="new">Values greater than 1 specify pixel dimensions.</target>
         <note/>
       </trans-unit>
       <trans-unit id="Version %@ (%@)" xml:space="preserve">
         <source>Version %1$@ (%2$@)</source>
         <target state="new">Version %1$@ (%2$@)</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Vertical (T/B, %)" xml:space="preserve">
+        <source>Vertical (T/B, %)</source>
+        <target state="new">Vertical (T/B, %)</target>
         <note/>
       </trans-unit>
       <trans-unit id="View Logging…" xml:space="preserve">
@@ -6874,6 +7120,26 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">Wake</target>
         <note from="auto-generated">Action to wake the screen.</note>
       </trans-unit>
+      <trans-unit id="Welcome" xml:space="preserve">
+        <source>Welcome</source>
+        <target state="new">Welcome</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="When any other action is performed on it" xml:space="preserve">
+        <source>When any other action is performed on it</source>
+        <target state="new">When any other action is performed on it</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="When moved clear of the screen edge" xml:space="preserve">
+        <source>When moved clear of the screen edge</source>
+        <target state="new">When moved clear of the screen edge</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="When the app becomes frontmost" xml:space="preserve">
+        <source>When the app becomes frontmost</source>
+        <target state="new">When the app becomes frontmost</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="When the menu bar icon is hidden, relaunch Rectangle Pro from Finder to open settings." xml:space="preserve">
         <source>When the menu bar icon is hidden, relaunch Rectangle Pro from Finder to open settings.</source>
         <target state="new">When the menu bar icon is hidden, relaunch Rectangle Pro from Finder to open settings.</target>
@@ -6884,10 +7150,25 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">When using multiple displays, treats them as a single display. Requires System Settings &gt; Desktop &amp; Dock &gt; Displays have separate Spaces to be disabled.</target>
         <note/>
       </trans-unit>
+      <trans-unit id="While in Pin Mode, you can refresh the Pin Mode layout by selecting &quot;Reflow Pin&quot; in the Rectangle Pro menu or executing the associated keyboard shortcut." xml:space="preserve">
+        <source>While in Pin Mode, you can refresh the Pin Mode layout by selecting "Reflow Pin" in the Rectangle Pro menu or executing the associated keyboard shortcut.</source>
+        <target state="new">While in Pin Mode, you can refresh the Pin Mode layout by selecting "Reflow Pin" in the Rectangle Pro menu or executing the associated keyboard shortcut.</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="While moving the cursor up, down, left, or right across a window, press and release the configured modifier key to snap the window" xml:space="preserve">
+        <source>While moving the cursor up, down, left, or right across a window, press and release the configured modifier key to snap the window</source>
+        <target state="new">While moving the cursor up, down, left, or right across a window, press and release the configured modifier key to snap the window</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="While performing the Window Throw as configured above, move the cursor farther to trigger Long Throw configurations." xml:space="preserve">
         <source>While performing the Window Throw as configured above, move the cursor farther to trigger Long Throw configurations.</source>
         <target state="new">While performing the Window Throw as configured above, move the cursor farther to trigger Long Throw configurations.</target>
         <note from="auto-generated">Message displayed in a popover when the user clicks the "Longshot" button in the Reticle Settings view controller.</note>
+      </trans-unit>
+      <trans-unit id="Width Step (px)" xml:space="preserve">
+        <source>Width Step (px)</source>
+        <target state="new">Width Step (px)</target>
+        <note from="auto-generated">Label for the width step size text field.</note>
       </trans-unit>
       <trans-unit id="Win + ←" translate="no" xml:space="preserve">
         <source>Win + ←</source>
@@ -6929,6 +7210,11 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">Window Title</target>
         <note from="auto-generated">Placeholder text for the title matching field when using lenient matching.</note>
       </trans-unit>
+      <trans-unit id="Windows don't shrink past the minimum size. Percentages are of the screen." xml:space="preserve">
+        <source>Windows don't shrink past the minimum size. Percentages are of the screen.</source>
+        <target state="new">Windows don't shrink past the minimum size. Percentages are of the screen.</target>
+        <note from="auto-generated">Tooltip for the SizeSettingsView, explaining that the minimum size is relative to the screen.</note>
+      </trans-unit>
       <trans-unit id="Would you like to import your existing Rectangle Pro configuration?" xml:space="preserve">
         <source>Would you like to import your existing Rectangle Pro configuration?</source>
         <target state="new">Would you like to import your existing Rectangle Pro configuration?</target>
@@ -6959,15 +7245,60 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="new">Your configuration has been updated with your latest from iCloud</target>
         <note from="auto-generated">Alert title when a user's configuration has been updated with their latest from iCloud.</note>
       </trans-unit>
+      <trans-unit id="after the cursor hits the screen edge" xml:space="preserve">
+        <source>after the cursor hits the screen edge</source>
+        <target state="new">after the cursor hits the screen edge</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="after the cursor leaves the window area" xml:space="preserve">
+        <source>after the cursor leaves the window area</source>
+        <target state="new">after the cursor leaves the window area</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="based on display orientation" xml:space="preserve">
+        <source>based on display orientation</source>
+        <target state="new">based on display orientation</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="fractions, whole, or decimal" xml:space="preserve">
         <source>fractions, whole, or decimal</source>
         <target state="new">fractions, whole, or decimal</target>
         <note from="auto-generated">Description of the type of value that can be entered in the width field.</note>
       </trans-unit>
+      <trans-unit id="horizontally" xml:space="preserve">
+        <source>horizontally</source>
+        <target state="new">horizontally</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="leaving" xml:space="preserve">
+        <source>leaving</source>
+        <target state="new">leaving</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="left blank to keep the current dimension unchanged" xml:space="preserve">
         <source>left blank to keep the current dimension unchanged</source>
         <target state="new">left blank to keep the current dimension unchanged</target>
         <note from="auto-generated">Tooltip text for a numeric field in the EditCustomSpecViewController, indicating that it can be left blank to keep the current value unchanged.</note>
+      </trans-unit>
+      <trans-unit id="only if holding Command ⌘" xml:space="preserve">
+        <source>only if holding Command ⌘</source>
+        <target state="new">only if holding Command ⌘</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="px" xml:space="preserve">
+        <source>px</source>
+        <target state="new">px</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="px of the window on screen" xml:space="preserve">
+        <source>px of the window on screen</source>
+        <target state="new">px of the window on screen</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="vertically" xml:space="preserve">
+        <source>vertically</source>
+        <target state="new">vertically</target>
+        <note/>
       </trans-unit>
       <trans-unit id="≤ 1 for % of screen" xml:space="preserve">
         <source>≤ 1 for % of screen</source>

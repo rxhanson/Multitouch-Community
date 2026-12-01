@@ -610,7 +610,13 @@
     "Move to next display" : {
 
     },
+    "Move to next display, centered" : {
+
+    },
     "Move to previous display" : {
+
+    },
+    "Move to previous display, centered" : {
 
     },
     "Move to right edge" : {

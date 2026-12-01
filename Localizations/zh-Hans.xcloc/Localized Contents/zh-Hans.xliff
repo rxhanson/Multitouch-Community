@@ -793,20 +793,10 @@ If you really want to use this key combination, most shortcuts can be changed in
         <target state="translated">完成</target>
         <note>Class = "NSButtonCell"; title = "Done"; ObjectID = "15n-04-h9F";</note>
       </trans-unit>
-      <trans-unit id="95L-mL-0U3.title" xml:space="preserve">
-        <source>Enable Keyboard Shortcuts</source>
-        <target state="translated">启用键盘快捷键</target>
-        <note>Class = "NSButtonCell"; title = "Enable Keyboard Shortcuts"; ObjectID = "95L-mL-0U3";</note>
-      </trans-unit>
       <trans-unit id="959-Qn-JR3.title" xml:space="preserve">
         <source>No Trackpad Detected</source>
         <target state="translated">未检测到触控板</target>
         <note>Class = "NSTextFieldCell"; title = "No Trackpad Detected"; ObjectID = "959-Qn-JR3";</note>
-      </trans-unit>
-      <trans-unit id="CPO-ut-FFr.title" xml:space="preserve">
-        <source>Category</source>
-        <target state="translated">类别</target>
-        <note>Class = "NSTextFieldCell"; title = "Category"; ObjectID = "CPO-ut-FFr";</note>
       </trans-unit>
       <trans-unit id="G1m-I6-pbQ.title" xml:space="preserve">
         <source>Global</source>
@@ -837,10 +827,6 @@ If you really want to use this key combination, most shortcuts can be changed in
         <target state="translated">手势描述</target>
         <note>Class = "NSTextFieldCell"; title = "Gesture Description"; ObjectID = "NnF-Yl-4FC";</note>
       </trans-unit>
-      <trans-unit id="Q8k-Y1-VeT.title" translate="no" xml:space="preserve">
-        <source>ⓘ</source>
-        <note>Class = "NSButtonCell"; title = "ⓘ"; ObjectID = "Q8k-Y1-VeT";</note>
-      </trans-unit>
       <trans-unit id="Q51-Y4-c5s.title" translate="no" xml:space="preserve">
         <source>Label</source>
         <note>Class = "NSTextFieldCell"; title = "Label"; ObjectID = "Q51-Y4-c5s";</note>
@@ -853,11 +839,6 @@ If you really want to use this key combination, most shortcuts can be changed in
       <trans-unit id="WGY-ac-HtM.title" translate="no" xml:space="preserve">
         <source>HEADER CELL</source>
         <note>Class = "NSTextFieldCell"; title = "HEADER CELL"; ObjectID = "WGY-ac-HtM";</note>
-      </trans-unit>
-      <trans-unit id="aNQ-Ud-cbS.title" xml:space="preserve">
-        <source>Left Half</source>
-        <target state="translated">左半屏</target>
-        <note>Class = "NSTextFieldCell"; title = "Left Half"; ObjectID = "aNQ-Ud-cbS";</note>
       </trans-unit>
       <trans-unit id="aTL-xB-d3T.title" xml:space="preserve">
         <source>Configure</source>
@@ -883,11 +864,6 @@ If you really want to use this key combination, most shortcuts can be changed in
         <target state="translated">操作</target>
         <note>Class = "NSTextFieldCell"; title = "Action"; ObjectID = "gGE-os-Kqy";</note>
       </trans-unit>
-      <trans-unit id="htY-0H-Yj6.title" xml:space="preserve">
-        <source>Window Management</source>
-        <target state="translated">窗口管理</target>
-        <note>Class = "NSViewController"; title = "Window Management"; ObjectID = "htY-0H-Yj6";</note>
-      </trans-unit>
       <trans-unit id="i0Y-uV-H9E.title" xml:space="preserve">
         <source>Receiver</source>
         <target state="translated">操作类型</target>
@@ -896,10 +872,6 @@ If you really want to use this key combination, most shortcuts can be changed in
       <trans-unit id="iLu-yU-AKd.title" translate="no" xml:space="preserve">
         <source>M</source>
         <note>Class = "NSTextFieldCell"; title = "M"; ObjectID = "iLu-yU-AKd";</note>
-      </trans-unit>
-      <trans-unit id="ijz-2u-Mhb.title" translate="no" xml:space="preserve">
-        <source>ⓘ</source>
-        <note>Class = "NSButtonCell"; title = "ⓘ"; ObjectID = "ijz-2u-Mhb";</note>
       </trans-unit>
       <trans-unit id="m3V-cr-beF.title" xml:space="preserve">
         <source>Application</source>
@@ -914,11 +886,6 @@ If you really want to use this key combination, most shortcuts can be changed in
       <trans-unit id="mjp-Ze-paQ.title" translate="no" xml:space="preserve">
         <source>ⓘ</source>
         <note>Class = "NSButtonCell"; title = "ⓘ"; ObjectID = "mjp-Ze-paQ";</note>
-      </trans-unit>
-      <trans-unit id="o0y-47-fDk.title" xml:space="preserve">
-        <source>Left Half</source>
-        <target state="translated">左半屏</target>
-        <note>Class = "NSTextFieldCell"; title = "Left Half"; ObjectID = "o0y-47-fDk";</note>
       </trans-unit>
       <trans-unit id="ptc-hr-m6z.title" xml:space="preserve">
         <source>Select Key</source>
@@ -940,20 +907,10 @@ If you really want to use this key combination, most shortcuts can be changed in
         <target state="translated">显示输出</target>
         <note>Class = "NSButtonCell"; title = "Show output"; ObjectID = "qPu-p5-0eb";</note>
       </trans-unit>
-      <trans-unit id="rXB-e6-RNP.title" xml:space="preserve">
-        <source>Show in Menu</source>
-        <target state="translated">在菜单中显示</target>
-        <note>Class = "NSButtonCell"; title = "Show in Menu"; ObjectID = "rXB-e6-RNP";</note>
-      </trans-unit>
       <trans-unit id="tmd-2f-Gy5.title" xml:space="preserve">
         <source>Double tap</source>
         <target state="translated">轻点两下</target>
         <note>Class = "NSButtonCell"; title = "Double tap"; ObjectID = "tmd-2f-Gy5";</note>
-      </trans-unit>
-      <trans-unit id="uhx-W4-4ks.title" xml:space="preserve">
-        <source>Drag window to screen edge to snap</source>
-        <target state="translated">将窗口拖移到屏幕边缘以吸附</target>
-        <note>Class = "NSButtonCell"; title = "Drag window to screen edge to snap"; ObjectID = "uhx-W4-4ks";</note>
       </trans-unit>
       <trans-unit id="vIN-61-z99.title" translate="no" xml:space="preserve">
         <source>Label</source>
@@ -1716,9 +1673,19 @@ If you really want to use this key combination, most shortcuts can be changed in
         <target state="translated">移到下一个显示器</target>
         <note/>
       </trans-unit>
+      <trans-unit id="Move to next display, centered" xml:space="preserve">
+        <source>Move to next display, centered</source>
+        <target state="translated">移到下一个显示器并居中</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Move to previous display" xml:space="preserve">
         <source>Move to previous display</source>
         <target state="translated">移到上一个显示器</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Move to previous display, centered" xml:space="preserve">
+        <source>Move to previous display, centered</source>
+        <target state="translated">移到上一个显示器并居中</target>
         <note/>
       </trans-unit>
       <trans-unit id="Move to right edge" xml:space="preserve">
@@ -2812,6 +2779,16 @@ If you really want to use this key combination, most shortcuts can be changed in
         <source>Item 2</source>
         <note>Class = "NSMenuItem"; title = "Item 2"; ObjectID = "EpH-aL-hPY";</note>
       </trans-unit>
+      <trans-unit id="Fwt-Th-0a1.ibShadowedToolTip" xml:space="preserve">
+        <source>Window Throw moves the focused window instead of the window under the cursor</source>
+        <target state="needs-review-l10n">窗口投掷将移动当前窗口，而不是光标下的窗口</target>
+        <note>Class = "NSButton"; ibShadowedToolTip = "Window Throw moves the focused window instead of the window under the cursor"; ObjectID = "Fwt-Th-0a1";</note>
+      </trans-unit>
+      <trans-unit id="Fwt-Th-0a2.title" xml:space="preserve">
+        <source>Perform on the frontmost window</source>
+        <target state="needs-review-l10n">作用于最前面的窗口</target>
+        <note>Class = "NSButtonCell"; title = "Perform on the frontmost window"; ObjectID = "Fwt-Th-0a2";</note>
+      </trans-unit>
       <trans-unit id="G9A-8b-9yD.title" xml:space="preserve">
         <source>Resize nearest corner</source>
         <target state="translated">从最近的角调整大小</target>
@@ -3358,59 +3335,6 @@ If you really want to use this key combination, most shortcuts can be changed in
       </trans-unit>
     </body>
   </file>
-  <file original="Rectangle Pro/Base.lproj/KeyboardShortcuts.storyboard" source-language="en" target-language="zh-Hans" datatype="plaintext">
-    <header>
-      <tool tool-id="com.apple.dt.xcode" tool-name="Xcode" tool-version="27.2" build-num="27B52"/>
-    </header>
-    <body>
-      <trans-unit id="0G9-bN-aF9.title" xml:space="preserve">
-        <source>Left Half</source>
-        <target state="translated">左半屏</target>
-        <note>Class = "NSTextFieldCell"; title = "Left Half"; ObjectID = "0G9-bN-aF9";</note>
-      </trans-unit>
-      <trans-unit id="3dH-Ax-bOo.title" xml:space="preserve">
-        <source>Minimum Cursor Travel Distance</source>
-        <target state="translated">光标最小移动距离</target>
-        <note>Class = "NSTextFieldCell"; title = "Minimum Cursor Travel Distance"; ObjectID = "3dH-Ax-bOo";</note>
-      </trans-unit>
-      <trans-unit id="84a-m7-os6.title" translate="no" xml:space="preserve">
-        <source>←</source>
-        <note>Class = "NSTextFieldCell"; title = "←"; ObjectID = "84a-m7-os6";</note>
-      </trans-unit>
-      <trans-unit id="Bev-Rt-iEB.title" translate="no" xml:space="preserve">
-        <source>ⓘ</source>
-        <note>Class = "NSButtonCell"; title = "ⓘ"; ObjectID = "Bev-Rt-iEB";</note>
-      </trans-unit>
-      <trans-unit id="JEo-Ln-0o7.title" translate="no" xml:space="preserve">
-        <source>ⓘ</source>
-        <note>Class = "NSButtonCell"; title = "ⓘ"; ObjectID = "JEo-Ln-0o7";</note>
-      </trans-unit>
-      <trans-unit id="W28-NM-vJh.title" xml:space="preserve">
-        <source>Left Half</source>
-        <target state="translated">左半屏</target>
-        <note>Class = "NSTextFieldCell"; title = "Left Half"; ObjectID = "W28-NM-vJh";</note>
-      </trans-unit>
-      <trans-unit id="bfw-N5-hXN.title" translate="no" xml:space="preserve">
-        <source>ⓘ</source>
-        <note>Class = "NSButtonCell"; title = "ⓘ"; ObjectID = "bfw-N5-hXN";</note>
-      </trans-unit>
-      <trans-unit id="d22-MG-Wyn.title" xml:space="preserve">
-        <source>Left Half</source>
-        <target state="translated">左半屏</target>
-        <note>Class = "NSTextFieldCell"; title = "Left Half"; ObjectID = "d22-MG-Wyn";</note>
-      </trans-unit>
-      <trans-unit id="ePv-vd-m8u.title" xml:space="preserve">
-        <source>Category</source>
-        <target state="translated">类别</target>
-        <note>Class = "NSTextFieldCell"; title = "Category"; ObjectID = "ePv-vd-m8u";</note>
-      </trans-unit>
-      <trans-unit id="iA4-pi-2UH.title" xml:space="preserve">
-        <source>Category</source>
-        <target state="translated">类别</target>
-        <note>Class = "NSTextFieldCell"; title = "Category"; ObjectID = "iA4-pi-2UH";</note>
-      </trans-unit>
-    </body>
-  </file>
   <file original="Rectangle Pro/Base.lproj/Main.storyboard" source-language="en" target-language="zh-Hans" datatype="plaintext">
     <header>
       <tool tool-id="com.apple.dt.xcode" tool-name="Xcode" tool-version="27.2" build-num="27B52"/>
@@ -3607,245 +3531,29 @@ If you really want to use this key combination, most shortcuts can be changed in
       <tool tool-id="com.apple.dt.xcode" tool-name="Xcode" tool-version="27.2" build-num="27B52"/>
     </header>
     <body>
-      <trans-unit id="1iC-Ia-ivK.title" xml:space="preserve">
-        <source>0.4 seconds</source>
-        <target state="translated">0.4 秒</target>
-        <note>Class = "NSMenuItem"; title = "0.4 seconds"; ObjectID = "1iC-Ia-ivK";</note>
-      </trans-unit>
-      <trans-unit id="2gT-Xx-6IK.title" xml:space="preserve">
-        <source>Application</source>
-        <target state="translated">应用</target>
-        <note>Class = "NSMenuItem"; title = "Application"; ObjectID = "2gT-Xx-6IK";</note>
-      </trans-unit>
-      <trans-unit id="2mQ-Zx-nhc.title" translate="no" xml:space="preserve">
-        <source>ⓘ</source>
-        <note>Class = "NSButtonCell"; title = "ⓘ"; ObjectID = "2mQ-Zx-nhc";</note>
-      </trans-unit>
-      <trans-unit id="3jr-zs-WIV.title" xml:space="preserve">
-        <source>1.0 seconds</source>
-        <target state="translated">1.0 秒</target>
-        <note>Class = "NSMenuItem"; title = "1.0 seconds"; ObjectID = "3jr-zs-WIV";</note>
-      </trans-unit>
-      <trans-unit id="5G0-hQ-8pH.title" xml:space="preserve">
-        <source>Unstash a window…</source>
-        <target state="translated">取消收起窗口…</target>
-        <note>Class = "NSTextFieldCell"; title = "Unstash a window…"; ObjectID = "5G0-hQ-8pH";</note>
-      </trans-unit>
-      <trans-unit id="5vA-Ze-1QZ.title" xml:space="preserve">
-        <source>When the app becomes frontmost</source>
-        <target state="translated">应用切换到最前面时</target>
-        <note>Class = "NSButtonCell"; title = "When the app becomes frontmost"; ObjectID = "5vA-Ze-1QZ";</note>
-      </trans-unit>
       <trans-unit id="6ME-Cc-EVz.title" translate="no" xml:space="preserve">
         <source>View Controller</source>
         <note>Class = "NSViewController"; title = "View Controller"; ObjectID = "6ME-Cc-EVz";</note>
-      </trans-unit>
-      <trans-unit id="43e-W1-ZmR.title" xml:space="preserve">
-        <source>0.1 seconds</source>
-        <target state="translated">0.1 秒</target>
-        <note>Class = "NSMenuItem"; title = "0.1 seconds"; ObjectID = "43e-W1-ZmR";</note>
-      </trans-unit>
-      <trans-unit id="82Y-LP-ztf.title" xml:space="preserve">
-        <source>leaves the window area</source>
-        <target state="translated">离开窗口区域时算起</target>
-        <note>Class = "NSMenuItem"; title = "leaves the window area"; ObjectID = "82Y-LP-ztf";</note>
-      </trans-unit>
-      <trans-unit id="91a-9z-hfQ.title" xml:space="preserve">
-        <source>0.5 seconds</source>
-        <target state="translated">0.5 秒</target>
-        <note>Class = "NSMenuItem"; title = "0.5 seconds"; ObjectID = "91a-9z-hfQ";</note>
-      </trans-unit>
-      <trans-unit id="96G-lR-b7Z.title" translate="no" xml:space="preserve">
-        <source>400</source>
-        <note>Class = "NSTextFieldCell"; title = "400"; ObjectID = "96G-lR-b7Z";</note>
-      </trans-unit>
-      <trans-unit id="231-F4-PLJ.title" xml:space="preserve">
-        <source>Toggle pin mode</source>
-        <target state="translated">启用／禁用固定模式</target>
-        <note>Class = "NSTextFieldCell"; title = "Toggle pin mode"; ObjectID = "231-F4-PLJ";</note>
-      </trans-unit>
-      <trans-unit id="AVC-Dr-fsi.title" translate="no" xml:space="preserve">
-        <source>ⓘ</source>
-        <note>Class = "NSButtonCell"; title = "ⓘ"; ObjectID = "AVC-Dr-fsi";</note>
-      </trans-unit>
-      <trans-unit id="AeY-m5-wmz.title" xml:space="preserve">
-        <source>Immediately</source>
-        <target state="translated">立即</target>
-        <note>Class = "NSMenuItem"; title = "Immediately"; ObjectID = "AeY-m5-wmz";</note>
-      </trans-unit>
-      <trans-unit id="B9H-Tx-h83.title" xml:space="preserve">
-        <source>Show a stashed window…</source>
-        <target state="translated">显示收起的窗口…</target>
-        <note>Class = "NSTextFieldCell"; title = "Show a stashed window…"; ObjectID = "B9H-Tx-h83";</note>
-      </trans-unit>
-      <trans-unit id="Bbw-4N-MUV.title" xml:space="preserve">
-        <source>Application</source>
-        <target state="translated">应用</target>
-        <note>Class = "NSTextFieldCell"; title = "Application"; ObjectID = "Bbw-4N-MUV";</note>
-      </trans-unit>
-      <trans-unit id="Cb0-bO-HST.title" xml:space="preserve">
-        <source>All stash actions…</source>
-        <target state="translated">所有收起操作…</target>
-        <note>Class = "NSTextFieldCell"; title = "All stash actions…"; ObjectID = "Cb0-bO-HST";</note>
-      </trans-unit>
-      <trans-unit id="Cox-El-L6P.title" xml:space="preserve">
-        <source>Immediately</source>
-        <target state="translated">立即</target>
-        <note>Class = "NSMenuItem"; title = "Immediately"; ObjectID = "Cox-El-L6P";</note>
-      </trans-unit>
-      <trans-unit id="CwQ-pC-UyW.title" translate="no" xml:space="preserve">
-        <source>ⓘ</source>
-        <note>Class = "NSButtonCell"; title = "ⓘ"; ObjectID = "CwQ-pC-UyW";</note>
-      </trans-unit>
-      <trans-unit id="Dfg-bJ-Q7Y.title" xml:space="preserve">
-        <source>Hide windows on the edge of the screen and unhide them by moving the cursor to the screen edge</source>
-        <target state="translated">将窗口隐藏在屏幕边缘，将光标移到屏幕边缘即可重新显示</target>
-        <note>Class = "NSTextFieldCell"; title = "Hide windows on the edge of the screen and unhide them by moving the cursor to the screen edge"; ObjectID = "Dfg-bJ-Q7Y";</note>
-      </trans-unit>
-      <trans-unit id="DhF-6c-x6M.title" xml:space="preserve">
-        <source>When any other action is performed on it</source>
-        <target state="translated">对其执行任何其他操作时</target>
-        <note>Class = "NSButtonCell"; title = "When any other action is performed on it"; ObjectID = "DhF-6c-x6M";</note>
-      </trans-unit>
-      <trans-unit id="EDx-JR-xWK.title" xml:space="preserve">
-        <source>Pinned app width</source>
-        <target state="translated">已固定应用的宽度</target>
-        <note>Class = "NSTextFieldCell"; title = "Pinned app width"; ObjectID = "EDx-JR-xWK";</note>
-      </trans-unit>
-      <trans-unit id="Eeo-y8-JHB.title" xml:space="preserve">
-        <source>Side</source>
-        <target state="translated">位置</target>
-        <note>Class = "NSTextFieldCell"; title = "Side"; ObjectID = "Eeo-y8-JHB";</note>
-      </trans-unit>
-      <trans-unit id="EiV-b9-bZT.title" xml:space="preserve">
-        <source>0.1 seconds</source>
-        <target state="translated">0.1 秒</target>
-        <note>Class = "NSMenuItem"; title = "0.1 seconds"; ObjectID = "EiV-b9-bZT";</note>
-      </trans-unit>
-      <trans-unit id="F2f-93-dhh.title" xml:space="preserve">
-        <source>Hide stashed windows in the corner if left visible</source>
-        <target state="translated">将收起后仍露出的窗口藏到角落</target>
-        <note>Class = "NSButtonCell"; title = "Hide stashed windows in the corner if left visible"; ObjectID = "F2f-93-dhh";</note>
-      </trans-unit>
-      <trans-unit id="FUe-5b-F5M.title" xml:space="preserve">
-        <source>Keep a chosen application visible on the side of your primary screen at all times (Todo Mode in Rectangle)</source>
-        <target state="translated">让选定的应用始终显示在主屏幕的一侧（Rectangle 中的待办模式）</target>
-        <note>Class = "NSTextFieldCell"; title = "Keep a chosen application visible on the side of your primary screen at all times (Todo Mode in Rectangle)"; ObjectID = "FUe-5b-F5M";</note>
-      </trans-unit>
-      <trans-unit id="FbR-w7-7PY.title" xml:space="preserve">
-        <source>hits the screen edge</source>
-        <target state="translated">触及屏幕边缘时算起</target>
-        <note>Class = "NSMenuItem"; title = "hits the screen edge"; ObjectID = "FbR-w7-7PY";</note>
-      </trans-unit>
-      <trans-unit id="Fdy-fq-9DS.title" xml:space="preserve">
-        <source>1.0 seconds</source>
-        <target state="translated">1.0 秒</target>
-        <note>Class = "NSMenuItem"; title = "1.0 seconds"; ObjectID = "Fdy-fq-9DS";</note>
-      </trans-unit>
-      <trans-unit id="FeR-SN-W3E.title" xml:space="preserve">
-        <source>0.9 seconds</source>
-        <target state="translated">0.9 秒</target>
-        <note>Class = "NSMenuItem"; title = "0.9 seconds"; ObjectID = "FeR-SN-W3E";</note>
-      </trans-unit>
-      <trans-unit id="FkF-nY-cMF.title" xml:space="preserve">
-        <source>Left Half</source>
-        <target state="translated">左半屏</target>
-        <note>Class = "NSTextFieldCell"; title = "Left Half"; ObjectID = "FkF-nY-cMF";</note>
-      </trans-unit>
-      <trans-unit id="Fl2-bT-089.title" xml:space="preserve">
-        <source>▼ Shortcuts</source>
-        <target state="translated">▼ 键盘快捷键</target>
-        <note>Class = "NSButtonCell"; title = "▼ Shortcuts"; ObjectID = "Fl2-bT-089";</note>
       </trans-unit>
       <trans-unit id="GBD-r4-uxe.title" xml:space="preserve">
         <source>Show window actions in menu bar menu </source>
         <target state="translated">在菜单栏菜单中显示窗口操作 </target>
         <note>Class = "NSButtonCell"; title = "Show window actions in menu bar menu "; ObjectID = "GBD-r4-uxe";</note>
       </trans-unit>
-      <trans-unit id="GpG-Eh-LnY.title" xml:space="preserve">
-        <source>0.2 seconds</source>
-        <target state="translated">0.2 秒</target>
-        <note>Class = "NSMenuItem"; title = "0.2 seconds"; ObjectID = "GpG-Eh-LnY";</note>
-      </trans-unit>
-      <trans-unit id="HPp-vn-ElH.title" xml:space="preserve">
-        <source>0.6 seconds</source>
-        <target state="translated">0.6 秒</target>
-        <note>Class = "NSMenuItem"; title = "0.6 seconds"; ObjectID = "HPp-vn-ElH";</note>
-      </trans-unit>
-      <trans-unit id="Hw8-eZ-5IT.title" xml:space="preserve">
-        <source>▶︎ Behavior</source>
-        <target state="translated">▶︎ 行为</target>
-        <note>Class = "NSButtonCell"; title = "▶︎ Behavior"; ObjectID = "Hw8-eZ-5IT";</note>
-      </trans-unit>
       <trans-unit id="K6j-ED-iiY.title" xml:space="preserve">
         <source>Category</source>
         <target state="translated">类别</target>
         <note>Class = "NSTextFieldCell"; title = "Category"; ObjectID = "K6j-ED-iiY";</note>
-      </trans-unit>
-      <trans-unit id="M7p-qd-lVa.title" xml:space="preserve">
-        <source>Pin</source>
-        <target state="translated">固定</target>
-        <note>Class = "NSViewController"; title = "Pin"; ObjectID = "M7p-qd-lVa";</note>
-      </trans-unit>
-      <trans-unit id="Myk-8o-ApJ.title" xml:space="preserve">
-        <source>Tabs</source>
-        <target state="translated">标签</target>
-        <note>Class = "NSButtonCell"; title = "Tabs"; ObjectID = "Myk-8o-ApJ";</note>
-      </trans-unit>
-      <trans-unit id="Nh5-Ai-jcg.title" xml:space="preserve">
-        <source>Show in menu</source>
-        <target state="translated">在菜单中显示</target>
-        <note>Class = "NSButtonCell"; title = "Show in menu"; ObjectID = "Nh5-Ai-jcg";</note>
-      </trans-unit>
-      <trans-unit id="OxF-js-zUx.title" xml:space="preserve">
-        <source>only if holding Command ⌘</source>
-        <target state="translated">仅在按住 Command ⌘ 时</target>
-        <note>Class = "NSButtonCell"; title = "only if holding Command ⌘"; ObjectID = "OxF-js-zUx";</note>
-      </trans-unit>
-      <trans-unit id="Ozt-Fk-SFo.title" xml:space="preserve">
-        <source>Reflow pin</source>
-        <target state="translated">重新排列固定窗口</target>
-        <note>Class = "NSTextFieldCell"; title = "Reflow pin"; ObjectID = "Ozt-Fk-SFo";</note>
       </trans-unit>
       <trans-unit id="PIg-LG-fxB.title" xml:space="preserve">
         <source>Submenu</source>
         <target state="translated">子菜单</target>
         <note>Class = "NSButtonCell"; title = "Submenu"; ObjectID = "PIg-LG-fxB";</note>
       </trans-unit>
-      <trans-unit id="Pvd-IX-WCa.title" xml:space="preserve">
-        <source>Hide a stashed window…</source>
-        <target state="translated">隐藏收起的窗口…</target>
-        <note>Class = "NSTextFieldCell"; title = "Hide a stashed window…"; ObjectID = "Pvd-IX-WCa";</note>
-      </trans-unit>
-      <trans-unit id="RFR-ED-R2q.title" xml:space="preserve">
-        <source>Left Half</source>
-        <target state="translated">左半屏</target>
-        <note>Class = "NSTextFieldCell"; title = "Left Half"; ObjectID = "RFR-ED-R2q";</note>
-      </trans-unit>
-      <trans-unit id="UlE-Zb-VZL.title" xml:space="preserve">
-        <source>0.8 seconds</source>
-        <target state="translated">0.8 秒</target>
-        <note>Class = "NSMenuItem"; title = "0.8 seconds"; ObjectID = "UlE-Zb-VZL";</note>
-      </trans-unit>
-      <trans-unit id="V8P-fg-JfH.title" xml:space="preserve">
-        <source>0.2 seconds</source>
-        <target state="translated">0.2 秒</target>
-        <note>Class = "NSMenuItem"; title = "0.2 seconds"; ObjectID = "V8P-fg-JfH";</note>
-      </trans-unit>
       <trans-unit id="Vgv-Bd-dWp.title" xml:space="preserve">
         <source>Left Half</source>
         <target state="translated">左半屏</target>
         <note>Class = "NSTextFieldCell"; title = "Left Half"; ObjectID = "Vgv-Bd-dWp";</note>
-      </trans-unit>
-      <trans-unit id="VkO-fk-uxJ.title" xml:space="preserve">
-        <source>0.7 seconds</source>
-        <target state="translated">0.7 秒</target>
-        <note>Class = "NSMenuItem"; title = "0.7 seconds"; ObjectID = "VkO-fk-uxJ";</note>
-      </trans-unit>
-      <trans-unit id="Vod-5c-BTT.title" xml:space="preserve">
-        <source>0.4 seconds</source>
-        <target state="translated">0.4 秒</target>
-        <note>Class = "NSMenuItem"; title = "0.4 seconds"; ObjectID = "Vod-5c-BTT";</note>
       </trans-unit>
       <trans-unit id="WhY-RE-xv2.title" xml:space="preserve">
         <source>Show as context menu with left click + modifiers:</source>
@@ -3857,492 +3565,10 @@ If you really want to use this key combination, most shortcuts can be changed in
         <target state="translated">使用键盘快捷键以快捷菜单显示：</target>
         <note>Class = "NSTextFieldCell"; title = "Show as context menu with keyboard shortcut:"; ObjectID = "X7w-Lg-20A";</note>
       </trans-unit>
-      <trans-unit id="XWL-q0-h73.title" xml:space="preserve">
-        <source>0.7 seconds</source>
-        <target state="translated">0.7 秒</target>
-        <note>Class = "NSMenuItem"; title = "0.7 seconds"; ObjectID = "XWL-q0-h73";</note>
-      </trans-unit>
-      <trans-unit id="XaB-Uq-AmI.title" xml:space="preserve">
-        <source>0.3 seconds</source>
-        <target state="translated">0.3 秒</target>
-        <note>Class = "NSMenuItem"; title = "0.3 seconds"; ObjectID = "XaB-Uq-AmI";</note>
-      </trans-unit>
-      <trans-unit id="YoC-d8-uHo.title" xml:space="preserve">
-        <source>Enable Pin Mode</source>
-        <target state="translated">启用固定模式</target>
-        <note>Class = "NSButtonCell"; title = "Enable Pin Mode"; ObjectID = "YoC-d8-uHo";</note>
-      </trans-unit>
-      <trans-unit id="ZyW-qT-KUw.title" xml:space="preserve">
-        <source>Enable Stash</source>
-        <target state="translated">启用收起</target>
-        <note>Class = "NSButtonCell"; title = "Enable Stash"; ObjectID = "ZyW-qT-KUw";</note>
-      </trans-unit>
-      <trans-unit id="aN1-Mw-BgY.title" xml:space="preserve">
-        <source>0.5 seconds</source>
-        <target state="translated">0.5 秒</target>
-        <note>Class = "NSMenuItem"; title = "0.5 seconds"; ObjectID = "aN1-Mw-BgY";</note>
-      </trans-unit>
-      <trans-unit id="b4n-2r-uIW.title" xml:space="preserve">
-        <source>When moved clear of the screen edge</source>
-        <target state="translated">从屏幕边缘移开时</target>
-        <note>Class = "NSButtonCell"; title = "When moved clear of the screen edge"; ObjectID = "b4n-2r-uIW";</note>
-      </trans-unit>
-      <trans-unit id="b7v-BA-QBu.title" xml:space="preserve">
-        <source>Animate window movement</source>
-        <target state="translated">窗口移动动画</target>
-        <note>Class = "NSButtonCell"; title = "Animate window movement"; ObjectID = "b7v-BA-QBu";</note>
-      </trans-unit>
-      <trans-unit id="c6o-NW-Ujg.title" xml:space="preserve">
-        <source>after the cursor</source>
-        <target state="translated">，从光标</target>
-        <note>Class = "NSTextFieldCell"; title = "after the cursor"; ObjectID = "c6o-NW-Ujg";</note>
-      </trans-unit>
-      <trans-unit id="cRw-B1-L1r.title" xml:space="preserve">
-        <source>Show Pin Mode in menu</source>
-        <target state="translated">在菜单中显示固定模式</target>
-        <note>Class = "NSButtonCell"; title = "Show Pin Mode in menu"; ObjectID = "cRw-B1-L1r";</note>
-      </trans-unit>
-      <trans-unit id="gM6-Nc-EnR.title" xml:space="preserve">
-        <source>0.9 seconds</source>
-        <target state="translated">0.9 秒</target>
-        <note>Class = "NSMenuItem"; title = "0.9 seconds"; ObjectID = "gM6-Nc-EnR";</note>
-      </trans-unit>
-      <trans-unit id="gpf-6r-IbY.title" translate="no" xml:space="preserve">
-        <source>%</source>
-        <note>Class = "NSMenuItem"; title = "%"; ObjectID = "gpf-6r-IbY";</note>
-      </trans-unit>
-      <trans-unit id="kqa-nb-6bj.title" xml:space="preserve">
-        <source>px</source>
-        <target state="translated">px</target>
-        <note>Class = "NSMenuItem"; title = "px"; ObjectID = "kqa-nb-6bj";</note>
-      </trans-unit>
-      <trans-unit id="lq8-Kg-haZ.title" xml:space="preserve">
-        <source>after the cursor hits the screen edge</source>
-        <target state="translated">，从光标触及屏幕边缘时算起</target>
-        <note>Class = "NSTextFieldCell"; title = "after the cursor hits the screen edge"; ObjectID = "lq8-Kg-haZ";</note>
-      </trans-unit>
-      <trans-unit id="mzQ-3l-eD9.title" xml:space="preserve">
-        <source>0.8 seconds</source>
-        <target state="translated">0.8 秒</target>
-        <note>Class = "NSMenuItem"; title = "0.8 seconds"; ObjectID = "mzQ-3l-eD9";</note>
-      </trans-unit>
       <trans-unit id="nzP-9t-SKo.title" xml:space="preserve">
         <source>The keyboard shortcut will always operate on the frontmost window. The click + modifiers will operate on the window under the cursor, if found.</source>
         <target state="translated">键盘快捷键始终作用于最前面的窗口。点按 + 修饰键将作用于光标下的窗口（如果有）。</target>
         <note>Class = "NSTextFieldCell"; title = "The keyboard shortcut will always operate on the frontmost window. The click + modifiers will operate on the window under the cursor, if found."; ObjectID = "nzP-9t-SKo";</note>
-      </trans-unit>
-      <trans-unit id="oYQ-fU-CEg.title" xml:space="preserve">
-        <source>0.6 seconds</source>
-        <target state="translated">0.6 秒</target>
-        <note>Class = "NSMenuItem"; title = "0.6 seconds"; ObjectID = "oYQ-fU-CEg";</note>
-      </trans-unit>
-      <trans-unit id="rTx-PM-Duf.title" xml:space="preserve">
-        <source>Right</source>
-        <target state="translated">右侧</target>
-        <note>Class = "NSMenuItem"; title = "Right"; ObjectID = "rTx-PM-Duf";</note>
-      </trans-unit>
-      <trans-unit id="scD-di-3Y5.title" xml:space="preserve">
-        <source>Unhide a window…</source>
-        <target state="translated">取消隐藏窗口…</target>
-        <note>Class = "NSTextFieldCell"; title = "Unhide a window…"; ObjectID = "scD-di-3Y5";</note>
-      </trans-unit>
-      <trans-unit id="st3-j1-Kp2.title" xml:space="preserve">
-        <source>0.3 seconds</source>
-        <target state="translated">0.3 秒</target>
-        <note>Class = "NSMenuItem"; title = "0.3 seconds"; ObjectID = "st3-j1-Kp2";</note>
-      </trans-unit>
-      <trans-unit id="ueY-Uh-GsS.title" xml:space="preserve">
-        <source>Left</source>
-        <target state="translated">左侧</target>
-        <note>Class = "NSMenuItem"; title = "Left"; ObjectID = "ueY-Uh-GsS";</note>
-      </trans-unit>
-      <trans-unit id="xHZ-rW-Ryq.title" xml:space="preserve">
-        <source>Category</source>
-        <target state="translated">类别</target>
-        <note>Class = "NSTextFieldCell"; title = "Category"; ObjectID = "xHZ-rW-Ryq";</note>
-      </trans-unit>
-      <trans-unit id="ziF-72-TS8.title" xml:space="preserve">
-        <source>only if holding Command ⌘</source>
-        <target state="translated">仅在按住 Command ⌘ 时</target>
-        <note>Class = "NSButtonCell"; title = "only if holding Command ⌘"; ObjectID = "ziF-72-TS8";</note>
-      </trans-unit>
-    </body>
-  </file>
-  <file original="Rectangle Pro/Base.lproj/Welcome.storyboard" source-language="en" target-language="zh-Hans" datatype="plaintext">
-    <header>
-      <tool tool-id="com.apple.dt.xcode" tool-name="Xcode" tool-version="27.2" build-num="27B52"/>
-    </header>
-    <body>
-      <trans-unit id="0fT-Yu-cry.title" xml:space="preserve">
-        <source>Decimal or fraction values less than 1 specify dimensions relative to the screen size.</source>
-        <target state="translated">小于 1 的小数或分数表示相对于屏幕大小的尺寸。</target>
-        <note>Class = "NSTextFieldCell"; title = "Decimal or fraction values less than 1 specify dimensions relative to the screen size."; ObjectID = "0fT-Yu-cry";</note>
-      </trans-unit>
-      <trans-unit id="1XP-MM-Lsi.title" xml:space="preserve">
-        <source>Use values greater than 1 to specify pixel dimensions.</source>
-        <target state="translated">使用大于 1 的值来指定像素尺寸。</target>
-        <note>Class = "NSTextFieldCell"; title = "Use values greater than 1 to specify pixel dimensions."; ObjectID = "1XP-MM-Lsi";</note>
-      </trans-unit>
-      <trans-unit id="2eS-nb-w3f.title" xml:space="preserve">
-        <source>Hide windows on the edge of the screen and unhide them by moving the cursor to the screen edge where the window was hidden.
-
-This concept came from an excellent app called Tuck by Irradiated Software.</source>
-        <target state="translated">将窗口隐藏在屏幕边缘，将光标移到窗口隐藏处的屏幕边缘即可重新显示。
-
-这一概念源自 Irradiated Software 出品的优秀应用 Tuck。</target>
-        <note>Class = "NSTextFieldCell"; title = "Hide windows on the edge of the screen and unhide them by moving the cursor to the screen edge where the window was hidden.\n\nThis concept came from an excellent app called Tuck by Irradiated Software."; ObjectID = "2eS-nb-w3f";</note>
-      </trans-unit>
-      <trans-unit id="3VA-xv-8Dc.title" xml:space="preserve">
-        <source>Values greater than 1 specify pixel dimensions.</source>
-        <target state="translated">大于 1 的值表示像素尺寸。</target>
-        <note>Class = "NSTextFieldCell"; title = "Values greater than 1 specify pixel dimensions."; ObjectID = "3VA-xv-8Dc";</note>
-      </trans-unit>
-      <trans-unit id="3YB-Y4-cj6.title" translate="no" xml:space="preserve">
-        <source>•</source>
-        <note>Class = "NSTextFieldCell"; title = "•"; ObjectID = "3YB-Y4-cj6";</note>
-      </trans-unit>
-      <trans-unit id="3dM-hf-dSF.title" translate="no" xml:space="preserve">
-        <source>1.</source>
-        <note>Class = "NSTextFieldCell"; title = "1."; ObjectID = "3dM-hf-dSF";</note>
-      </trans-unit>
-      <trans-unit id="4yy-lF-GtC.title" xml:space="preserve">
-        <source>Launch Rectangle Pro on login</source>
-        <target state="translated">登录时打开 Rectangle Pro</target>
-        <note>Class = "NSButtonCell"; title = "Launch Rectangle Pro on login"; ObjectID = "4yy-lF-GtC";</note>
-      </trans-unit>
-      <trans-unit id="7x6-VX-EXd.title" xml:space="preserve">
-        <source>In order to be used as a snap target:
-1. Width and height must be defined.
-2. Custom positions must have X and Y defined.
-3. The specified display must not be next or previous.</source>
-        <target state="translated">要用作吸附目标：
-1. 必须设置宽度和高度。
-2. 自定义位置必须设置 X 和 Y。
-3. 指定的显示器不能是“下一个”或“上一个”。</target>
-        <note>Class = "NSTextFieldCell"; title = "In order to be used as a snap target:\n1. Width and height must be defined.\n2. Custom positions must have X and Y defined.\n3. The specified display must not be next or previous."; ObjectID = "7x6-VX-EXd";</note>
-      </trans-unit>
-      <trans-unit id="988-0g-F3s.title" xml:space="preserve">
-        <source>Custom Size &amp; Position</source>
-        <target state="translated">自定义大小与位置</target>
-        <note>Class = "NSTextFieldCell"; title = "Custom Size &amp; Position"; ObjectID = "988-0g-F3s";</note>
-      </trans-unit>
-      <trans-unit id="B6w-5J-iVy.title" xml:space="preserve">
-        <source>Skip</source>
-        <target state="translated">跳过</target>
-        <note>Class = "NSButtonCell"; title = "Skip"; ObjectID = "B6w-5J-iVy";</note>
-      </trans-unit>
-      <trans-unit id="CNb-KI-so8.title" xml:space="preserve">
-        <source>Snap Targets</source>
-        <target state="translated">吸附目标</target>
-        <note>Class = "NSTextFieldCell"; title = "Snap Targets"; ObjectID = "CNb-KI-so8";</note>
-      </trans-unit>
-      <trans-unit id="CTO-oM-4Zd.title" xml:space="preserve">
-        <source>Leave values blank to keep the current dimension of the window.</source>
-        <target state="translated">留空以保持窗口当前的尺寸。</target>
-        <note>Class = "NSTextFieldCell"; title = "Leave values blank to keep the current dimension of the window."; ObjectID = "CTO-oM-4Zd";</note>
-      </trans-unit>
-      <trans-unit id="EUi-MM-6UO.title" xml:space="preserve">
-        <source>Make your own shortcuts for other sizes and positions.
-
-Configure sizes and positions per display or on repeat of the shortcut.
-
-You can assign a keyboard shortcut or select these custom configurations for the window throw or long throw.</source>
-        <target state="translated">为其他大小和位置创建自己的快捷键。
-
-可按显示器或按快捷键重复次数配置大小和位置。
-
-可以为这些自定义配置分配键盘快捷键，也可以在窗口投掷或长投掷中选用它们。</target>
-        <note>Class = "NSTextFieldCell"; title = "Make your own shortcuts for other sizes and positions.\n\nConfigure sizes and positions per display or on repeat of the shortcut.\n\nYou can assign a keyboard shortcut or select these custom configurations for the window throw or long throw."; ObjectID = "EUi-MM-6UO";</note>
-      </trans-unit>
-      <trans-unit id="Ggn-Gd-jUU.title" xml:space="preserve">
-        <source>Use decimal or fraction values less than 1 to specify dimensions relative to the screen size.</source>
-        <target state="translated">使用小于 1 的小数或分数来指定相对于屏幕大小的尺寸。</target>
-        <note>Class = "NSTextFieldCell"; title = "Use decimal or fraction values less than 1 to specify dimensions relative to the screen size."; ObjectID = "Ggn-Gd-jUU";</note>
-      </trans-unit>
-      <trans-unit id="Ggv-Pd-HMz.title" xml:space="preserve">
-        <source>Hold the configured modifiers or mouse button, or execute a configured trackpad gesture</source>
-        <target state="translated">按住已配置的修饰键或鼠标按钮，或执行已配置的触控板手势</target>
-        <note>Class = "NSTextFieldCell"; title = "Hold the configured modifiers or mouse button, or execute a configured trackpad gesture"; ObjectID = "Ggv-Pd-HMz";</note>
-      </trans-unit>
-      <trans-unit id="H1t-wh-wgp.title" translate="no" xml:space="preserve">
-        <source>3.</source>
-        <note>Class = "NSTextFieldCell"; title = "3."; ObjectID = "H1t-wh-wgp";</note>
-      </trans-unit>
-      <trans-unit id="Hbz-7X-7lj.title" xml:space="preserve">
-        <source>Setting Global for the app will move all windows not otherwise specified in the layout.</source>
-        <target state="translated">为应用设置“全局”将移动布局中未另行指定的所有窗口。</target>
-        <note>Class = "NSTextFieldCell"; title = "Setting Global for the app will move all windows not otherwise specified in the layout."; ObjectID = "Hbz-7X-7lj";</note>
-      </trans-unit>
-      <trans-unit id="IPN-lP-cQC.title" xml:space="preserve">
-        <source>Bring the app you want to pin frontmost</source>
-        <target state="translated">前置要固定的应用</target>
-        <note>Class = "NSTextFieldCell"; title = "Bring the app you want to pin frontmost"; ObjectID = "IPN-lP-cQC";</note>
-      </trans-unit>
-      <trans-unit id="Icd-MW-Dd6.title" xml:space="preserve">
-        <source>About Pin Mode</source>
-        <target state="translated">关于固定模式</target>
-        <note>Class = "NSTextFieldCell"; title = "About Pin Mode"; ObjectID = "Icd-MW-Dd6";</note>
-      </trans-unit>
-      <trans-unit id="Jkq-pv-Ta7.title" translate="no" xml:space="preserve">
-        <source>3.</source>
-        <note>Class = "NSTextFieldCell"; title = "3."; ObjectID = "Jkq-pv-Ta7";</note>
-      </trans-unit>
-      <trans-unit id="Js7-Wc-mG0.title" xml:space="preserve">
-        <source>In the Rectangle Pro menu, select
-"Pin [Application]"</source>
-        <target state="translated">在 Rectangle Pro 菜单中，选择
-“固定［应用］”</target>
-        <note>Class = "NSTextFieldCell"; title = "In the Rectangle Pro menu, select\n\"Pin [Application]\""; ObjectID = "Js7-Wc-mG0";</note>
-      </trans-unit>
-      <trans-unit id="KCh-Iq-WO0.title" xml:space="preserve">
-        <source>Press the ＋ on an existing app configuration to add another configuration per display or on repeat of the shortcut.</source>
-        <target state="translated">点按现有应用配置上的＋，即可按显示器或按快捷键重复次数添加其他配置。</target>
-        <note>Class = "NSTextFieldCell"; title = "Press the ＋ on an existing app configuration to add another configuration per display or on repeat of the shortcut."; ObjectID = "KCh-Iq-WO0";</note>
-      </trans-unit>
-      <trans-unit id="Kbd-EO-aRB.title" xml:space="preserve">
-        <source>Drag a window to make the Snap Panel appear.
-
-Place your cursor over an item in the panel and release to snap.</source>
-        <target state="translated">拖移窗口即可显示吸附面板。
-
-将光标放在面板中的某一项上并松开即可吸附。</target>
-        <note>Class = "NSTextFieldCell"; title = "Drag a window to make the Snap Panel appear.\n\nPlace your cursor over an item in the panel and release to snap."; ObjectID = "Kbd-EO-aRB";</note>
-      </trans-unit>
-      <trans-unit id="KeR-HN-lZe.title" translate="no" xml:space="preserve">
-        <source>•</source>
-        <note>Class = "NSTextFieldCell"; title = "•"; ObjectID = "KeR-HN-lZe";</note>
-      </trans-unit>
-      <trans-unit id="L5A-Yf-LoY.title" xml:space="preserve">
-        <source>Custom Sizes &amp; Positions and Layouts can be used as drag and drop targets for snapping.
-
-Drag a window to the target area to see the footprint and drop it to snap the window into place.</source>
-        <target state="translated">自定义大小与位置以及布局都可用作拖放吸附的目标。
-
-将窗口拖移到目标区域即可看到预览框，松开即可将窗口吸附到位。</target>
-        <note>Class = "NSTextFieldCell"; title = "Custom Sizes &amp; Positions and Layouts can be used as drag and drop targets for snapping.\n\nDrag a window to the target area to see the footprint and drop it to snap the window into place."; ObjectID = "L5A-Yf-LoY";</note>
-      </trans-unit>
-      <trans-unit id="MgL-5z-RHy.title" translate="no" xml:space="preserve">
-        <source>•</source>
-        <note>Class = "NSTextFieldCell"; title = "•"; ObjectID = "MgL-5z-RHy";</note>
-      </trans-unit>
-      <trans-unit id="MnC-9Q-L1l.title" xml:space="preserve">
-        <source>Release the modifiers, mouse button, or touch from trackpad to snap the window into place</source>
-        <target state="translated">松开修饰键、鼠标按钮或将手指移离触控板，即可将窗口吸附到位</target>
-        <note>Class = "NSTextFieldCell"; title = "Release the modifiers, mouse button, or touch from trackpad to snap the window into place"; ObjectID = "MnC-9Q-L1l";</note>
-      </trans-unit>
-      <trans-unit id="NJF-UV-EfC.title" xml:space="preserve">
-        <source>Use App Icon color instead of random color</source>
-        <target state="translated">使用应用图标颜色而非随机颜色</target>
-        <note>Class = "NSButtonCell"; title = "Use App Icon color instead of random color"; ObjectID = "NJF-UV-EfC";</note>
-      </trans-unit>
-      <trans-unit id="NfV-GM-YQQ.title" xml:space="preserve">
-        <source>Welcome</source>
-        <target state="translated">欢迎</target>
-        <note>Class = "NSWindow"; title = "Welcome"; ObjectID = "NfV-GM-YQQ";</note>
-      </trans-unit>
-      <trans-unit id="ONe-vh-Daz.title" translate="no" xml:space="preserve">
-        <source>•</source>
-        <note>Class = "NSTextFieldCell"; title = "•"; ObjectID = "ONe-vh-Daz";</note>
-      </trans-unit>
-      <trans-unit id="PSO-Qj-Ofx.title" xml:space="preserve">
-        <source>If you find that your stashed windows often overlap, try checking the box for color tabs to get cursor areas that don't overlap.</source>
-        <target state="translated">如果收起的窗口经常重叠，请尝试勾选彩色标签选项，以获得不重叠的光标区域。</target>
-        <note>Class = "NSTextFieldCell"; title = "If you find that your stashed windows often overlap, try checking the box for color tabs to get cursor areas that don't overlap."; ObjectID = "PSO-Qj-Ofx";</note>
-      </trans-unit>
-      <trans-unit id="PVF-kg-9XD.title" translate="no" xml:space="preserve">
-        <source>•</source>
-        <note>Class = "NSTextFieldCell"; title = "•"; ObjectID = "PVF-kg-9XD";</note>
-      </trans-unit>
-      <trans-unit id="PWq-vi-Oz9.title" xml:space="preserve">
-        <source>Press the ＋ on an existing app configuration to add another configuration that will be executed on the corresponding subsequent shortcut keypress.</source>
-        <target state="translated">点按现有应用配置上的＋，即可添加另一个配置，在之后再次按下快捷键时执行。</target>
-        <note>Class = "NSTextFieldCell"; title = "Press the ＋ on an existing app configuration to add another configuration that will be executed on the corresponding subsequent shortcut keypress."; ObjectID = "PWq-vi-Oz9";</note>
-      </trans-unit>
-      <trans-unit id="PXC-Po-E3q.title" xml:space="preserve">
-        <source>App Icon Size</source>
-        <target state="translated">应用图标大小</target>
-        <note>Class = "NSTextFieldCell"; title = "App Icon Size"; ObjectID = "PXC-Po-E3q";</note>
-      </trans-unit>
-      <trans-unit id="R3d-j3-JG7.title" xml:space="preserve">
-        <source>Quick Throw</source>
-        <target state="translated">快速投掷</target>
-        <note>Class = "NSTextFieldCell"; title = "Quick Throw"; ObjectID = "R3d-j3-JG7";</note>
-      </trans-unit>
-      <trans-unit id="Rat-fb-m0w.title" xml:space="preserve">
-        <source>Snap Targets created in the Layouts tab are associated with the specified Application</source>
-        <target state="translated">在“布局”标签页中创建的吸附目标与指定的应用关联</target>
-        <note>Class = "NSTextFieldCell"; title = "Snap Targets created in the Layouts tab are associated with the specified Application"; ObjectID = "Rat-fb-m0w";</note>
-      </trans-unit>
-      <trans-unit id="T4V-MQ-pKa.title" xml:space="preserve">
-        <source>1. Place your cursor over a window
-2. Hold command and control 
-3. Move your cursor
-4. Release command and control</source>
-        <target state="translated">1. 将光标放在窗口上
-2. 按住 Command 和 Control 
-3. 移动光标
-4. 松开 Command 和 Control</target>
-        <note>Class = "NSTextFieldCell"; title = "1. Place your cursor over a window\n2. Hold command and control \n3. Move your cursor\n4. Release command and control"; ObjectID = "T4V-MQ-pKa";</note>
-      </trans-unit>
-      <trans-unit id="Tn6-Xb-jUw.title" translate="no" xml:space="preserve">
-        <source>1.</source>
-        <note>Class = "NSTextFieldCell"; title = "1."; ObjectID = "Tn6-Xb-jUw";</note>
-      </trans-unit>
-      <trans-unit id="UFp-ic-MRh.title" xml:space="preserve">
-        <source>Keep a chosen application visible on the right side of your primary screen at all times</source>
-        <target state="translated">让选定的应用始终显示在主屏幕的右侧</target>
-        <note>Class = "NSTextFieldCell"; title = "Keep a chosen application visible on the right side of your primary screen at all times"; ObjectID = "UFp-ic-MRh";</note>
-      </trans-unit>
-      <trans-unit id="WpF-LA-nGw.title" xml:space="preserve">
-        <source>Layouts</source>
-        <target state="translated">布局</target>
-        <note>Class = "NSTextFieldCell"; title = "Layouts"; ObjectID = "WpF-LA-nGw";</note>
-      </trans-unit>
-      <trans-unit id="YGn-Wg-dba.title" xml:space="preserve">
-        <source>While in Pin Mode, you can refresh the Pin Mode layout by selecting "Reflow Pin" in the Rectangle Pro menu or executing the associated keyboard shortcut.</source>
-        <target state="translated">在固定模式下，可以在 Rectangle Pro 菜单中选择“重新排列固定窗口”或使用相应的键盘快捷键来刷新固定模式布局。</target>
-        <note>Class = "NSTextFieldCell"; title = "While in Pin Mode, you can refresh the Pin Mode layout by selecting \"Reflow Pin\" in the Rectangle Pro menu or executing the associated keyboard shortcut."; ObjectID = "YGn-Wg-dba";</note>
-      </trans-unit>
-      <trans-unit id="YtT-Im-uj5.title" translate="no" xml:space="preserve">
-        <source>•</source>
-        <note>Class = "NSTextFieldCell"; title = "•"; ObjectID = "YtT-Im-uj5";</note>
-      </trans-unit>
-      <trans-unit id="bMV-hm-tpT.title" translate="no" xml:space="preserve">
-        <source>•</source>
-        <note>Class = "NSTextFieldCell"; title = "•"; ObjectID = "bMV-hm-tpT";</note>
-      </trans-unit>
-      <trans-unit id="bNu-rh-JEK.title" xml:space="preserve">
-        <source>Leave values blank to keep the current dimension of the window.</source>
-        <target state="translated">留空以保持窗口当前的尺寸。</target>
-        <note>Class = "NSTextFieldCell"; title = "Leave values blank to keep the current dimension of the window."; ObjectID = "bNu-rh-JEK";</note>
-      </trans-unit>
-      <trans-unit id="bid-JU-FtK.title" translate="no" xml:space="preserve">
-        <source>2.</source>
-        <note>Class = "NSTextFieldCell"; title = "2."; ObjectID = "bid-JU-FtK";</note>
-      </trans-unit>
-      <trans-unit id="bnM-Eh-cAi.title" xml:space="preserve">
-        <source>Stash</source>
-        <target state="translated">收起</target>
-        <note>Class = "NSTextFieldCell"; title = "Stash"; ObjectID = "bnM-Eh-cAi";</note>
-      </trans-unit>
-      <trans-unit id="cpM-QA-gnX.title" translate="no" xml:space="preserve">
-        <source>•</source>
-        <note>Class = "NSTextFieldCell"; title = "•"; ObjectID = "cpM-QA-gnX";</note>
-      </trans-unit>
-      <trans-unit id="dhO-dM-hRX.title" xml:space="preserve">
-        <source>In the Rectangle Pro menu, enable Pin Mode.</source>
-        <target state="translated">在 Rectangle Pro 菜单中启用固定模式。</target>
-        <note>Class = "NSTextFieldCell"; title = "In the Rectangle Pro menu, enable Pin Mode."; ObjectID = "dhO-dM-hRX";</note>
-      </trans-unit>
-      <trans-unit id="ezs-6G-XBn.title" translate="no" xml:space="preserve">
-        <source>•</source>
-        <note>Class = "NSTextFieldCell"; title = "•"; ObjectID = "ezs-6G-XBn";</note>
-      </trans-unit>
-      <trans-unit id="iWO-S0-JsD.title" translate="no" xml:space="preserve">
-        <source>•</source>
-        <note>Class = "NSTextFieldCell"; title = "•"; ObjectID = "iWO-S0-JsD";</note>
-      </trans-unit>
-      <trans-unit id="ii1-dj-UDr.title" translate="no" xml:space="preserve">
-        <source>•</source>
-        <note>Class = "NSTextFieldCell"; title = "•"; ObjectID = "ii1-dj-UDr";</note>
-      </trans-unit>
-      <trans-unit id="k41-B6-WId.title" translate="no" xml:space="preserve">
-        <source>•</source>
-        <note>Class = "NSTextFieldCell"; title = "•"; ObjectID = "k41-B6-WId";</note>
-      </trans-unit>
-      <trans-unit id="kBL-C5-mQl.title" translate="no" xml:space="preserve">
-        <source>4.</source>
-        <note>Class = "NSTextFieldCell"; title = "4."; ObjectID = "kBL-C5-mQl";</note>
-      </trans-unit>
-      <trans-unit id="moN-uh-T54.title" translate="no" xml:space="preserve">
-        <source>Rectangle Pro</source>
-        <note>Class = "NSTextFieldCell"; title = "Rectangle Pro"; ObjectID = "moN-uh-T54";</note>
-      </trans-unit>
-      <trans-unit id="oRJ-Dg-xRi.title" xml:space="preserve">
-        <source>Select Custom Origin in the dropdown to also specify the X and Y bottom left origin of your window.</source>
-        <target state="translated">在下拉菜单中选择“自定义原点”，即可同时指定窗口左下角原点的 X 和 Y 坐标。</target>
-        <note>Class = "NSTextFieldCell"; title = "Select Custom Origin in the dropdown to also specify the X and Y bottom left origin of your window."; ObjectID = "oRJ-Dg-xRi";</note>
-      </trans-unit>
-      <trans-unit id="p9j-pp-GAN.title" xml:space="preserve">
-        <source>Select Custom Origin in the dropdown to also specify the X and Y bottom left origin of your window.</source>
-        <target state="translated">在下拉菜单中选择“自定义原点”，即可同时指定窗口左下角原点的 X 和 Y 坐标。</target>
-        <note>Class = "NSTextFieldCell"; title = "Select Custom Origin in the dropdown to also specify the X and Y bottom left origin of your window."; ObjectID = "p9j-pp-GAN";</note>
-      </trans-unit>
-      <trans-unit id="qxn-2u-k63.title" xml:space="preserve">
-        <source>Move your cursor to select a size/position</source>
-        <target state="translated">移动光标以选择大小／位置</target>
-        <note>Class = "NSTextFieldCell"; title = "Move your cursor to select a size/position"; ObjectID = "qxn-2u-k63";</note>
-      </trans-unit>
-      <trans-unit id="s7k-if-5dX.title" xml:space="preserve">
-        <source>The Snap Panel</source>
-        <target state="translated">吸附面板</target>
-        <note>Class = "NSTextFieldCell"; title = "The Snap Panel"; ObjectID = "s7k-if-5dX";</note>
-      </trans-unit>
-      <trans-unit id="sAm-yf-ZhS.title" xml:space="preserve">
-        <source>While moving the cursor up, down, left, or right across a window, press and release the configured modifier key to snap the window</source>
-        <target state="translated">在窗口上向上、下、左、右移动光标时，按下并松开已配置的修饰键即可吸附窗口</target>
-        <note>Class = "NSTextFieldCell"; title = "While moving the cursor up, down, left, or right across a window, press and release the configured modifier key to snap the window"; ObjectID = "sAm-yf-ZhS";</note>
-      </trans-unit>
-      <trans-unit id="sQ0-rX-jlu.title" xml:space="preserve">
-        <source>The Window Throw is a quick and easy way to set the size and position of a window under the cursor, even if it's not frontmost.</source>
-        <target state="translated">窗口投掷可以快速简便地设置光标下窗口的大小和位置，即使该窗口不在最前面。</target>
-        <note>Class = "NSTextFieldCell"; title = "The Window Throw is a quick and easy way to set the size and position of a window under the cursor, even if it's not frontmost."; ObjectID = "sQ0-rX-jlu";</note>
-      </trans-unit>
-      <trans-unit id="svK-oQ-w84.title" xml:space="preserve">
-        <source>Stash Tabs</source>
-        <target state="translated">已收起窗口的标签</target>
-        <note>Class = "NSTextFieldCell"; title = "Stash Tabs"; ObjectID = "svK-oQ-w84";</note>
-      </trans-unit>
-      <trans-unit id="tjy-BJ-o1t.title" xml:space="preserve">
-        <source>Try out the window throw</source>
-        <target state="translated">试试窗口投掷</target>
-        <note>Class = "NSTextFieldCell"; title = "Try out the window throw"; ObjectID = "tjy-BJ-o1t";</note>
-      </trans-unit>
-      <trans-unit id="uJQ-t9-Uc1.title" xml:space="preserve">
-        <source>Window Throw</source>
-        <target state="translated">窗口投掷</target>
-        <note>Class = "NSTextFieldCell"; title = "Window Throw"; ObjectID = "uJQ-t9-Uc1";</note>
-      </trans-unit>
-      <trans-unit id="v2i-Dl-DBs.title" xml:space="preserve">
-        <source>Arrange all of the apps in your workspace at once.
-
-You can select "Save current layout" in the menu to capture the layout for a display.</source>
-        <target state="translated">一次性排列工作区中的所有应用。
-
-可以在菜单中选择“保存当前布局”来记录某个显示器的布局。</target>
-        <note>Class = "NSTextFieldCell"; title = "Arrange all of the apps in your workspace at once.\n\nYou can select \"Save current layout\" in the menu to capture the layout for a display."; ObjectID = "v2i-Dl-DBs";</note>
-      </trans-unit>
-      <trans-unit id="wFs-MO-tzk.title" xml:space="preserve">
-        <source>There are a lot of scenarios that lead to stashed windows still showing some amount on the screen, unless "Hide stashed windows in the corner if left visible" is enabled.</source>
-        <target state="translated">很多情况下，收起的窗口仍会在屏幕上露出一部分，除非启用“将收起后仍露出的窗口藏到角落”。</target>
-        <note>Class = "NSTextFieldCell"; title = "There are a lot of scenarios that lead to stashed windows still showing some amount on the screen, unless \"Hide stashed windows in the corner if left visible\" is enabled."; ObjectID = "wFs-MO-tzk";</note>
-      </trans-unit>
-      <trans-unit id="wbj-De-Bgu.title" xml:space="preserve">
-        <source>Place your cursor over a window</source>
-        <target state="translated">将光标放在窗口上</target>
-        <note>Class = "NSTextFieldCell"; title = "Place your cursor over a window"; ObjectID = "wbj-De-Bgu";</note>
-      </trans-unit>
-      <trans-unit id="ww2-Y5-m6I.title" xml:space="preserve">
-        <source>Show App Icon on the tab</source>
-        <target state="translated">在标签上显示应用图标</target>
-        <note>Class = "NSButtonCell"; title = "Show App Icon on the tab"; ObjectID = "ww2-Y5-m6I";</note>
-      </trans-unit>
-      <trans-unit id="xpV-nZ-OGT.title" translate="no" xml:space="preserve">
-        <source>2.</source>
-        <note>Class = "NSTextFieldCell"; title = "2."; ObjectID = "xpV-nZ-OGT";</note>
-      </trans-unit>
-      <trans-unit id="yYv-3N-pe9.title" translate="no" xml:space="preserve">
-        <source>•</source>
-        <note>Class = "NSTextFieldCell"; title = "•"; ObjectID = "yYv-3N-pe9";</note>
-      </trans-unit>
-      <trans-unit id="yke-NG-7eT.title" xml:space="preserve">
-        <source>Display a tab corresponding to each stashed window. 
-
-This makes it easier to have multiple stashed windows on each side where only one window will be shown or hidden when the cursor is on the screen edge of a tab.</source>
-        <target state="translated">为每个收起的窗口显示一个对应的标签。
-
-这样可以更方便地在每一侧收起多个窗口；当光标位于某个标签所在的屏幕边缘时，只会显示或隐藏一个窗口。</target>
-        <note>Class = "NSTextFieldCell"; title = "Display a tab corresponding to each stashed window. \n\nThis makes it easier to have multiple stashed windows on each side where only one window will be shown or hidden when the cursor is on the screen edge of a tab."; ObjectID = "yke-NG-7eT";</note>
       </trans-unit>
     </body>
   </file>
@@ -4367,9 +3593,14 @@ This makes it easier to have multiple stashed windows on each side where only on
       <tool tool-id="com.apple.dt.xcode" tool-name="Xcode" tool-version="27.2" build-num="27B52"/>
     </header>
     <body>
-      <trans-unit id="" xml:space="preserve">
+      <trans-unit id="" translate="no" xml:space="preserve">
         <source/>
         <note/>
+      </trans-unit>
+      <trans-unit id="%@ %@ is ready to install" xml:space="preserve">
+        <source>%1$@ %2$@ is ready to install</source>
+        <target state="translated">%1$@ %2$@ 已准备好安装</target>
+        <note>Title of the alert for a downloaded update. The arguments are the app name and the new version.</note>
       </trans-unit>
       <trans-unit id="%@ Display" xml:space="preserve">
         <source>%@ Display</source>
@@ -4380,6 +3611,11 @@ This makes it easier to have multiple stashed windows on each side where only on
         <source>%@ Execution</source>
         <target state="translated">第 %@ 次执行</target>
         <note from="auto-generated">A string that describes the display name of a custom action. The argument is a localized string that describes the ordinal position of the action in the parent's list of children.</note>
+      </trans-unit>
+      <trans-unit id="%@ cycles backwards through the configurations." xml:space="preserve">
+        <source>%@ cycles backwards through the configurations.</source>
+        <target state="needs-review-l10n">按 %@ 可反向循环切换各项配置。</target>
+        <note>Tooltip on the shortcut of a custom size &amp; position or layout with repetitions. The argument is the shortcut with Shift added, like ⇧⌃⌥K.</note>
       </trans-unit>
       <trans-unit id="%@ needs your permission to control your window positions" xml:space="preserve">
         <source>%@ needs your permission to control your window positions</source>
@@ -4408,12 +3644,74 @@ This makes it easier to have multiple stashed windows on each side where only on
       </trans-unit>
       <trans-unit id="-" xml:space="preserve">
         <source>-</source>
+        <target state="translated">-</target>
         <note from="auto-generated">Placeholder text in the display selection drop-down menu.</note>
       </trans-unit>
       <trans-unit id="-Display" xml:space="preserve">
         <source>-Display</source>
         <target state="translated">-显示器</target>
         <note from="auto-generated">Description of a screen state when a display is removed.</note>
+      </trans-unit>
+      <trans-unit id="0.1 seconds" xml:space="preserve">
+        <source>0.1 seconds</source>
+        <target state="translated">0.1 秒</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="0.2 seconds" xml:space="preserve">
+        <source>0.2 seconds</source>
+        <target state="translated">0.2 秒</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="0.3 seconds" xml:space="preserve">
+        <source>0.3 seconds</source>
+        <target state="translated">0.3 秒</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="0.4 seconds" xml:space="preserve">
+        <source>0.4 seconds</source>
+        <target state="translated">0.4 秒</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="0.5 seconds" xml:space="preserve">
+        <source>0.5 seconds</source>
+        <target state="translated">0.5 秒</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="0.6 seconds" xml:space="preserve">
+        <source>0.6 seconds</source>
+        <target state="translated">0.6 秒</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="0.7 seconds" xml:space="preserve">
+        <source>0.7 seconds</source>
+        <target state="translated">0.7 秒</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="0.8 seconds" xml:space="preserve">
+        <source>0.8 seconds</source>
+        <target state="translated">0.8 秒</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="0.9 seconds" xml:space="preserve">
+        <source>0.9 seconds</source>
+        <target state="translated">0.9 秒</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="1. Place your cursor over a window&#10;2. Hold command and control &#10;3. Move your cursor&#10;4. Release command and control" xml:space="preserve">
+        <source>1. Place your cursor over a window
+2. Hold command and control 
+3. Move your cursor
+4. Release command and control</source>
+        <target state="translated">1. 将光标放在窗口上
+2. 按住 Command 和 Control 
+3. 移动光标
+4. 松开 Command 和 Control</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="1.0 seconds" xml:space="preserve">
+        <source>1.0 seconds</source>
+        <target state="translated">1.0 秒</target>
+        <note/>
       </trans-unit>
       <trans-unit id="&gt; 1 for pixels" xml:space="preserve">
         <source>&gt; 1 for pixels</source>
@@ -4425,10 +3723,20 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">关于</target>
         <note/>
       </trans-unit>
+      <trans-unit id="About Pin Mode" xml:space="preserve">
+        <source>About Pin Mode</source>
+        <target state="translated">关于固定模式</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Absolute" xml:space="preserve">
         <source>Absolute</source>
         <target state="translated">绝对</target>
         <note>Adjective inserted into phrases such as "Choose Current %@ Dimensions:"; it must agree with the plural "dimensions".</note>
+      </trans-unit>
+      <trans-unit id="Across Display Settings" xml:space="preserve">
+        <source>Across Display Settings</source>
+        <target state="translated">跨显示器设置</target>
+        <note/>
       </trans-unit>
       <trans-unit id="Activate" xml:space="preserve">
         <source>Activate</source>
@@ -4470,9 +3778,9 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">更多三等分</target>
         <note from="auto-generated">Display name for the WindowActionCategory.additionalThirds case.</note>
       </trans-unit>
-      <trans-unit id="Adjacent Windows" xml:space="preserve">
-        <source>Adjacent Windows</source>
-        <target state="translated">相邻窗口</target>
+      <trans-unit id="Adjacent Adjustments" xml:space="preserve">
+        <source>Adjacent Adjustments</source>
+        <target state="translated">相邻调整</target>
         <note/>
       </trans-unit>
       <trans-unit id="Adjust windows when the Dock size or location is changed" xml:space="preserve">
@@ -4490,9 +3798,29 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">所有显示器，%@尺寸…</target>
         <note/>
       </trans-unit>
+      <trans-unit id="All stash actions…" xml:space="preserve">
+        <source>All stash actions…</source>
+        <target state="translated">所有收起操作…</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Allow" xml:space="preserve">
+        <source>Allow</source>
+        <target state="translated">允许</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Allow Rectangle Pro URL action?" xml:space="preserve">
+        <source>Allow Rectangle Pro URL action?</source>
+        <target state="translated">允许 Rectangle Pro 执行 URL 操作？</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Allow any shortcut in shortcut recording fields" xml:space="preserve">
         <source>Allow any shortcut in shortcut recording fields</source>
         <target state="translated">允许在快捷键录制栏中使用任意快捷键</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Allow window actions to share a shortcut" xml:space="preserve">
+        <source>Allow window actions to share a shortcut</source>
+        <target state="needs-review-l10n">允许多个窗口操作共用一个快捷键</target>
         <note/>
       </trans-unit>
       <trans-unit id="Almost Maximize" xml:space="preserve">
@@ -4500,15 +3828,35 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">接近最大化</target>
         <note/>
       </trans-unit>
+      <trans-unit id="Also restore windows resized with Larger or Smaller" xml:space="preserve">
+        <source>Also restore windows resized with Larger or Smaller</source>
+        <target state="translated">同时恢复通过“放大”或“缩小”调整过大小的窗口</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Alternatively, you can use a mouse button, optionally combined with modifier keys." xml:space="preserve">
         <source>Alternatively, you can use a mouse button, optionally combined with modifier keys.</source>
         <target state="translated">也可以改用鼠标按钮，并可搭配修饰键。</target>
         <note from="auto-generated">Text displayed in a message popover showing alternative ways to move a window.</note>
       </trans-unit>
+      <trans-unit id="An external source asked Rectangle Pro to perform &quot;%@&quot; on app bundle id &quot;%@&quot;. Allow?" xml:space="preserve">
+        <source>An external source asked Rectangle Pro to perform "%@" on app bundle id "%@". Allow?</source>
+        <target state="translated">外部来源请求 Rectangle Pro 对 Bundle ID 为“%2$@”的应用执行“%1$@”。是否允许？</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Animate footprint" xml:space="preserve">
         <source>Animate footprint</source>
         <target state="translated">预览框动画</target>
         <note from="auto-generated">A toggle to animate the footprint when snapping.</note>
+      </trans-unit>
+      <trans-unit id="Animate window movement" xml:space="preserve">
+        <source>Animate window movement</source>
+        <target state="translated">窗口移动动画</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Animate windows" xml:space="preserve">
+        <source>Animate windows</source>
+        <target state="translated">窗口动画</target>
+        <note/>
       </trans-unit>
       <trans-unit id="Any" xml:space="preserve">
         <source>Any</source>
@@ -4528,6 +3876,11 @@ This makes it easier to have multiple stashed windows on each side where only on
       <trans-unit id="App Collate Right" xml:space="preserve">
         <source>App Collate Right</source>
         <target state="translated">应用窗口向右聚拢</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="App Icon Size" xml:space="preserve">
+        <source>App Icon Size</source>
+        <target state="translated">应用图标大小</target>
         <note/>
       </trans-unit>
       <trans-unit id="App Left Half" xml:space="preserve">
@@ -4554,6 +3907,11 @@ This makes it easier to have multiple stashed windows on each side where only on
         <source>App Settings</source>
         <target state="translated">应用设置</target>
         <note from="auto-generated">Title of the settings pane for app-related settings.</note>
+      </trans-unit>
+      <trans-unit id="Application" xml:space="preserve">
+        <source>Application</source>
+        <target state="translated">应用</target>
+        <note/>
       </trans-unit>
       <trans-unit id="Applications" xml:space="preserve">
         <source>Applications</source>
@@ -4595,6 +3953,15 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">确定要恢复默认快捷键和吸附区域吗？</target>
         <note/>
       </trans-unit>
+      <trans-unit id="Arrange all of the apps in your workspace at once.&#10;&#10;You can select &quot;Save current layout&quot; in the menu to capture the layout for a display." xml:space="preserve">
+        <source>Arrange all of the apps in your workspace at once.
+
+You can select "Save current layout" in the menu to capture the layout for a display.</source>
+        <target state="translated">一次性排列工作区中的所有应用。
+
+可以在菜单中选择“保存当前布局”来记录某个显示器的布局。</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Automatically restore a display's layout when reconnected" xml:space="preserve">
         <source>Automatically restore a display's layout when reconnected</source>
         <target state="translated">重新连接显示器时自动恢复其布局</target>
@@ -4604,6 +3971,16 @@ This makes it easier to have multiple stashed windows on each side where only on
         <source>Behavior</source>
         <target state="translated">行为</target>
         <note from="auto-generated">The title of the settings pane for the behavior settings.</note>
+      </trans-unit>
+      <trans-unit id="Blur appearance" xml:space="preserve">
+        <source>Blur appearance</source>
+        <target state="translated">模糊外观</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Blur footprint" xml:space="preserve">
+        <source>Blur footprint</source>
+        <target state="translated">模糊预览背景</target>
+        <note/>
       </trans-unit>
       <trans-unit id="Bottom" xml:space="preserve">
         <source>Bottom</source>
@@ -4615,6 +3992,16 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">下排中左１／８</target>
         <note/>
       </trans-unit>
+      <trans-unit id="Bottom Center Left Sixteenth" xml:space="preserve">
+        <source>Bottom Center Left Sixteenth</source>
+        <target state="translated">下排中左１／１６</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Bottom Center Left Twelfth" xml:space="preserve">
+        <source>Bottom Center Left Twelfth</source>
+        <target state="translated">下排中左１／１２</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Bottom Center Ninth" xml:space="preserve">
         <source>Bottom Center Ninth</source>
         <target state="translated">中下１／９</target>
@@ -4623,6 +4010,16 @@ This makes it easier to have multiple stashed windows on each side where only on
       <trans-unit id="Bottom Center Right Eighth" xml:space="preserve">
         <source>Bottom Center Right Eighth</source>
         <target state="translated">下排中右１／８</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Bottom Center Right Sixteenth" xml:space="preserve">
+        <source>Bottom Center Right Sixteenth</source>
+        <target state="translated">下排中右１／１６</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Bottom Center Right Twelfth" xml:space="preserve">
+        <source>Bottom Center Right Twelfth</source>
+        <target state="translated">下排中右１／１２</target>
         <note/>
       </trans-unit>
       <trans-unit id="Bottom Center Sixth" xml:space="preserve">
@@ -4650,9 +4047,19 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">左下１／９</target>
         <note/>
       </trans-unit>
+      <trans-unit id="Bottom Left Sixteenth" xml:space="preserve">
+        <source>Bottom Left Sixteenth</source>
+        <target state="translated">下排左１／１６</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Bottom Left Sixth" xml:space="preserve">
         <source>Bottom Left Sixth</source>
         <target state="translated">左下１／６</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Bottom Left Twelfth" xml:space="preserve">
+        <source>Bottom Left Twelfth</source>
+        <target state="translated">下排左１／１２</target>
         <note/>
       </trans-unit>
       <trans-unit id="Bottom Left Two Thirds" xml:space="preserve">
@@ -4675,9 +4082,19 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">右下１／９</target>
         <note/>
       </trans-unit>
+      <trans-unit id="Bottom Right Sixteenth" xml:space="preserve">
+        <source>Bottom Right Sixteenth</source>
+        <target state="translated">下排右１／１６</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Bottom Right Sixth" xml:space="preserve">
         <source>Bottom Right Sixth</source>
         <target state="translated">右下１／６</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Bottom Right Twelfth" xml:space="preserve">
+        <source>Bottom Right Twelfth</source>
+        <target state="translated">下排右１／１２</target>
         <note/>
       </trans-unit>
       <trans-unit id="Bottom Right Two Thirds" xml:space="preserve">
@@ -4695,9 +4112,24 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">底部２／３</target>
         <note/>
       </trans-unit>
+      <trans-unit id="Bottom eighths from corners; thirds" xml:space="preserve">
+        <source>Bottom eighths from corners; thirds</source>
+        <target state="translated">从角落拖入则底部⅛；否则⅓</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Bottom sixths from corners; thirds" xml:space="preserve">
         <source>Bottom sixths from corners; thirds</source>
         <target state="translated">从角落拖入则底部⅙；否则⅓</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Bring forward the windows snapped to the same area as the focused window, one at a time" xml:space="preserve">
+        <source>Bring forward the windows snapped to the same area as the focused window, one at a time</source>
+        <target state="translated">逐个前置与当前窗口吸附在同一区域的其他窗口</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Bring the app you want to pin frontmost" xml:space="preserve">
+        <source>Bring the app you want to pin frontmost</source>
+        <target state="translated">前置要固定的应用</target>
         <note/>
       </trans-unit>
       <trans-unit id="Bring-front" xml:space="preserve">
@@ -4815,6 +4247,11 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">关闭</target>
         <note/>
       </trans-unit>
+      <trans-unit id="Commands use the display containing the cursor instead of the window." xml:space="preserve">
+        <source>Commands use the display containing the cursor instead of the window.</source>
+        <target state="translated">命令以光标而非窗口所在的显示器为准。</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Configuration Updated" xml:space="preserve">
         <source>Configuration Updated</source>
         <target state="translated">配置已更新</target>
@@ -4825,6 +4262,11 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">配置已同步</target>
         <note from="auto-generated">Alert title when a user's configuration has been updated with their latest from iCloud.</note>
       </trans-unit>
+      <trans-unit id="Configure" xml:space="preserve">
+        <source>Configure</source>
+        <target state="translated">配置</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Configure Snap Targets in:" xml:space="preserve">
         <source>Configure Snap Targets in:</source>
         <target state="translated">在以下位置配置吸附目标：</target>
@@ -4834,6 +4276,11 @@ This makes it easier to have multiple stashed windows on each side where only on
         <source>Configure for any number of displays.</source>
         <target state="translated">可为任意数量的显示器进行配置。</target>
         <note from="auto-generated">Description of the layout settings view, describing the app's ability to be configured for multiple displays.</note>
+      </trans-unit>
+      <trans-unit id="Configure the divide between side and corner actions" xml:space="preserve">
+        <source>Configure the divide between side and corner actions</source>
+        <target state="translated">配置半屏操作与角落操作的分界</target>
+        <note/>
       </trans-unit>
       <trans-unit id="Conflict with macOS tiling" xml:space="preserve">
         <source>Conflict with macOS tiling</source>
@@ -4910,6 +4357,20 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">自定义快捷键</target>
         <note/>
       </trans-unit>
+      <trans-unit id="Custom Size &amp; Position" xml:space="preserve">
+        <source>Custom Size &amp; Position</source>
+        <target state="translated">自定义大小与位置</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Custom Sizes &amp; Positions and Layouts can be used as drag and drop targets for snapping.&#10;&#10;Drag a window to the target area to see the footprint and drop it to snap the window into place." xml:space="preserve">
+        <source>Custom Sizes &amp; Positions and Layouts can be used as drag and drop targets for snapping.
+
+Drag a window to the target area to see the footprint and drop it to snap the window into place.</source>
+        <target state="translated">自定义大小与位置以及布局都可用作拖放吸附的目标。
+
+将窗口拖移到目标区域即可看到预览框，松开即可将窗口吸附到位。</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Custom, No Preset" xml:space="preserve">
         <source>Custom, No Preset</source>
         <target state="translated">自定义，无预设</target>
@@ -4930,6 +4391,16 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">循环切换右侧收起的窗口</target>
         <note/>
       </trans-unit>
+      <trans-unit id="Cycle Stacked Windows" xml:space="preserve">
+        <source>Cycle Stacked Windows</source>
+        <target state="translated">循环切换堆叠窗口</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Cycle Stacked Windows Backward" xml:space="preserve">
+        <source>Cycle Stacked Windows Backward</source>
+        <target state="translated">反向循环切换堆叠窗口</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Cycle Stashed" xml:space="preserve">
         <source>Cycle Stashed</source>
         <target state="translated">循环切换收起的窗口</target>
@@ -4940,9 +4411,24 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">循环切换顶部收起的窗口</target>
         <note/>
       </trans-unit>
-      <trans-unit id="Cycle sizes on half actions" xml:space="preserve">
-        <source>Cycle sizes on half actions</source>
+      <trans-unit id="Cycle positions on quadrants, cycle sizes on side" xml:space="preserve">
+        <source>Cycle positions on quadrants, cycle sizes on side</source>
+        <target state="translated">角落操作循环位置，半屏操作循环大小</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Cycle sizes on side actions" xml:space="preserve">
+        <source>Cycle sizes on side actions</source>
         <target state="translated">半屏操作时循环切换大小</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Cycle stacked windows" xml:space="preserve">
+        <source>Cycle stacked windows</source>
+        <target state="translated">循环切换堆叠窗口</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Cycle stacked windows backward" xml:space="preserve">
+        <source>Cycle stacked windows backward</source>
+        <target state="translated">反向循环切换堆叠窗口</target>
         <note/>
       </trans-unit>
       <trans-unit id="Cycle through displays" xml:space="preserve">
@@ -4950,10 +4436,25 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">在显示器间循环</target>
         <note/>
       </trans-unit>
+      <trans-unit id="Cyclic corner shortcuts expand" xml:space="preserve">
+        <source>Cyclic corner shortcuts expand</source>
+        <target state="translated">循环角落快捷键的扩展方向</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Dark" xml:space="preserve">
+        <source>Dark</source>
+        <target state="translated">深色</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Deactivate" xml:space="preserve">
         <source>Deactivate</source>
         <target state="translated">停用</target>
         <note from="auto-generated">A button that deactivates the current device.</note>
+      </trans-unit>
+      <trans-unit id="Decimal or fraction values less than 1 specify dimensions relative to the screen size." xml:space="preserve">
+        <source>Decimal or fraction values less than 1 specify dimensions relative to the screen size.</source>
+        <target state="translated">小于 1 的小数或分数表示相对于屏幕大小的尺寸。</target>
+        <note/>
       </trans-unit>
       <trans-unit id="Delete" xml:space="preserve">
         <source>Delete</source>
@@ -4995,6 +4496,60 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">显示器 %1$lld，%2$@尺寸</target>
         <note from="auto-generated">The title for the button that displays the current layout for a specific screen and dimension type. The first argument is the screen index. The second argument is the dimension type.</note>
       </trans-unit>
+      <trans-unit id="Display 1" xml:space="preserve">
+        <source>Display 1</source>
+        <target state="translated">显示器 1</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Display 2" xml:space="preserve">
+        <source>Display 2</source>
+        <target state="translated">显示器 2</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Display 3" xml:space="preserve">
+        <source>Display 3</source>
+        <target state="translated">显示器 3</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Display 4" xml:space="preserve">
+        <source>Display 4</source>
+        <target state="translated">显示器 4</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Display 5" xml:space="preserve">
+        <source>Display 5</source>
+        <target state="translated">显示器 5</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Display 6" xml:space="preserve">
+        <source>Display 6</source>
+        <target state="translated">显示器 6</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Display 7" xml:space="preserve">
+        <source>Display 7</source>
+        <target state="translated">显示器 7</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Display 8" xml:space="preserve">
+        <source>Display 8</source>
+        <target state="translated">显示器 8</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Display 9" xml:space="preserve">
+        <source>Display 9</source>
+        <target state="translated">显示器 9</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Display a tab corresponding to each stashed window.&#10;&#10;This makes it easier to have multiple stashed windows on each side where only one window will be shown or hidden when the cursor is on the screen edge of a tab." xml:space="preserve">
+        <source>Display a tab corresponding to each stashed window.
+
+This makes it easier to have multiple stashed windows on each side where only one window will be shown or hidden when the cursor is on the screen edge of a tab.</source>
+        <target state="translated">为每个收起的窗口显示一个对应的标签。
+
+这样可以更方便地在每一侧收起多个窗口；当光标位于某个标签所在的屏幕边缘时，只会显示或隐藏一个窗口。</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Do nothing" xml:space="preserve">
         <source>Do nothing</source>
         <target state="translated">不执行任何操作</target>
@@ -5004,6 +4559,11 @@ This makes it easier to have multiple stashed windows on each side where only on
         <source>Do you want to import your existing iCloud configuration?</source>
         <target state="translated">要导入现有的 iCloud 配置吗？</target>
         <note from="auto-generated">Question to ask the user when they have an existing iCloud configuration and want to import it.</note>
+      </trans-unit>
+      <trans-unit id="Does nothing" xml:space="preserve">
+        <source>Does nothing</source>
+        <target state="translated">不执行任何操作</target>
+        <note/>
       </trans-unit>
       <trans-unit id="Don't show this again" xml:space="preserve">
         <source>Don't show this again</source>
@@ -5033,6 +4593,15 @@ This makes it easier to have multiple stashed windows on each side where only on
       <trans-unit id="Double-click window title bar to maximize/restore" xml:space="preserve">
         <source>Double-click window title bar to maximize/restore</source>
         <target state="translated">连按窗口标题栏以最大化／恢复</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Drag a window to make the Snap Panel appear.&#10;&#10;Place your cursor over an item in the panel and release to snap." xml:space="preserve">
+        <source>Drag a window to make the Snap Panel appear.
+
+Place your cursor over an item in the panel and release to snap.</source>
+        <target state="translated">拖移窗口即可显示吸附面板。
+
+将光标放在面板中的某一项上并松开即可吸附。</target>
         <note/>
       </trans-unit>
       <trans-unit id="Drag to screen edge tiling is enabled in both %@ and macOS." xml:space="preserve">
@@ -5094,6 +4663,21 @@ This makes it easier to have multiple stashed windows on each side where only on
         <source>Export Config</source>
         <target state="translated">导出配置</target>
         <note from="auto-generated">A button that exports the</note>
+      </trans-unit>
+      <trans-unit id="Extras" xml:space="preserve">
+        <source>Extras</source>
+        <target state="translated">更多选项</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Fifth Vertical Eighth" xml:space="preserve">
+        <source>Fifth Vertical Eighth</source>
+        <target state="translated">竖向１／８（第５列）</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Fifth Vertical Sixth" xml:space="preserve">
+        <source>Fifth Vertical Sixth</source>
+        <target state="translated">竖向１／６（第５列）</target>
+        <note/>
       </trans-unit>
       <trans-unit id="Fifths" xml:space="preserve">
         <source>Fifths</source>
@@ -5165,6 +4749,16 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">左侧２／３</target>
         <note/>
       </trans-unit>
+      <trans-unit id="First Vertical Eighth" xml:space="preserve">
+        <source>First Vertical Eighth</source>
+        <target state="translated">竖向１／８（第１列）</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="First Vertical Sixth" xml:space="preserve">
+        <source>First Vertical Sixth</source>
+        <target state="translated">竖向１／６（第１列）</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="First press and release the modifier key(s) then press and release the remaining key, to avoid triggering the shortcut." xml:space="preserve">
         <source>First press and release the modifier key(s) then press and release the remaining key, to avoid triggering the shortcut.</source>
         <target state="translated">为避免触发快捷键，请先按下并松开修饰键，再按下并松开其余按键。</target>
@@ -5175,14 +4769,34 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">将焦点移到光标下的窗口</target>
         <note/>
       </trans-unit>
+      <trans-unit id="Follow System" xml:space="preserve">
+        <source>Follow System</source>
+        <target state="translated">跟随系统</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="For example, first will be top instead of left." xml:space="preserve">
         <source>For example, first will be top instead of left.</source>
         <target state="translated">例如，“左首１／３”会位于顶部而非左侧。</target>
         <note from="auto-generated">Description of the behavior of thirds on portrait displays.</note>
       </trans-unit>
+      <trans-unit id="For the window list and the cycle shortcuts. When off, windows stacked at the same top-left position count whatever their size" xml:space="preserve">
+        <source>For the window list and the cycle shortcuts. When off, windows stacked at the same top-left position count whatever their size</source>
+        <target state="translated">适用于窗口列表和循环切换快捷键。关闭时，左上角位置相同的窗口无论大小都视为堆叠</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Fourth Fifth" xml:space="preserve">
         <source>Fourth Fifth</source>
         <target state="translated">右二１／５</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Fourth Vertical Eighth" xml:space="preserve">
+        <source>Fourth Vertical Eighth</source>
+        <target state="translated">竖向１／８（第４列）</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Fourth Vertical Sixth" xml:space="preserve">
+        <source>Fourth Vertical Sixth</source>
+        <target state="translated">竖向１／６（第４列）</target>
         <note/>
       </trans-unit>
       <trans-unit id="Fourths" xml:space="preserve">
@@ -5245,15 +4859,15 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">向右减半宽度</target>
         <note/>
       </trans-unit>
-      <trans-unit id="Halves" xml:space="preserve">
-        <source>Halves</source>
-        <target state="translated">二等分</target>
-        <note from="auto-generated">Name of the WindowActionCategory enum case.</note>
-      </trans-unit>
       <trans-unit id="Haptic feedback" xml:space="preserve">
         <source>Haptic feedback</source>
         <target state="translated">触感反馈</target>
         <note from="auto-generated">A toggle to enable haptic feedback when snapping windows.</note>
+      </trans-unit>
+      <trans-unit id="Height Step (px)" xml:space="preserve">
+        <source>Height Step (px)</source>
+        <target state="needs-review-l10n">高度步长（px）</target>
+        <note from="auto-generated">Label for the height step size text field in the SizeStepSettingsView.</note>
       </trans-unit>
       <trans-unit id="Hide All" xml:space="preserve">
         <source>Hide All</source>
@@ -5265,10 +4879,34 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">隐藏应用</target>
         <note/>
       </trans-unit>
+      <trans-unit id="Hide a stashed window…" xml:space="preserve">
+        <source>Hide a stashed window…</source>
+        <target state="translated">隐藏收起的窗口…</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Hide menu bar icon" xml:space="preserve">
         <source>Hide menu bar icon</source>
         <target state="translated">隐藏菜单栏图标</target>
         <note from="auto-generated">A toggle that</note>
+      </trans-unit>
+      <trans-unit id="Hide stashed windows in the corner if left visible" xml:space="preserve">
+        <source>Hide stashed windows in the corner if left visible</source>
+        <target state="translated">将收起后仍露出的窗口藏到角落</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Hide windows on the edge of the screen and unhide them by moving the cursor to the screen edge" xml:space="preserve">
+        <source>Hide windows on the edge of the screen and unhide them by moving the cursor to the screen edge</source>
+        <target state="translated">将窗口隐藏在屏幕边缘，将光标移到屏幕边缘即可重新显示</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Hide windows on the edge of the screen and unhide them by moving the cursor to the screen edge where the window was hidden.&#10;&#10;This concept came from an excellent app called Tuck by Irradiated Software." xml:space="preserve">
+        <source>Hide windows on the edge of the screen and unhide them by moving the cursor to the screen edge where the window was hidden.
+
+This concept came from an excellent app called Tuck by Irradiated Software.</source>
+        <target state="translated">将窗口隐藏在屏幕边缘，将光标移到窗口隐藏处的屏幕边缘即可重新显示。
+
+这一概念源自 Irradiated Software 出品的优秀应用 Tuck。</target>
+        <note/>
       </trans-unit>
       <trans-unit id="Hide-other-apps" xml:space="preserve">
         <source>Hide-other-apps</source>
@@ -5280,10 +4918,40 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">按住任意修饰键或使用“窗口”菜单可执行 macOS 默认行为</target>
         <note/>
       </trans-unit>
+      <trans-unit id="Hold the configured modifiers or mouse button, or execute a configured trackpad gesture" xml:space="preserve">
+        <source>Hold the configured modifiers or mouse button, or execute a configured trackpad gesture</source>
+        <target state="translated">按住已配置的修饰键或鼠标按钮，或执行已配置的触控板手势</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Hold your configured modifier keys and drag to move or resize the window under your cursor." xml:space="preserve">
         <source>Hold your configured modifier keys and drag to move or resize the window under your cursor.</source>
         <target state="translated">按住已配置的修饰键并拖移，即可移动光标下的窗口或调整其大小。</target>
         <note from="auto-generated">Text displayed in a message popover that explains how to move or resize a window using the mouse.</note>
+      </trans-unit>
+      <trans-unit id="Hold ⇧ while pressing the layout's shortcut to cycle backwards through the configurations." xml:space="preserve">
+        <source>Hold ⇧ while pressing the layout's shortcut to cycle backwards through the configurations.</source>
+        <target state="needs-review-l10n">按住 ⇧ 再按布局的快捷键，可反向循环切换各项配置。</target>
+        <note>Layouts info page: holding Shift while pressing a layout's shortcut steps backward through its repetitions.</note>
+      </trans-unit>
+      <trans-unit id="Hold ⇧ while pressing the shortcut to cycle backwards through the configurations." xml:space="preserve">
+        <source>Hold ⇧ while pressing the shortcut to cycle backwards through the configurations.</source>
+        <target state="needs-review-l10n">按住 ⇧ 再按快捷键，可反向循环切换各项配置。</target>
+        <note>Custom Size &amp; Position info page: holding Shift while pressing the shortcut steps backward through its repetitions.</note>
+      </trans-unit>
+      <trans-unit id="Hold ⇧ with a custom or layout shortcut to cycle backwards" xml:space="preserve">
+        <source>Hold ⇧ with a custom or layout shortcut to cycle backwards</source>
+        <target state="needs-review-l10n">配合 ⇧ 按自定义或布局快捷键时反向循环</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Horizontal (L/R, %)" xml:space="preserve">
+        <source>Horizontal (L/R, %)</source>
+        <target state="translated">水平（左／右，%）</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Hover cursor near the top left corner of a window to show the list" xml:space="preserve">
+        <source>Hover cursor near the top left corner of a window to show the list</source>
+        <target state="translated">将光标悬停在窗口左上角附近以显示列表</target>
+        <note/>
       </trans-unit>
       <trans-unit id="If %@ is not moving and resizing windows for one particular app, then try relaunching that app. If it is not working for all apps, then it's likely that the accessibility permissions for %@ in macOS are out of sync." xml:space="preserve">
         <source>If %1$@ is not moving and resizing windows for one particular app, then try restarting that app. If it is not working for all apps, then it's likely that the accessibility permissions for %2$@ in macOS are out of sync.</source>
@@ -5293,6 +4961,11 @@ This makes it easier to have multiple stashed windows on each side where only on
       <trans-unit id="If the area is too small, recent apps will be hidden" xml:space="preserve">
         <source>If the area is too small, recent apps will be hidden</source>
         <target state="translated">若该区域过小，最近使用的应用将被隐藏</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="If you find that your stashed windows often overlap, try turning on &quot;Tabs&quot; to get cursor areas that don't overlap." xml:space="preserve">
+        <source>If you find that your stashed windows often overlap, try turning on "Tabs" to get cursor areas that don't overlap.</source>
+        <target state="translated">如果收起的窗口经常重叠，请尝试开启“标签”，以获得不重叠的光标区域。</target>
         <note/>
       </trans-unit>
       <trans-unit id="If you have configured a different shortcut for &quot;Move left a space&quot; in macOS, enter it below." xml:space="preserve">
@@ -5320,10 +4993,58 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">移到下一个或上一个显示器时忽略的显示器</target>
         <note from="auto-generated">Title of a window that allows the user to select which displays should be ignored when moving to the next or previous display.</note>
       </trans-unit>
+      <trans-unit id="Immediately" xml:space="preserve">
+        <source>Immediately</source>
+        <target state="translated">立即</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Import Config" xml:space="preserve">
         <source>Import Config</source>
         <target state="translated">导入配置</target>
         <note from="auto-generated">A button that imports a</note>
+      </trans-unit>
+      <trans-unit id="In order to be used as a snap target:&#10;1. Width and height must be defined.&#10;2. Custom positions must have X and Y defined.&#10;3. The specified display must not be next or previous." xml:space="preserve">
+        <source>In order to be used as a snap target:
+1. Width and height must be defined.
+2. Custom positions must have X and Y defined.
+3. The specified display must not be next or previous.</source>
+        <target state="translated">要用作吸附目标：
+1. 必须设置宽度和高度。
+2. 自定义位置必须设置 X 和 Y。
+3. 指定的显示器不能是“下一个”或“上一个”。</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="In the Rectangle Pro menu, enable Pin Mode." xml:space="preserve">
+        <source>In the Rectangle Pro menu, enable Pin Mode.</source>
+        <target state="translated">在 Rectangle Pro 菜单中启用固定模式。</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="In the Rectangle Pro menu, select&#10;&quot;Pin [Application]&quot;" xml:space="preserve">
+        <source>In the Rectangle Pro menu, select
+"Pin [Application]"</source>
+        <target state="translated">在 Rectangle Pro 菜单中，选择
+“固定［应用］”</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Install and Relaunch" xml:space="preserve">
+        <source>Install and Relaunch</source>
+        <target state="translated">安装并重新启动</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="It has been downloaded and will be installed the next time %@ quits or relaunches." xml:space="preserve">
+        <source>It has been downloaded and will be installed the next time %@ quits or relaunches.</source>
+        <target state="translated">更新已下载，将在 %@ 下次退出或重新启动时安装。</target>
+        <note>Message of the alert for a downloaded update. The argument is the app name.</note>
+      </trans-unit>
+      <trans-unit id="Keep a chosen application visible on the right side of your primary screen at all times" xml:space="preserve">
+        <source>Keep a chosen application visible on the right side of your primary screen at all times</source>
+        <target state="translated">让选定的应用始终显示在主屏幕的右侧</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Keep a chosen application visible on the side of your primary screen at all times (Todo Mode in Rectangle)" xml:space="preserve">
+        <source>Keep a chosen application visible on the side of your primary screen at all times (Todo Mode in Rectangle)</source>
+        <target state="translated">让选定的应用始终显示在主屏幕的一侧（Rectangle 中的待办模式）</target>
+        <note/>
       </trans-unit>
       <trans-unit id="Keyboard Shortcuts" xml:space="preserve">
         <source>Keyboard Shortcuts</source>
@@ -5390,10 +5111,30 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">右侧２／３</target>
         <note/>
       </trans-unit>
+      <trans-unit id="Last Vertical Eighth" xml:space="preserve">
+        <source>Last Vertical Eighth</source>
+        <target state="translated">竖向１／８（第８列）</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Last Vertical Sixth" xml:space="preserve">
+        <source>Last Vertical Sixth</source>
+        <target state="translated">竖向１／６（第６列）</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Later" xml:space="preserve">
+        <source>Later</source>
+        <target state="translated">稍后</target>
+        <note from="auto-generated">Label for the "Later" button in the ready-to-install alert.</note>
+      </trans-unit>
       <trans-unit id="Launch" xml:space="preserve">
         <source>Launch</source>
         <target state="translated">打开</target>
         <note from="auto-generated">Action to launch other applications.</note>
+      </trans-unit>
+      <trans-unit id="Launch Rectangle Pro on login" xml:space="preserve">
+        <source>Launch Rectangle Pro on login</source>
+        <target state="translated">登录时打开 Rectangle Pro</target>
+        <note/>
       </trans-unit>
       <trans-unit id="Launch on login" xml:space="preserve">
         <source>Launch on login</source>
@@ -5409,6 +5150,16 @@ This makes it easier to have multiple stashed windows on each side where only on
         <source>Layouts</source>
         <target state="translated">布局</target>
         <note from="auto-generated">Title of the settings pane for customizing application layouts.</note>
+      </trans-unit>
+      <trans-unit id="Leave space for tabs when placing windows" xml:space="preserve">
+        <source>Leave space for tabs when placing windows</source>
+        <target state="translated">放置窗口时为标签留出空间</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Leave values blank to keep the current dimension of the window." xml:space="preserve">
+        <source>Leave values blank to keep the current dimension of the window.</source>
+        <target state="translated">留空以保持窗口当前的尺寸。</target>
+        <note/>
       </trans-unit>
       <trans-unit id="Left" xml:space="preserve">
         <source>Left</source>
@@ -5430,15 +5181,15 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">左半屏</target>
         <note>Name of the window action that moves the window to the left half of the screen. Separate from the "Left" position label so translations can say half.</note>
       </trans-unit>
-      <trans-unit id="Left half, top/bottom half near corners" xml:space="preserve">
-        <source>Left half, top/bottom half near corners</source>
-        <target state="translated">左半屏，靠近角落则上／下半屏</target>
-        <note from="auto-generated">Display name for the compound snap area where the user can drag the cursor to the left or right, and the top or bottom of the screen.</note>
-      </trans-unit>
-      <trans-unit id="Left or right half" xml:space="preserve">
-        <source>Left or right half</source>
+      <trans-unit id="Left or right side" xml:space="preserve">
+        <source>Left or right side</source>
         <target state="translated">左半屏或右半屏</target>
-        <note from="auto-generated">Display name for the compound snap area where the user can choose between left and right half.</note>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Left side, top/bottom side near corners" xml:space="preserve">
+        <source>Left side, top/bottom side near corners</source>
+        <target state="translated">左半屏，靠近角落则上／下半屏</target>
+        <note/>
       </trans-unit>
       <trans-unit id="License Code:" xml:space="preserve">
         <source>License Code:</source>
@@ -5455,6 +5206,16 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">未找到许可证激活</target>
         <note from="auto-generated">Alert message when a license activation cannot be found.</note>
       </trans-unit>
+      <trans-unit id="Light" xml:space="preserve">
+        <source>Light</source>
+        <target state="translated">浅色</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Liquid Glass for Blur footprint" xml:space="preserve">
+        <source>Liquid Glass for Blur footprint</source>
+        <target state="needs-review-l10n">预览模糊背景使用 Liquid Glass</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Location of Snap Panel" xml:space="preserve">
         <source>Location of Snap Panel</source>
         <target state="translated">吸附面板位置</target>
@@ -5464,6 +5225,39 @@ This makes it easier to have multiple stashed windows on each side where only on
         <source>Loosely Matches</source>
         <target state="translated">模糊匹配</target>
         <note from="auto-generated">Description of a title matching mode that allows for partial matches.</note>
+      </trans-unit>
+      <trans-unit id="Lower Middle Center Left Sixteenth" xml:space="preserve">
+        <source>Lower Middle Center Left Sixteenth</source>
+        <target state="translated">中下排中左１／１６</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Lower Middle Center Right Sixteenth" xml:space="preserve">
+        <source>Lower Middle Center Right Sixteenth</source>
+        <target state="translated">中下排中右１／１６</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Lower Middle Left Sixteenth" xml:space="preserve">
+        <source>Lower Middle Left Sixteenth</source>
+        <target state="translated">中下排左１／１６</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Lower Middle Right Sixteenth" xml:space="preserve">
+        <source>Lower Middle Right Sixteenth</source>
+        <target state="translated">中下排右１／１６</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Make your own shortcuts for other sizes and positions.&#10;&#10;Configure sizes and positions per display or on repeat of the shortcut.&#10;&#10;You can assign a keyboard shortcut or select these custom configurations for the window throw or long throw." xml:space="preserve">
+        <source>Make your own shortcuts for other sizes and positions.
+
+Configure sizes and positions per display or on repeat of the shortcut.
+
+You can assign a keyboard shortcut or select these custom configurations for the window throw or long throw.</source>
+        <target state="translated">为其他大小和位置创建自己的快捷键。
+
+可按显示器或按快捷键重复次数配置大小和位置。
+
+可以为这些自定义配置分配键盘快捷键，也可以在窗口投掷或长投掷中选用它们。</target>
+        <note/>
       </trans-unit>
       <trans-unit id="Make your own shortcuts." xml:space="preserve">
         <source>Make your own shortcuts.</source>
@@ -5485,9 +5279,24 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">最大化高度</target>
         <note/>
       </trans-unit>
+      <trans-unit id="Maximize Settings" xml:space="preserve">
+        <source>Maximize Settings</source>
+        <target state="translated">最大化设置</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Maximize Width" xml:space="preserve">
         <source>Maximize Width</source>
         <target state="translated">最大化宽度</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Maximum windows per column" xml:space="preserve">
+        <source>Maximum windows per column</source>
+        <target state="needs-review-l10n">每列最多窗口数</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Maximum windows per row" xml:space="preserve">
+        <source>Maximum windows per row</source>
+        <target state="needs-review-l10n">每行最多窗口数</target>
         <note/>
       </trans-unit>
       <trans-unit id="Menu" xml:space="preserve">
@@ -5500,9 +5309,19 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">菜单栏图标</target>
         <note from="auto-generated">A label for the</note>
       </trans-unit>
+      <trans-unit id="Middle Center Left Twelfth" xml:space="preserve">
+        <source>Middle Center Left Twelfth</source>
+        <target state="translated">中排中左１／１２</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Middle Center Ninth" xml:space="preserve">
         <source>Middle Center Ninth</source>
         <target state="translated">正中１／９</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Middle Center Right Twelfth" xml:space="preserve">
+        <source>Middle Center Right Twelfth</source>
+        <target state="translated">中排中右１／１２</target>
         <note/>
       </trans-unit>
       <trans-unit id="Middle Left Ninth" xml:space="preserve">
@@ -5510,9 +5329,19 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">左中１／９</target>
         <note/>
       </trans-unit>
+      <trans-unit id="Middle Left Twelfth" xml:space="preserve">
+        <source>Middle Left Twelfth</source>
+        <target state="translated">中排左１／１２</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Middle Right Ninth" xml:space="preserve">
         <source>Middle Right Ninth</source>
         <target state="translated">右中１／９</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Middle Right Twelfth" xml:space="preserve">
+        <source>Middle Right Twelfth</source>
+        <target state="translated">中排右１／１２</target>
         <note/>
       </trans-unit>
       <trans-unit id="Minimize" xml:space="preserve">
@@ -5525,6 +5354,26 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">最小化其他应用</target>
         <note from="auto-generated">Text describing the action of minimizing other applications.</note>
       </trans-unit>
+      <trans-unit id="Minimum Cursor Travel Distance" xml:space="preserve">
+        <source>Minimum Cursor Travel Distance</source>
+        <target state="translated">光标最小移动距离</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Minimum Height" xml:space="preserve">
+        <source>Minimum Height</source>
+        <target state="needs-review-l10n">最小高度</target>
+        <note from="auto-generated">Label for the minimum height text field in the SizeSettingsView.</note>
+      </trans-unit>
+      <trans-unit id="Minimum Width" xml:space="preserve">
+        <source>Minimum Width</source>
+        <target state="needs-review-l10n">最小宽度</target>
+        <note from="auto-generated">Label for the minimum width text field in the SizeSettingsView.</note>
+      </trans-unit>
+      <trans-unit id="Minimum window size reached" xml:space="preserve">
+        <source>Minimum window size reached</source>
+        <target state="translated">已达到窗口最小尺寸</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Missing Information" xml:space="preserve">
         <source>Missing Information</source>
         <target state="translated">缺少信息</target>
@@ -5534,6 +5383,11 @@ This makes it easier to have multiple stashed windows on each side where only on
         <source>Most windows cannot be moved above the menu bar, so the stash animation will only move them to the top of the screen.</source>
         <target state="translated">大多数窗口无法移到菜单栏上方，因此收起动画只会将它们移到屏幕顶部。</target>
         <note from="auto-generated">Text for the stashUp case in WindowAction.</note>
+      </trans-unit>
+      <trans-unit id="Mouse button shortcuts act on the window under the pointer" xml:space="preserve">
+        <source>Mouse button shortcuts act on the window under the pointer</source>
+        <target state="translated">鼠标按钮快捷键作用于指针下方的窗口</target>
+        <note/>
       </trans-unit>
       <trans-unit id="Move" xml:space="preserve">
         <source>Move</source>
@@ -5555,14 +5409,24 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">居中</target>
         <note/>
       </trans-unit>
-      <trans-unit id="Move to adjacent display on left or right" xml:space="preserve">
-        <source>Move to adjacent display on left or right</source>
-        <target state="translated">移到左侧或右侧的相邻显示器</target>
+      <trans-unit id="Move to adjacent display on side actions" xml:space="preserve">
+        <source>Move to adjacent display on side actions</source>
+        <target state="translated">半屏操作时移动到相邻显示器</target>
         <note/>
       </trans-unit>
-      <trans-unit id="Move to adjacent on left/right, or cycle size on half" xml:space="preserve">
-        <source>Move to adjacent on left/right, or cycle size on half</source>
-        <target state="translated">移到左／右相邻显示器，或在半屏操作时循环切换大小</target>
+      <trans-unit id="Move to adjacent display on side actions and cycle size at final edge" xml:space="preserve">
+        <source>Move to adjacent display on side actions and cycle size at final edge</source>
+        <target state="translated">半屏操作时移动到相邻显示器，并在最外侧边缘循环大小</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Move window to display where cursor is" xml:space="preserve">
+        <source>Move window to display where cursor is</source>
+        <target state="translated">将窗口移到光标所在的显示器</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Move your cursor to select a size/position" xml:space="preserve">
+        <source>Move your cursor to select a size/position</source>
+        <target state="translated">移动光标以选择大小／位置</target>
         <note/>
       </trans-unit>
       <trans-unit id="Multiple Windows" xml:space="preserve">
@@ -5690,6 +5554,11 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">数值栏可输入：</target>
         <note from="auto-generated">Description of the numeric fields that can be entered in the Custom Shortcut editor.</note>
       </trans-unit>
+      <trans-unit id="Offset window position on overlap" xml:space="preserve">
+        <source>Offset window position on overlap</source>
+        <target state="translated">窗口重叠时错开位置</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Oldest license activation removed" xml:space="preserve">
         <source>Oldest license activation removed</source>
         <target state="translated">已移除最早的许可证激活</target>
@@ -5725,6 +5594,11 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">仅在按住以下键时显示吸附目标</target>
         <note>Followed by a modifier key recorder</note>
       </trans-unit>
+      <trans-unit id="Only stack windows of the same size" xml:space="preserve">
+        <source>Only stack windows of the same size</source>
+        <target state="translated">仅堆叠大小相同的窗口</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Open Settings…" xml:space="preserve">
         <source>Open Settings…</source>
         <target state="translated">打开设置…</target>
@@ -5755,6 +5629,16 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">固定 %@</target>
         <note from="auto-generated">Text for a menu item that pins a specific app. The argument is the name of the app.</note>
       </trans-unit>
+      <trans-unit id="Pin %@ Below" xml:space="preserve">
+        <source>Pin %@ Below</source>
+        <target state="needs-review-l10n">将 %@ 固定在下方</target>
+        <note>Menu item: pins the frontmost window below the pinned window in the Pin Mode sidebar. The argument is the name of the app.</note>
+      </trans-unit>
+      <trans-unit id="Pin / Unpin" xml:space="preserve">
+        <source>Pin / Unpin</source>
+        <target state="needs-review-l10n">固定／取消固定</target>
+        <note>Shortcut action: pins the frontmost app, or unpins it when it is pinned</note>
+      </trans-unit>
       <trans-unit id="Pin Left" xml:space="preserve">
         <source>Pin Left</source>
         <target state="translated">固定在左侧</target>
@@ -5780,6 +5664,16 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">固定 frontmost.app</target>
         <note from="auto-generated">Text for a menu item that pins the frontmost application.</note>
       </trans-unit>
+      <trans-unit id="Pinned app width" xml:space="preserve">
+        <source>Pinned app width</source>
+        <target state="translated">已固定应用的宽度</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Place your cursor over a window" xml:space="preserve">
+        <source>Place your cursor over a window</source>
+        <target state="translated">将光标放在窗口上</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Please enter both your email address and license code." xml:space="preserve">
         <source>Please enter both your email address and license code.</source>
         <target state="translated">请同时输入电子邮件地址和许可证密钥。</target>
@@ -5799,6 +5693,31 @@ This makes it easier to have multiple stashed windows on each side where only on
         <source>Potential window manager conflict: %@</source>
         <target state="translated">可能存在窗口管理器冲突：%@</target>
         <note from="auto-generated">A question for a system alert. The argument is the name of the conflicting application.</note>
+      </trans-unit>
+      <trans-unit id="Preserve maximize state when moving across displays" xml:space="preserve">
+        <source>Preserve maximize state when moving across displays</source>
+        <target state="translated">跨显示器移动时保持最大化状态</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Preserve side axis size for half actions, similar to Windows" xml:space="preserve">
+        <source>Preserve side axis size for half actions, similar to Windows</source>
+        <target state="translated">半屏操作保留侧轴尺寸（类似 Windows）</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Press the ＋ on an existing app configuration to add another configuration per display or on repeat of the shortcut." xml:space="preserve">
+        <source>Press the ＋ on an existing app configuration to add another configuration per display or on repeat of the shortcut.</source>
+        <target state="translated">点按现有应用配置上的＋，即可按显示器或按快捷键重复次数添加其他配置。</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Press the ＋ on an existing app configuration to add another configuration that will be executed on the corresponding subsequent shortcut keypress." xml:space="preserve">
+        <source>Press the ＋ on an existing app configuration to add another configuration that will be executed on the corresponding subsequent shortcut keypress.</source>
+        <target state="translated">点按现有应用配置上的＋，即可添加另一个配置，在之后再次按下快捷键时执行。</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Pressing a shared shortcut again runs the next action" xml:space="preserve">
+        <source>Pressing a shared shortcut again runs the next action</source>
+        <target state="needs-review-l10n">再次按下共用的快捷键会执行下一个操作</target>
+        <note/>
       </trans-unit>
       <trans-unit id="Prev Display Centered" xml:space="preserve">
         <source>Prev Display Centered</source>
@@ -5880,6 +5799,16 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">重新排列固定窗口</target>
         <note from="auto-generated">Text for a menu item that triggers the reflow of pinned windows.</note>
       </trans-unit>
+      <trans-unit id="Reflow pin" xml:space="preserve">
+        <source>Reflow pin</source>
+        <target state="translated">重新排列固定窗口</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Refused to load %@.json" xml:space="preserve">
+        <source>Refused to load %@.json</source>
+        <target state="translated">已拒绝载入 %@.json</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Regex" xml:space="preserve">
         <source>Regex</source>
         <target state="translated">正则表达式</target>
@@ -5898,6 +5827,16 @@ This makes it easier to have multiple stashed windows on each side where only on
       <trans-unit id="Relaunching the app on wake is only necessary if trackpad gestures do not work upon wake from sleep." xml:space="preserve">
         <source>Relaunching the app on wake is only necessary if trackpad gestures do not work upon wake from sleep.</source>
         <target state="translated">仅当从睡眠中唤醒后触控板手势无法使用时，才需要在唤醒时重新启动应用。</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Release Notes" xml:space="preserve">
+        <source>Release Notes</source>
+        <target state="translated">发行说明</target>
+        <note from="auto-generated">Button title to open the release notes.</note>
+      </trans-unit>
+      <trans-unit id="Release the modifiers, mouse button, or touch from trackpad to snap the window into place" xml:space="preserve">
+        <source>Release the modifiers, mouse button, or touch from trackpad to snap the window into place</source>
+        <target state="translated">松开修饰键、鼠标按钮或将手指移离触控板，即可将窗口吸附到位</target>
         <note/>
       </trans-unit>
       <trans-unit id="Remove" xml:space="preserve">
@@ -5925,9 +5864,19 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">移除最早的许可证激活</target>
         <note from="auto-generated">A sheet</note>
       </trans-unit>
+      <trans-unit id="Remove gap on top screen edge" xml:space="preserve">
+        <source>Remove gap on top screen edge</source>
+        <target state="translated">移除屏幕顶部边缘的空隙</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Repeated commands" xml:space="preserve">
         <source>Repeated commands</source>
         <target state="translated">重复命令</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Repeating Maximize" xml:space="preserve">
+        <source>Repeating Maximize</source>
+        <target state="translated">重复最大化时</target>
         <note/>
       </trans-unit>
       <trans-unit id="Reset permissions and relaunch" xml:space="preserve">
@@ -5943,6 +5892,11 @@ This makes it easier to have multiple stashed windows on each side where only on
       <trans-unit id="Resize" xml:space="preserve">
         <source>Resize</source>
         <target state="translated">调整大小</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Resize adjacent windows when cycling side or corner shortcuts" xml:space="preserve">
+        <source>Resize adjacent windows when cycling side or corner shortcuts</source>
+        <target state="translated">循环半屏或角落快捷键时同时调整相邻窗口大小</target>
         <note/>
       </trans-unit>
       <trans-unit id="Resize after dragging window edge" xml:space="preserve">
@@ -5985,6 +5939,21 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">结束吸附时恢复窗口大小</target>
         <note from="auto-generated">A toggle that allows the user to choose whether the window size should be restored when the user is not using the snap area.</note>
       </trans-unit>
+      <trans-unit id="Restores the previous size" xml:space="preserve">
+        <source>Restores the previous size</source>
+        <target state="translated">恢复之前的大小</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Restores the previous size, from keyboard shortcuts only" xml:space="preserve">
+        <source>Restores the previous size, from keyboard shortcuts only</source>
+        <target state="translated">恢复之前的大小（仅限键盘快捷键）</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Restores the size from before any action" xml:space="preserve">
+        <source>Restores the size from before any action</source>
+        <target state="translated">恢复到执行任何操作前的大小</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Reveal Desktop Edge" xml:space="preserve">
         <source>Reveal Desktop Edge</source>
         <target state="translated">显示桌面边缘</target>
@@ -6010,10 +5979,10 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">右半屏</target>
         <note>Name of the window action that moves the window to the right half of the screen. Separate from the "Right" position label so translations can say half.</note>
       </trans-unit>
-      <trans-unit id="Right half, top/bottom half near corners" xml:space="preserve">
-        <source>Right half, top/bottom half near corners</source>
+      <trans-unit id="Right side, top/bottom side near corners" xml:space="preserve">
+        <source>Right side, top/bottom side near corners</source>
         <target state="translated">右半屏，靠近角落则上／下半屏</target>
-        <note from="auto-generated">Display name for the compound snap area where the user can drag from the top and bottom of the screen, and the snap area will be either the left or right half of the screen.</note>
+        <note/>
       </trans-unit>
       <trans-unit id="Save Current Layout…" xml:space="preserve">
         <source>Save Current Layout…</source>
@@ -6038,6 +6007,26 @@ This makes it easier to have multiple stashed windows on each side where only on
       <trans-unit id="Second Fourth" xml:space="preserve">
         <source>Second Fourth</source>
         <target state="translated">左二１／４</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Second Vertical Eighth" xml:space="preserve">
+        <source>Second Vertical Eighth</source>
+        <target state="translated">竖向１／８（第２列）</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Second Vertical Sixth" xml:space="preserve">
+        <source>Second Vertical Sixth</source>
+        <target state="translated">竖向１／６（第２列）</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Second application" xml:space="preserve">
+        <source>Second application</source>
+        <target state="needs-review-l10n">第二个应用</target>
+        <note>Pin settings picker for the app of the second pinned window, stacked below the first.</note>
+      </trans-unit>
+      <trans-unit id="Select Custom Origin in the dropdown to also specify the X and Y bottom left origin of your window." xml:space="preserve">
+        <source>Select Custom Origin in the dropdown to also specify the X and Y bottom left origin of your window.</source>
+        <target state="translated">在下拉菜单中选择“自定义原点”，即可同时指定窗口左下角原点的 X 和 Y 坐标。</target>
         <note/>
       </trans-unit>
       <trans-unit id="Select Displays to Ignore…" xml:space="preserve">
@@ -6070,9 +6059,24 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">为重复按下的快捷键设置其他尺寸。</target>
         <note/>
       </trans-unit>
+      <trans-unit id="Setting Global for the app will move all windows not otherwise specified in the layout." xml:space="preserve">
+        <source>Setting Global for the app will move all windows not otherwise specified in the layout.</source>
+        <target state="translated">为应用设置“全局”将移动布局中未另行指定的所有窗口。</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Settings" xml:space="preserve">
+        <source>Settings</source>
+        <target state="needs-review-l10n">设置</target>
+        <note from="auto-generated">Accessibility description for the settings icon.</note>
+      </trans-unit>
       <trans-unit id="Settings…" xml:space="preserve">
         <source>Settings…</source>
         <target state="translated">设置…</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Seventh Vertical Eighth" xml:space="preserve">
+        <source>Seventh Vertical Eighth</source>
+        <target state="translated">竖向１／８（第７列）</target>
         <note/>
       </trans-unit>
       <trans-unit id="Shortcuts" xml:space="preserve">
@@ -6080,10 +6084,65 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">键盘快捷键</target>
         <note from="auto-generated">Shortcut for showing/hiding the shortcuts view in the settings.</note>
       </trans-unit>
+      <trans-unit id="Show App Icon on the tab" xml:space="preserve">
+        <source>Show App Icon on the tab</source>
+        <target state="translated">在标签上显示应用图标</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Show Pin Mode in menu" xml:space="preserve">
+        <source>Show Pin Mode in menu</source>
+        <target state="translated">在菜单中显示固定模式</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Show a stashed window…" xml:space="preserve">
+        <source>Show a stashed window…</source>
+        <target state="translated">显示收起的窗口…</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Show in menu" xml:space="preserve">
+        <source>Show in menu</source>
+        <target state="translated">在菜单中显示</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Show stacked window list on hover" xml:space="preserve">
+        <source>Show stacked window list on hover</source>
+        <target state="translated">悬停时显示堆叠窗口列表</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Show warning when windows cannot be resized small enough" xml:space="preserve">
+        <source>Show warning when windows cannot be resized small enough</source>
+        <target state="translated">窗口无法缩小到所需尺寸时显示警告</target>
+        <note>Settings toggle for the on-screen message when an app won't let a window shrink to fit</note>
+      </trans-unit>
+      <trans-unit id="Side" xml:space="preserve">
+        <source>Side</source>
+        <target state="translated">位置</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Side Split Ratio" xml:space="preserve">
+        <source>Side Split Ratio</source>
+        <target state="translated">侧边分割比例</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Sides" xml:space="preserve">
+        <source>Sides</source>
+        <target state="translated">半屏</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Since %@ might have some overlapping behavior with Rectangle Pro, it's recommended that you either disable or quit %@." xml:space="preserve">
         <source>Since %1$@ might have some overlapping behavior with Rectangle Pro, it's recommended that you either disable or quit %2$@.</source>
         <target state="translated">由于“%1$@”的部分功能可能与 Rectangle Pro 重叠，建议禁用或退出“%2$@”。</target>
         <note from="auto-generated">The text of the alert that appears when a user has a conflicting application running.</note>
+      </trans-unit>
+      <trans-unit id="Sixteenths" xml:space="preserve">
+        <source>Sixteenths</source>
+        <target state="translated">十六等分</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Sixth Vertical Eighth" xml:space="preserve">
+        <source>Sixth Vertical Eighth</source>
+        <target state="translated">竖向１／８（第６列）</target>
+        <note/>
       </trans-unit>
       <trans-unit id="Sixths" xml:space="preserve">
         <source>Sixths</source>
@@ -6099,6 +6158,11 @@ This makes it easier to have multiple stashed windows on each side where only on
         <source>Size</source>
         <target state="translated">大小</target>
         <note from="auto-generated">Display name for the Size window action category.</note>
+      </trans-unit>
+      <trans-unit id="Skip" xml:space="preserve">
+        <source>Skip</source>
+        <target state="translated">跳过</target>
+        <note/>
       </trans-unit>
       <trans-unit id="Smaller" xml:space="preserve">
         <source>Smaller</source>
@@ -6160,6 +6224,11 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">吸附目标</target>
         <note/>
       </trans-unit>
+      <trans-unit id="Snap Targets created in the Layouts tab are associated with the specified Application" xml:space="preserve">
+        <source>Snap Targets created in the Layouts tab are associated with the specified Application</source>
+        <target state="translated">在“布局”标签页中创建的吸附目标与指定的应用关联</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Snap Top Left" xml:space="preserve">
         <source>Snap Top Left</source>
         <target state="translated">向左上吸附</target>
@@ -6175,6 +6244,11 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">向上吸附</target>
         <note/>
       </trans-unit>
+      <trans-unit id="Snap before reaching screen edges" xml:space="preserve">
+        <source>Snap before reaching screen edges</source>
+        <target state="translated">在到达屏幕边缘前吸附</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Snap windows by dragging" xml:space="preserve">
         <source>Snap windows by dragging</source>
         <target state="translated">拖移以吸附窗口</target>
@@ -6188,6 +6262,11 @@ This makes it easier to have multiple stashed windows on each side where only on
       <trans-unit id="Specified" xml:space="preserve">
         <source>Specified</source>
         <target state="translated">指定大小</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Stacked Windows" xml:space="preserve">
+        <source>Stacked Windows</source>
+        <target state="translated">堆叠窗口</target>
         <note/>
       </trans-unit>
       <trans-unit id="Stage Manager" xml:space="preserve">
@@ -6225,6 +6304,11 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">收起到右侧</target>
         <note/>
       </trans-unit>
+      <trans-unit id="Stash Tabs" xml:space="preserve">
+        <source>Stash Tabs</source>
+        <target state="translated">已收起窗口的标签</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Stash Up" xml:space="preserve">
         <source>Stash Up</source>
         <target state="translated">收起到顶部</target>
@@ -6255,6 +6339,11 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">成功</target>
         <note from="auto-generated">Title of an alert that indicates a successful operation.</note>
       </trans-unit>
+      <trans-unit id="Switch to the opposite side on half actions" xml:space="preserve">
+        <source>Switch to the opposite side on half actions</source>
+        <target state="translated">半屏操作切换到对侧</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Sync configuration over iCloud" xml:space="preserve">
         <source>Sync configuration over iCloud</source>
         <target state="translated">通过 iCloud 同步配置</target>
@@ -6265,15 +6354,35 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">使用标签页的应用</target>
         <note from="auto-generated">Name of the app group for tabbed apps.</note>
       </trans-unit>
+      <trans-unit id="Tabs" xml:space="preserve">
+        <source>Tabs</source>
+        <target state="translated">标签</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="The Snap Panel" xml:space="preserve">
+        <source>The Snap Panel</source>
+        <target state="translated">吸附面板</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="The Window Throw is a quick and easy way to set the size and position of a window under the cursor, even if it's not frontmost." xml:space="preserve">
+        <source>The Window Throw is a quick and easy way to set the size and position of a window under the cursor, even if it's not frontmost.</source>
+        <target state="translated">窗口投掷可以快速简便地设置光标下窗口的大小和位置，即使该窗口不在最前面。</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="The configuration file at %@ is a symlink or world-writable, so it was not loaded and has been removed." xml:space="preserve">
+        <source>The configuration file at %@ is a symlink or world-writable, so it was not loaded and has been removed.</source>
+        <target state="translated">位于 %@ 的配置文件是符号链接或可被所有用户写入，因此未载入并已被移除。</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="The fn key + arrow combination is already used by macOS for end/home/pageUp/pageDown." xml:space="preserve">
         <source>The fn key + arrow combination is already used by macOS for end/home/pageUp/pageDown.</source>
         <target state="translated">fn 键 + 方向键组合已被 macOS 用于 End/Home/Page Up/Page Down。</target>
         <note from="auto-generated">Error message when trying to set a win key combo that is already taken by macOS.</note>
       </trans-unit>
-      <trans-unit id="There was an issue removing your oldest activation, please try again." xml:space="preserve">
-        <source>There was an issue removing your oldest activation, please try again.</source>
-        <target state="translated">移除最早的激活时出现问题，请重试。</target>
-        <note from="auto-generated">Error message displayed when there is an issue removing the oldest activation.</note>
+      <trans-unit id="There are a lot of scenarios that lead to stashed windows still showing some amount on the screen, unless &quot;Hide stashed windows in the corner if left visible&quot; is enabled." xml:space="preserve">
+        <source>There are a lot of scenarios that lead to stashed windows still showing some amount on the screen, unless "Hide stashed windows in the corner if left visible" is enabled.</source>
+        <target state="translated">很多情况下，收起的窗口仍会在屏幕上露出一部分，除非启用“将收起后仍露出的窗口藏到角落”。</target>
+        <note/>
       </trans-unit>
       <trans-unit id="There was an issue removing your oldest activation." xml:space="preserve">
         <source>There was an issue removing your oldest activation.</source>
@@ -6295,6 +6404,16 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">右二１／４</target>
         <note/>
       </trans-unit>
+      <trans-unit id="Third Vertical Eighth" xml:space="preserve">
+        <source>Third Vertical Eighth</source>
+        <target state="translated">竖向１／８（第３列）</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Third Vertical Sixth" xml:space="preserve">
+        <source>Third Vertical Sixth</source>
+        <target state="translated">竖向１／６（第３列）</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Thirds" xml:space="preserve">
         <source>Thirds</source>
         <target state="translated">三等分</target>
@@ -6310,10 +6429,10 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">⅓，向中间拖移则⅔</target>
         <note/>
       </trans-unit>
-      <trans-unit id="Thirds, top/bottom half near corners" xml:space="preserve">
-        <source>Thirds, top/bottom half near corners</source>
+      <trans-unit id="Thirds, top/bottom side near corners" xml:space="preserve">
+        <source>Thirds, top/bottom side near corners</source>
         <target state="translated">⅓，靠近角落则上／下半屏</target>
-        <note from="auto-generated">Display name for the compound snap area where the user can drag the cursor toward the center to snap to two thirds of the screen.</note>
+        <note/>
       </trans-unit>
       <trans-unit id="This cannot be undone" xml:space="preserve">
         <source>This cannot be undone</source>
@@ -6324,6 +6443,11 @@ This makes it easier to have multiple stashed windows on each side where only on
         <source>This layout will be overwritten with the current layout</source>
         <target state="translated">此布局将被当前布局覆盖</target>
         <note from="auto-generated">Alert text for reloading a layout.</note>
+      </trans-unit>
+      <trans-unit id="This leaves a little space showing the window below and is best with gaps between windows" xml:space="preserve">
+        <source>This leaves a little space showing the window below and is best with gaps between windows</source>
+        <target state="translated">这会留出少许空间以露出下方的窗口，配合窗口间空隙使用效果最佳</target>
+        <note/>
       </trans-unit>
       <trans-unit id="This license key has already been used on the maximum number of devices allowed. Would you like to remove the oldest activation and activate on this device?" xml:space="preserve">
         <source>This license key has already been used on the maximum number of devices allowed. Would you like to remove the oldest activation and activate on this device?</source>
@@ -6360,6 +6484,21 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">全部平铺</target>
         <note/>
       </trans-unit>
+      <trans-unit id="Tile Windows in Columns" xml:space="preserve">
+        <source>Tile Windows in Columns</source>
+        <target state="translated">按列平铺窗口</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Tile Windows in Rows" xml:space="preserve">
+        <source>Tile Windows in Rows</source>
+        <target state="translated">按行平铺窗口</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Tile Windows in Rows/Columns" xml:space="preserve">
+        <source>Tile Windows in Rows/Columns</source>
+        <target state="needs-review-l10n">按行／列平铺窗口</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Tiling in %@ has been disabled" xml:space="preserve">
         <source>Tiling in %@ has been disabled</source>
         <target state="translated">%@ 中的窗口平铺功能已被禁用</target>
@@ -6384,6 +6523,16 @@ This makes it easier to have multiple stashed windows on each side where only on
         <source>To re-enable it, go to System Settings → Desktop &amp; Dock → Windows</source>
         <target state="translated">要重新启用，请前往“系统设置”→“桌面与程序坞”→“窗口”</target>
         <note from="auto-generated">Alert shown when macOS tiling is disabled and the user wants to open System Settings.</note>
+      </trans-unit>
+      <trans-unit id="Todo Side Left" xml:space="preserve">
+        <source>Left</source>
+        <target state="translated">左侧</target>
+        <note>Todo side option: the Todo app sits on the left side of the screen</note>
+      </trans-unit>
+      <trans-unit id="Todo Side Right" xml:space="preserve">
+        <source>Right</source>
+        <target state="translated">右侧</target>
+        <note>Todo side option: the Todo app sits on the right side of the screen</note>
       </trans-unit>
       <trans-unit id="Toggle Down Stash" xml:space="preserve">
         <source>Toggle Down Stash</source>
@@ -6410,6 +6559,21 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">显示／隐藏顶部收起的窗口</target>
         <note/>
       </trans-unit>
+      <trans-unit id="Toggle pin mode" xml:space="preserve">
+        <source>Toggle pin mode</source>
+        <target state="translated">启用／禁用固定模式</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Toggle window list" xml:space="preserve">
+        <source>Toggle window list</source>
+        <target state="translated">切换窗口列表</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Toggles covering Stage Manager" xml:space="preserve">
+        <source>Toggles covering Stage Manager</source>
+        <target state="translated">切换是否覆盖台前调度</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Top" xml:space="preserve">
         <source>Top</source>
         <target state="translated">顶部</target>
@@ -6425,6 +6589,16 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">上排中左１／８</target>
         <note/>
       </trans-unit>
+      <trans-unit id="Top Center Left Sixteenth" xml:space="preserve">
+        <source>Top Center Left Sixteenth</source>
+        <target state="translated">上排中左１／１６</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Top Center Left Twelfth" xml:space="preserve">
+        <source>Top Center Left Twelfth</source>
+        <target state="translated">上排中左１／１２</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Top Center Ninth" xml:space="preserve">
         <source>Top Center Ninth</source>
         <target state="translated">中上１／９</target>
@@ -6433,6 +6607,16 @@ This makes it easier to have multiple stashed windows on each side where only on
       <trans-unit id="Top Center Right Eighth" xml:space="preserve">
         <source>Top Center Right Eighth</source>
         <target state="translated">上排中右１／８</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Top Center Right Sixteenth" xml:space="preserve">
+        <source>Top Center Right Sixteenth</source>
+        <target state="translated">上排中右１／１６</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Top Center Right Twelfth" xml:space="preserve">
+        <source>Top Center Right Twelfth</source>
+        <target state="translated">上排中右１／１２</target>
         <note/>
       </trans-unit>
       <trans-unit id="Top Center Sixth" xml:space="preserve">
@@ -6460,9 +6644,19 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">左上１／９</target>
         <note/>
       </trans-unit>
+      <trans-unit id="Top Left Sixteenth" xml:space="preserve">
+        <source>Top Left Sixteenth</source>
+        <target state="translated">上排左１／１６</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Top Left Sixth" xml:space="preserve">
         <source>Top Left Sixth</source>
         <target state="translated">左上１／６</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Top Left Twelfth" xml:space="preserve">
+        <source>Top Left Twelfth</source>
+        <target state="translated">上排左１／１２</target>
         <note/>
       </trans-unit>
       <trans-unit id="Top Left Two Thirds" xml:space="preserve">
@@ -6485,9 +6679,19 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">右上１／９</target>
         <note/>
       </trans-unit>
+      <trans-unit id="Top Right Sixteenth" xml:space="preserve">
+        <source>Top Right Sixteenth</source>
+        <target state="translated">上排右１／１６</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Top Right Sixth" xml:space="preserve">
         <source>Top Right Sixth</source>
         <target state="translated">右上１／６</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Top Right Twelfth" xml:space="preserve">
+        <source>Top Right Twelfth</source>
+        <target state="translated">上排右１／１２</target>
         <note/>
       </trans-unit>
       <trans-unit id="Top Right Two Thirds" xml:space="preserve">
@@ -6505,6 +6709,11 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">顶部２／３</target>
         <note/>
       </trans-unit>
+      <trans-unit id="Top eighths from corners; maximize" xml:space="preserve">
+        <source>Top eighths from corners; maximize</source>
+        <target state="translated">从角落拖入则顶部⅛；否则最大化</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Top screen edge tiling in macOS is now disabled" xml:space="preserve">
         <source>Top screen edge tiling in macOS is now disabled</source>
         <target state="translated">macOS 中的顶部屏幕边缘平铺现已禁用</target>
@@ -6515,14 +6724,29 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">从角落拖入则顶部⅙；否则最大化</target>
         <note/>
       </trans-unit>
-      <trans-unit id="Top/bottom halves" xml:space="preserve">
-        <source>Top/bottom halves</source>
+      <trans-unit id="Top window height" xml:space="preserve">
+        <source>Top window height</source>
+        <target state="needs-review-l10n">上方窗口高度</target>
+        <note>Pin settings label for the top pinned window's share of the sidebar height, in percent, when two windows are pinned.</note>
+      </trans-unit>
+      <trans-unit id="Top/bottom sides" xml:space="preserve">
+        <source>Top/bottom sides</source>
         <target state="translated">上／下半屏</target>
         <note/>
       </trans-unit>
       <trans-unit id="Treat multiple displays as one" xml:space="preserve">
         <source>Treat multiple displays as one</source>
         <target state="translated">将多个显示器视为一个</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Try out the window throw" xml:space="preserve">
+        <source>Try out the window throw</source>
+        <target state="translated">试试窗口投掷</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Twelfths" xml:space="preserve">
+        <source>Twelfths</source>
+        <target state="translated">十二等分</target>
         <note/>
       </trans-unit>
       <trans-unit id="Unable to activate license" xml:space="preserve">
@@ -6560,6 +6784,11 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">不变</target>
         <note from="auto-generated">Display option for when the display should not change.</note>
       </trans-unit>
+      <trans-unit id="Unhide a window…" xml:space="preserve">
+        <source>Unhide a window…</source>
+        <target state="translated">取消隐藏窗口…</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Unknown Display" xml:space="preserve">
         <source>Unknown Display</source>
         <target state="translated">未知显示器</target>
@@ -6569,6 +6798,11 @@ This makes it easier to have multiple stashed windows on each side where only on
         <source>Unminimize all windows</source>
         <target state="translated">取消最小化所有窗口</target>
         <note/>
+      </trans-unit>
+      <trans-unit id="Unpin %@" xml:space="preserve">
+        <source>Unpin %@</source>
+        <target state="needs-review-l10n">取消固定 %@</target>
+        <note>Menu item: unpins the frontmost app from the Pin Mode sidebar. The argument is the name of the app.</note>
       </trans-unit>
       <trans-unit id="Unstash" xml:space="preserve">
         <source>Unstash</source>
@@ -6600,6 +6834,11 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">取消收起顶部窗口</target>
         <note/>
       </trans-unit>
+      <trans-unit id="Unstash a window…" xml:space="preserve">
+        <source>Unstash a window…</source>
+        <target state="translated">取消收起窗口…</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Update %@?" xml:space="preserve">
         <source>Update %@?</source>
         <target state="translated">要更新“%@”吗？</target>
@@ -6620,19 +6859,59 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">上部居中</target>
         <note/>
       </trans-unit>
+      <trans-unit id="Upper Middle Center Left Sixteenth" xml:space="preserve">
+        <source>Upper Middle Center Left Sixteenth</source>
+        <target state="translated">中上排中左１／１６</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Upper Middle Center Right Sixteenth" xml:space="preserve">
+        <source>Upper Middle Center Right Sixteenth</source>
+        <target state="translated">中上排中右１／１６</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Upper Middle Left Sixteenth" xml:space="preserve">
+        <source>Upper Middle Left Sixteenth</source>
+        <target state="translated">中上排左１／１６</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Upper Middle Right Sixteenth" xml:space="preserve">
+        <source>Upper Middle Right Sixteenth</source>
+        <target state="translated">中上排右１／１６</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="Use configured modifiers and arrow keys to move windows, similar to the Windows logo key snapping behavior." xml:space="preserve">
         <source>Use configured modifiers and arrow keys to move windows, similar to the Windows logo key snapping behavior.</source>
         <target state="translated">使用已配置的修饰键和方向键移动窗口，类似于 Windows 徽标键的吸附行为。</target>
         <note from="auto-generated">Info for the WindowAction.winMod case.</note>
       </trans-unit>
-      <trans-unit id="Use cursor screen detection" xml:space="preserve">
-        <source>Use cursor screen detection</source>
-        <target state="translated">按光标位置检测屏幕</target>
+      <trans-unit id="Use decimal or fraction values less than 1 to specify dimensions relative to the screen size." xml:space="preserve">
+        <source>Use decimal or fraction values less than 1 to specify dimensions relative to the screen size.</source>
+        <target state="translated">使用小于 1 的小数或分数来指定相对于屏幕大小的尺寸。</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Use random color instead of app icon color" xml:space="preserve">
+        <source>Use random color instead of app icon color</source>
+        <target state="translated">使用随机颜色而非应用图标颜色</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Use values greater than 1 to specify pixel dimensions." xml:space="preserve">
+        <source>Use values greater than 1 to specify pixel dimensions.</source>
+        <target state="translated">使用大于 1 的值来指定像素尺寸。</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Values greater than 1 specify pixel dimensions." xml:space="preserve">
+        <source>Values greater than 1 specify pixel dimensions.</source>
+        <target state="translated">大于 1 的值表示像素尺寸。</target>
         <note/>
       </trans-unit>
       <trans-unit id="Version %@ (%@)" xml:space="preserve">
         <source>Version %1$@ (%2$@)</source>
         <target state="translated">版本 %1$@ (%2$@)</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Vertical (T/B, %)" xml:space="preserve">
+        <source>Vertical (T/B, %)</source>
+        <target state="translated">垂直（上／下，%）</target>
         <note/>
       </trans-unit>
       <trans-unit id="View Logging…" xml:space="preserve">
@@ -6650,6 +6929,26 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">唤醒</target>
         <note from="auto-generated">Action to wake the screen.</note>
       </trans-unit>
+      <trans-unit id="Welcome" xml:space="preserve">
+        <source>Welcome</source>
+        <target state="translated">欢迎</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="When any other action is performed on it" xml:space="preserve">
+        <source>When any other action is performed on it</source>
+        <target state="translated">对其执行任何其他操作时</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="When moved clear of the screen edge" xml:space="preserve">
+        <source>When moved clear of the screen edge</source>
+        <target state="translated">从屏幕边缘移开时</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="When the app becomes frontmost" xml:space="preserve">
+        <source>When the app becomes frontmost</source>
+        <target state="translated">应用切换到最前面时</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="When the menu bar icon is hidden, relaunch Rectangle Pro from Finder to open settings." xml:space="preserve">
         <source>When the menu bar icon is hidden, relaunch Rectangle Pro from Finder to open settings.</source>
         <target state="translated">隐藏菜单栏图标后，从访达重新打开 Rectangle Pro 即可打开设置。</target>
@@ -6660,10 +6959,25 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">使用多个显示器时，将它们视为一个显示器。需要关闭“系统设置”&gt;“桌面与程序坞”&gt;“显示器具有单独空间”。</target>
         <note/>
       </trans-unit>
+      <trans-unit id="While in Pin Mode, you can refresh the Pin Mode layout by selecting &quot;Reflow Pin&quot; in the Rectangle Pro menu or executing the associated keyboard shortcut." xml:space="preserve">
+        <source>While in Pin Mode, you can refresh the Pin Mode layout by selecting "Reflow Pin" in the Rectangle Pro menu or executing the associated keyboard shortcut.</source>
+        <target state="translated">在固定模式下，可以在 Rectangle Pro 菜单中选择“重新排列固定窗口”或使用相应的键盘快捷键来刷新固定模式布局。</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="While moving the cursor up, down, left, or right across a window, press and release the configured modifier key to snap the window" xml:space="preserve">
+        <source>While moving the cursor up, down, left, or right across a window, press and release the configured modifier key to snap the window</source>
+        <target state="translated">在窗口上向上、下、左、右移动光标时，按下并松开已配置的修饰键即可吸附窗口</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="While performing the Window Throw as configured above, move the cursor farther to trigger Long Throw configurations." xml:space="preserve">
         <source>While performing the Window Throw as configured above, move the cursor farther to trigger Long Throw configurations.</source>
         <target state="translated">按上方配置执行窗口投掷时，将光标移得更远即可触发长投掷配置。</target>
         <note from="auto-generated">Message displayed in a popover when the user clicks the "Longshot" button in the Reticle Settings view controller.</note>
+      </trans-unit>
+      <trans-unit id="Width Step (px)" xml:space="preserve">
+        <source>Width Step (px)</source>
+        <target state="needs-review-l10n">宽度步长（px）</target>
+        <note from="auto-generated">Label for the width step size text field.</note>
       </trans-unit>
       <trans-unit id="Win + ←" translate="no" xml:space="preserve">
         <source>Win + ←</source>
@@ -6701,6 +7015,11 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">窗口标题</target>
         <note from="auto-generated">Placeholder text for the title matching field when using lenient matching.</note>
       </trans-unit>
+      <trans-unit id="Windows don't shrink past the minimum size. Percentages are of the screen." xml:space="preserve">
+        <source>Windows don't shrink past the minimum size. Percentages are of the screen.</source>
+        <target state="needs-review-l10n">窗口不会缩小到最小尺寸以下。百分比按屏幕大小计算。</target>
+        <note from="auto-generated">Tooltip for the SizeSettingsView, explaining that the minimum size is relative to the screen.</note>
+      </trans-unit>
       <trans-unit id="Would you like to import your existing Rectangle Pro configuration?" xml:space="preserve">
         <source>Would you like to import your existing Rectangle Pro configuration?</source>
         <target state="translated">要导入现有的 Rectangle Pro 配置吗？</target>
@@ -6731,15 +7050,60 @@ This makes it easier to have multiple stashed windows on each side where only on
         <target state="translated">配置已更新为 iCloud 中的最新版本</target>
         <note from="auto-generated">Alert title when a user's configuration has been updated with their latest from iCloud.</note>
       </trans-unit>
+      <trans-unit id="after the cursor hits the screen edge" xml:space="preserve">
+        <source>after the cursor hits the screen edge</source>
+        <target state="translated">，从光标触及屏幕边缘时算起</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="after the cursor leaves the window area" xml:space="preserve">
+        <source>after the cursor leaves the window area</source>
+        <target state="translated">，从光标离开窗口区域时算起</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="based on display orientation" xml:space="preserve">
+        <source>based on display orientation</source>
+        <target state="translated">根据显示器方向</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="fractions, whole, or decimal" xml:space="preserve">
         <source>fractions, whole, or decimal</source>
         <target state="translated">分数、整数或小数</target>
         <note from="auto-generated">Description of the type of value that can be entered in the width field.</note>
       </trans-unit>
+      <trans-unit id="horizontally" xml:space="preserve">
+        <source>horizontally</source>
+        <target state="translated">水平方向</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="leaving" xml:space="preserve">
+        <source>leaving</source>
+        <target state="translated">在屏幕上保留</target>
+        <note/>
+      </trans-unit>
       <trans-unit id="left blank to keep the current dimension unchanged" xml:space="preserve">
         <source>left blank to keep the current dimension unchanged</source>
         <target state="translated">留空则保持当前尺寸不变</target>
         <note from="auto-generated">Tooltip text for a numeric field in the EditCustomSpecViewController, indicating that it can be left blank to keep the current value unchanged.</note>
+      </trans-unit>
+      <trans-unit id="only if holding Command ⌘" xml:space="preserve">
+        <source>only if holding Command ⌘</source>
+        <target state="translated">仅在按住 Command ⌘ 时</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="px" xml:space="preserve">
+        <source>px</source>
+        <target state="translated">px</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="px of the window on screen" xml:space="preserve">
+        <source>px of the window on screen</source>
+        <target state="translated">px 的窗口</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="vertically" xml:space="preserve">
+        <source>vertically</source>
+        <target state="translated">垂直方向</target>
+        <note/>
       </trans-unit>
       <trans-unit id="≤ 1 for % of screen" xml:space="preserve">
         <source>≤ 1 for % of screen</source>

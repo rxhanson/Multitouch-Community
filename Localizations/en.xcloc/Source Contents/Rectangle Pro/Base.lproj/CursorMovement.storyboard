@@ -369,6 +369,16 @@
                                                                                     <action selector="toggleToolbarWindowRestriction:" target="BQF-Uw-kt2" id="9dd-Pg-7k7"/>
                                                                                 </connections>
                                                                             </button>
+                                                                            <button toolTip="Window Throw moves the focused window instead of the window under the cursor" verticalHuggingPriority="750" horizontalCompressionResistancePriority="1000" verticalCompressionResistancePriority="1000" translatesAutoresizingMaskIntoConstraints="NO" id="Fwt-Th-0a1">
+                                                                                <rect key="frame" x="0.0" y="101" width="200" height="14"/>
+                                                                                <buttonCell key="cell" type="check" title="Perform on the frontmost window" bezelStyle="regularSquare" imagePosition="left" controlSize="small" inset="2" id="Fwt-Th-0a2">
+                                                                                    <behavior key="behavior" changeContents="YES" doesNotDimImage="YES" lightByContents="YES"/>
+                                                                                    <font key="font" metaFont="smallSystem"/>
+                                                                                </buttonCell>
+                                                                                <connections>
+                                                                                    <action selector="toggleThrowFrontmost:" target="BQF-Uw-kt2" id="Fwt-Th-0a3"/>
+                                                                                </connections>
+                                                                            </button>
                                                                             <stackView distribution="fill" orientation="horizontal" alignment="top" spacing="13" horizontalStackHuggingPriority="249.99998474121094" verticalStackHuggingPriority="249.99998474121094" detachesHiddenViews="YES" translatesAutoresizingMaskIntoConstraints="NO" id="MWh-QY-OfI">
                                                                                 <rect key="frame" x="0.0" y="68" width="277" height="47"/>
                                                                                 <subviews>
@@ -1263,6 +1273,7 @@
                         <outlet property="showHideResizeSettingsButton" destination="kmG-X3-8ir" id="rMh-3b-QR8"/>
                         <outlet property="throwScrollResizeCheckbox" destination="RVr-AJ-ao8" id="7QX-Fx-Q0c"/>
                         <outlet property="toolbarWindowsCheckbox" destination="91h-MM-hao" id="VWz-5u-2vW"/>
+                        <outlet property="throwFrontmostCheckbox" destination="Fwt-Th-0a1" id="Fwt-Th-0a4"/>
                     </connections>
                 </viewController>
                 <customObject id="gy3-mT-YpV" userLabel="First Responder" customClass="NSResponder" sceneMemberID="firstResponder"/>
