@@ -2781,12 +2781,12 @@ If you really want to use this key combination, most shortcuts can be changed in
       </trans-unit>
       <trans-unit id="Fwt-Th-0a1.ibShadowedToolTip" xml:space="preserve">
         <source>Window Throw moves the focused window instead of the window under the cursor</source>
-        <target state="needs-review-l10n">ウインドウトスで、ポインタの下のウインドウではなくフォーカス中のウインドウを移動します</target>
+        <target state="translated">ウインドウトスで、ポインタの下のウインドウではなくフォーカス中のウインドウを移動します</target>
         <note>Class = "NSButton"; ibShadowedToolTip = "Window Throw moves the focused window instead of the window under the cursor"; ObjectID = "Fwt-Th-0a1";</note>
       </trans-unit>
       <trans-unit id="Fwt-Th-0a2.title" xml:space="preserve">
         <source>Perform on the frontmost window</source>
-        <target state="needs-review-l10n">最前面のウインドウに実行</target>
+        <target state="translated">最前面のウインドウに実行</target>
         <note>Class = "NSButtonCell"; title = "Perform on the frontmost window"; ObjectID = "Fwt-Th-0a2";</note>
       </trans-unit>
       <trans-unit id="G9A-8b-9yD.title" xml:space="preserve">
@@ -3614,7 +3614,7 @@ If you really want to use this key combination, most shortcuts can be changed in
       </trans-unit>
       <trans-unit id="%@ cycles backwards through the configurations." xml:space="preserve">
         <source>%@ cycles backwards through the configurations.</source>
-        <target state="needs-review-l10n">%@で設定を逆順に切り替えます。</target>
+        <target state="translated">%@で設定を逆順に切り替えます。</target>
         <note>Tooltip on the shortcut of a custom size &amp; position or layout with repetitions. The argument is the shortcut with Shift added, like ⇧⌃⌥K.</note>
       </trans-unit>
       <trans-unit id="%@ needs your permission to control your window positions" xml:space="preserve">
@@ -3820,7 +3820,7 @@ If you really want to use this key combination, most shortcuts can be changed in
       </trans-unit>
       <trans-unit id="Allow window actions to share a shortcut" xml:space="preserve">
         <source>Allow window actions to share a shortcut</source>
-        <target state="needs-review-l10n">複数のウインドウ操作で同じショートカットを共有</target>
+        <target state="translated">複数のウインドウ操作で同じショートカットを共有</target>
         <note/>
       </trans-unit>
       <trans-unit id="Almost Maximize" xml:space="preserve">
@@ -3979,7 +3979,7 @@ You can select "Save current layout" in the menu to capture the layout for a dis
       </trans-unit>
       <trans-unit id="Blur footprint" xml:space="preserve">
         <source>Blur footprint</source>
-        <target state="translated">プレビューの背景をぼかす</target>
+        <target state="translated">プレビュー枠の背景をぼかす</target>
         <note/>
       </trans-unit>
       <trans-unit id="Bottom" xml:space="preserve">
@@ -4866,7 +4866,7 @@ Place your cursor over an item in the panel and release to snap.</source>
       </trans-unit>
       <trans-unit id="Height Step (px)" xml:space="preserve">
         <source>Height Step (px)</source>
-        <target state="needs-review-l10n">高さの変更単位（px）</target>
+        <target state="translated">高さの変更単位（px）</target>
         <note from="auto-generated">Label for the height step size text field in the SizeStepSettingsView.</note>
       </trans-unit>
       <trans-unit id="Hide All" xml:space="preserve">
@@ -4930,17 +4930,17 @@ This concept came from an excellent app called Tuck by Irradiated Software.</sou
       </trans-unit>
       <trans-unit id="Hold ⇧ while pressing the layout's shortcut to cycle backwards through the configurations." xml:space="preserve">
         <source>Hold ⇧ while pressing the layout's shortcut to cycle backwards through the configurations.</source>
-        <target state="needs-review-l10n">⇧を押しながらレイアウトのショートカットを押すと、設定を逆順に切り替えます。</target>
+        <target state="translated">⇧を押しながらレイアウトのショートカットを押すと、設定を逆順に切り替えます。</target>
         <note>Layouts info page: holding Shift while pressing a layout's shortcut steps backward through its repetitions.</note>
       </trans-unit>
       <trans-unit id="Hold ⇧ while pressing the shortcut to cycle backwards through the configurations." xml:space="preserve">
         <source>Hold ⇧ while pressing the shortcut to cycle backwards through the configurations.</source>
-        <target state="needs-review-l10n">⇧を押しながらショートカットを押すと、設定を逆順に切り替えます。</target>
+        <target state="translated">⇧を押しながらショートカットを押すと、設定を逆順に切り替えます。</target>
         <note>Custom Size &amp; Position info page: holding Shift while pressing the shortcut steps backward through its repetitions.</note>
       </trans-unit>
       <trans-unit id="Hold ⇧ with a custom or layout shortcut to cycle backwards" xml:space="preserve">
         <source>Hold ⇧ with a custom or layout shortcut to cycle backwards</source>
-        <target state="needs-review-l10n">カスタム・レイアウトのショートカットを⇧と一緒に押すと逆順に切り替え</target>
+        <target state="translated">カスタム・レイアウトのショートカットを⇧と一緒に押すと逆順に切り替え</target>
         <note/>
       </trans-unit>
       <trans-unit id="Horizontal (L/R, %)" xml:space="preserve">
@@ -4950,7 +4950,7 @@ This concept came from an excellent app called Tuck by Irradiated Software.</sou
       </trans-unit>
       <trans-unit id="Hover cursor near the top left corner of a window to show the list" xml:space="preserve">
         <source>Hover cursor near the top left corner of a window to show the list</source>
-        <target state="translated">ウインドウの左上付近にカーソルを合わせると一覧を表示します</target>
+        <target state="translated">ウインドウの左上付近にポインタを合わせると一覧を表示します</target>
         <note/>
       </trans-unit>
       <trans-unit id="If %@ is not moving and resizing windows for one particular app, then try relaunching that app. If it is not working for all apps, then it's likely that the accessibility permissions for %@ in macOS are out of sync." xml:space="preserve">
@@ -5048,7 +5048,7 @@ This concept came from an excellent app called Tuck by Irradiated Software.</sou
       </trans-unit>
       <trans-unit id="Keyboard Shortcuts" xml:space="preserve">
         <source>Keyboard Shortcuts</source>
-        <target state="translated">キーボードショートカット</target>
+        <target state="translated">ショートカット</target>
         <note from="auto-generated">Title of the settings pane related to keyboard shortcuts.</note>
       </trans-unit>
       <trans-unit id="Known issues with installed applications" xml:space="preserve">
@@ -5213,7 +5213,7 @@ This concept came from an excellent app called Tuck by Irradiated Software.</sou
       </trans-unit>
       <trans-unit id="Liquid Glass for Blur footprint" xml:space="preserve">
         <source>Liquid Glass for Blur footprint</source>
-        <target state="needs-review-l10n">プレビューのぼかしにLiquid Glassを使用</target>
+        <target state="translated">プレビュー枠のぼかしにLiquid Glassを使用</target>
         <note/>
       </trans-unit>
       <trans-unit id="Location of Snap Panel" xml:space="preserve">
@@ -5291,12 +5291,12 @@ You can assign a keyboard shortcut or select these custom configurations for the
       </trans-unit>
       <trans-unit id="Maximum windows per column" xml:space="preserve">
         <source>Maximum windows per column</source>
-        <target state="needs-review-l10n">1列あたりの最大ウインドウ数</target>
+        <target state="translated">1列あたりの最大ウインドウ数</target>
         <note/>
       </trans-unit>
       <trans-unit id="Maximum windows per row" xml:space="preserve">
         <source>Maximum windows per row</source>
-        <target state="needs-review-l10n">1行あたりの最大ウインドウ数</target>
+        <target state="translated">1行あたりの最大ウインドウ数</target>
         <note/>
       </trans-unit>
       <trans-unit id="Menu" xml:space="preserve">
@@ -5361,12 +5361,12 @@ You can assign a keyboard shortcut or select these custom configurations for the
       </trans-unit>
       <trans-unit id="Minimum Height" xml:space="preserve">
         <source>Minimum Height</source>
-        <target state="needs-review-l10n">最小の高さ</target>
+        <target state="translated">最小の高さ</target>
         <note from="auto-generated">Label for the minimum height text field in the SizeSettingsView.</note>
       </trans-unit>
       <trans-unit id="Minimum Width" xml:space="preserve">
         <source>Minimum Width</source>
-        <target state="needs-review-l10n">最小幅</target>
+        <target state="translated">最小の幅</target>
         <note from="auto-generated">Label for the minimum width text field in the SizeSettingsView.</note>
       </trans-unit>
       <trans-unit id="Minimum window size reached" xml:space="preserve">
@@ -5631,12 +5631,12 @@ You can assign a keyboard shortcut or select these custom configurations for the
       </trans-unit>
       <trans-unit id="Pin %@ Below" xml:space="preserve">
         <source>Pin %@ Below</source>
-        <target state="needs-review-l10n">%@を下にピン留め</target>
+        <target state="translated">%@を下にピン留め</target>
         <note>Menu item: pins the frontmost window below the pinned window in the Pin Mode sidebar. The argument is the name of the app.</note>
       </trans-unit>
       <trans-unit id="Pin / Unpin" xml:space="preserve">
         <source>Pin / Unpin</source>
-        <target state="needs-review-l10n">ピン留め／解除</target>
+        <target state="translated">ピン留め/解除</target>
         <note>Shortcut action: pins the frontmost app, or unpins it when it is pinned</note>
       </trans-unit>
       <trans-unit id="Pin Left" xml:space="preserve">
@@ -5716,7 +5716,7 @@ You can assign a keyboard shortcut or select these custom configurations for the
       </trans-unit>
       <trans-unit id="Pressing a shared shortcut again runs the next action" xml:space="preserve">
         <source>Pressing a shared shortcut again runs the next action</source>
-        <target state="needs-review-l10n">共有ショートカットをもう一度押すと、次の操作を実行します</target>
+        <target state="translated">共有ショートカットをもう一度押すと、次の操作を実行します</target>
         <note/>
       </trans-unit>
       <trans-unit id="Prev Display Centered" xml:space="preserve">
@@ -6021,7 +6021,7 @@ You can assign a keyboard shortcut or select these custom configurations for the
       </trans-unit>
       <trans-unit id="Second application" xml:space="preserve">
         <source>Second application</source>
-        <target state="needs-review-l10n">2つ目のアプリ</target>
+        <target state="translated">2つ目のアプリ</target>
         <note>Pin settings picker for the app of the second pinned window, stacked below the first.</note>
       </trans-unit>
       <trans-unit id="Select Custom Origin in the dropdown to also specify the X and Y bottom left origin of your window." xml:space="preserve">
@@ -6066,7 +6066,7 @@ You can assign a keyboard shortcut or select these custom configurations for the
       </trans-unit>
       <trans-unit id="Settings" xml:space="preserve">
         <source>Settings</source>
-        <target state="needs-review-l10n">設定</target>
+        <target state="translated">設定</target>
         <note from="auto-generated">Accessibility description for the settings icon.</note>
       </trans-unit>
       <trans-unit id="Settings…" xml:space="preserve">
@@ -6081,7 +6081,7 @@ You can assign a keyboard shortcut or select these custom configurations for the
       </trans-unit>
       <trans-unit id="Shortcuts" xml:space="preserve">
         <source>Shortcuts</source>
-        <target state="translated">キーボードショートカット</target>
+        <target state="translated">ショートカット</target>
         <note from="auto-generated">Shortcut for showing/hiding the shortcuts view in the settings.</note>
       </trans-unit>
       <trans-unit id="Show App Icon on the tab" xml:space="preserve">
@@ -6106,7 +6106,7 @@ You can assign a keyboard shortcut or select these custom configurations for the
       </trans-unit>
       <trans-unit id="Show stacked window list on hover" xml:space="preserve">
         <source>Show stacked window list on hover</source>
-        <target state="translated">カーソルを合わせて重なったウインドウ一覧を表示</target>
+        <target state="translated">ポインタを合わせて重なったウインドウ一覧を表示</target>
         <note/>
       </trans-unit>
       <trans-unit id="Show warning when windows cannot be resized small enough" xml:space="preserve">
@@ -6496,7 +6496,7 @@ You can assign a keyboard shortcut or select these custom configurations for the
       </trans-unit>
       <trans-unit id="Tile Windows in Rows/Columns" xml:space="preserve">
         <source>Tile Windows in Rows/Columns</source>
-        <target state="needs-review-l10n">ウインドウを行／列に並べる</target>
+        <target state="translated">ウインドウを行/列に並べる</target>
         <note/>
       </trans-unit>
       <trans-unit id="Tiling in %@ has been disabled" xml:space="preserve">
@@ -6726,7 +6726,7 @@ You can assign a keyboard shortcut or select these custom configurations for the
       </trans-unit>
       <trans-unit id="Top window height" xml:space="preserve">
         <source>Top window height</source>
-        <target state="needs-review-l10n">上のウインドウの高さ</target>
+        <target state="translated">上のウインドウの高さ</target>
         <note>Pin settings label for the top pinned window's share of the sidebar height, in percent, when two windows are pinned.</note>
       </trans-unit>
       <trans-unit id="Top/bottom sides" xml:space="preserve">
@@ -6801,7 +6801,7 @@ You can assign a keyboard shortcut or select these custom configurations for the
       </trans-unit>
       <trans-unit id="Unpin %@" xml:space="preserve">
         <source>Unpin %@</source>
-        <target state="needs-review-l10n">%@のピン留めを解除</target>
+        <target state="translated">%@のピン留めを解除</target>
         <note>Menu item: unpins the frontmost app from the Pin Mode sidebar. The argument is the name of the app.</note>
       </trans-unit>
       <trans-unit id="Unstash" xml:space="preserve">
@@ -6976,7 +6976,7 @@ You can assign a keyboard shortcut or select these custom configurations for the
       </trans-unit>
       <trans-unit id="Width Step (px)" xml:space="preserve">
         <source>Width Step (px)</source>
-        <target state="needs-review-l10n">幅の変更単位（px）</target>
+        <target state="translated">幅の変更単位（px）</target>
         <note from="auto-generated">Label for the width step size text field.</note>
       </trans-unit>
       <trans-unit id="Win + ←" translate="no" xml:space="preserve">
@@ -7017,7 +7017,7 @@ You can assign a keyboard shortcut or select these custom configurations for the
       </trans-unit>
       <trans-unit id="Windows don't shrink past the minimum size. Percentages are of the screen." xml:space="preserve">
         <source>Windows don't shrink past the minimum size. Percentages are of the screen.</source>
-        <target state="needs-review-l10n">ウインドウは最小サイズより小さくなりません。パーセントは画面サイズに対する割合です。</target>
+        <target state="translated">ウインドウは最小サイズより小さくなりません。パーセントは画面サイズに対する割合です。</target>
         <note from="auto-generated">Tooltip for the SizeSettingsView, explaining that the minimum size is relative to the screen.</note>
       </trans-unit>
       <trans-unit id="Would you like to import your existing Rectangle Pro configuration?" xml:space="preserve">
